@@ -1,0 +1,228 @@
++++
+date = '2026-11-26T15:34:55-05:00'
+draft = false
+title = 'Mathematics as Spectacle'
+slug = '2747c31'
+aliases = ['/posts/work-of-math-age-of-reprod/']
++++
+
+{{< pullquote author="Walter Benjamin" >}}
+That which withers in the age of mechanical reproduction is the aura of the work of art. This is a symptomatic process whose significance points beyond the realm of art.
+{{< /pullquote >}}
+
+For the longest time, we mathematicians have had the luxury of being complacent about our self-preceived role in the world, without ever pausing to ask deeper questions about it — “a mathematician is a machine for turning coffee into theorems”, in the words of Alfréd Rényi.
+This is no longer the case, for reasons we all know — trillion dollar companies now have actual machines that can turn electricity, along with the world’s ecological future and people’s livelihoods, into theorems.
+Karmically, we are now forced to confront philosophical questions about our role and our work — questions we have long shunned.
+I propose that the most important branch of mathematics right now is philosophy of mathematics, and I urge my fellow mathematicians to think more deeply about how our work relates to the world.
+
+Amid the epistemic ruins these companies have left behind, I discern an ontological schism within the mathematical community — one that has lain dormant for long stretches but is now fully awake, entangled with and amplified by politics both within and far beyond academia. Where does mathematics live — in a body of truths independent of us, or in our efforts to make sense of mathematical ideas? We caught a glimpse of this tension a century ago, in the debates between Hilbert and Brouwer {{< cite key="Pos98" >}}. Modulo the ethical concerns about said companies (and they’re hard to overlook), my impression is that mathematicians who lean towards the former tend to be more receptive to the changes these companies are bringing to mathematics and to their vision of its future, and those who lean toward the latter view seem more inclined to reject both.
+
+But I’m not here today to settle these questions. What I do want to say is this. These disputes, however innocuous or academic they may seem, are inherently political — they will have serious implications far beyond mathematics.
+
+
+## The Aura and Cult of Mathematics
+
+One of my favorite works of philosophy is Walter Benjamin’s *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" >}}, first drafted in 1935. 
+By mechanical reproduction, Benjamin refers to technologies such as photography and film, both relatively new technologies in his day. They made it possible to capture a face, an artwork, or a performance, reproduce its image on a mass scale, and bring it before vast audiences far removed from the original scene. Thus began the era of *mass media*. 
+
+For Benjamin, these technologies transformed both the making and the experience of art.
+Before the widespread use of mechanical reproduction, to see the Mona Lisa, you would have to go to the Louvre in Paris and be in its physical presence, or its *aura*, as Benjamin would say – it is “the unique presence of the artwork in space and time.”
+
+> For aura is tied to his presence; there can be no replica of it. The aura which, on the stage, emanates from Macbeth, cannot be separated for the spectators from that of the actor.
+>
+> — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
+
+As mechanical reproduction and mass media have made images of art abundant, the aura of the original has diminished. Indeed, there is something very romantic about the aura of the original, a kind of beauty no replica possesses. When you stand before it, knowing that someone poured their soul into it, you feel a connection with the unique psychological journey they went through. 
+
+> Experience of the aura thus rests on the transposition of a response common in human relationships to the relationship between the inanimate or natural object and man. The person we look at, or who feels he is being looked at, looks at us in turn. To perceive the aura of an object we look at means to invest it with the ability to look at us in return.
+>
+> — Walter Benjamin, “On Some Motifs in Baudelaire” {{< cite key="Ben68b" note="p. 188" >}}
+
+The parallel with mathematics is striking. Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither. 
+
+There is something deeply human in the aura of mathematics. 
+It is not just the aesthetic pleasure we take in the elegance of a proof or the profundity of a theory.
+Something beautiful happens when an idea you have been working out on your own finally takes shape. For a moment, you feel closer to mathematics itself. And when you work through another mathematician’s proof, you may catch a glimpse of what they once saw and feel a spiritual kinship with them, even if they have been dead for centuries.
+
+Benjamin feels much the same way about art. He finds something deeply human in the last traces of aura in early photographic portraits. It is there that we find, in his words, “incomparable beauty.”
+
+>It is no accident that the portrait was the focal point of early photography. The cult of remembrance of loved ones, absent or dead, offers a last refuge for the cult value of the picture. For the last time the aura emanates from the early photographs in the fleeting expression of a human face. This is what constitutes their melancholy, incomparable beauty.
+>
+> –– Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction*
+
+But make no mistake — Benjamin mourns the loss of aura, but does not deplore it. Benjamin recognizes that with aura comes the *cult value* of art. Cult value is the value that a work of art derives from what Benjamin calls “its ritual function” {{< cite key="Ben68" note="p. 224" >}}. That value, in turn, is bound up with the structures of power that sustain the ritual.
+
+> Artistic production begins with ceremonial objects destined to serve in a cult. One may assume that what mattered was their existence, not their being on view. The elk portrayed by the man of the Stone Age on the walls of his cave was an instrument of magic. He did expose it to his fellow men, but in the main it was meant for the spirits.
+> 
+> — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction*
+
+The aura of mathematics, too, carries a cult value of its own. And as in art, cult value of mathematics is entangled with structures of power, both inside and outside academia. Inside academia, we confer prestige on certain problems, and those problems, in turn, confer prestige on those who solve them. We see a lesser version of this in the prestige we attach to certain journals or academic positions. 
+Outside academia, math is seen by many as a kind of magical power wielded by “smart people,” not unlike the power attributed to the painted elk in Benjamin’s example. 
+This is partly due to the sophisticated and obscure nature of higher math, and partly because, in popularizing math, we have placed so much emphasis on mystery and on stories of genius, and so little on the mathematics itself. Benjamin sees something similar in art.
+
+> They brush aside a number of outmoded concepts, such as creativity and genius, eternal value and mystery — concepts whose uncontrolled (and at present almost uncontrollable) application would lead to a processing of data in the Fascist sense.
+>
+> — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
+
+However, just because there is cult value associated with aura does not mean we should not mourn its loss. Mathematicians should be allowed to mourn the loss of aura, and mourning it should not be mistaken for championing cult value. Any mathematician who has a deep personal relationship with their work and with mathematical culture knows there is far more to it than prestige. 
+
+Take Fermat’s Last Theorem for example. The cult value of Wiles’s proof lies in our celebration of his achievement, while its aura stems from the years he spent slowly coming to understand why the theorem is true. When we follow his reasoning and one of his ideas finally clicks for us, we share in something of that journey. Aura is the human element — an authenticity that resonates through time and space — and math is the medium through which we experience it. And it need not be something as grand as FLT, microscopic moments of authenticity such as these happen day to day in mathematical life.  With the advent of the mechanical reproduction of proofs, this aura withers as we grow reluctant to share our ideas and turn to machines for the help we once sought from one another. When we mourn, we mourn the loss of aura, not the loss of cult value.
+
+## Mathematics as Spectacle
+
+In his essay, Benjamin warns about fascism and its *aestheticization of politics*, enabled by technologies of mechanical reproduction. 
+Imagine standing in a crowd at a mass rally, all you can see is the people around you. However, later in a newsreel, you see what the camera saw from above: the immense crowd of which you were a part. What fascism offers you, in Benjamin’s account, is the chance to marvel at your own collective power while someone else decides how it will be used. 
+Fascism gives people the expression of power without actual power. 
+
+> The masses have a right to change property relations; Fascism seeks to give them an expression while preserving property.
+>
+> — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
+
+This is, what Guy Debord calls, a *spectacle* {{< cite key="Deb14" >}}. Through what they put on display, those who stage a spectacle can make their own measure of greatness seem like one we all share. And when we see ourselves in the greatness on display, admiring it becomes a way of admiring ourselves. A sly move indeed, and an especially effective one to those who felt ostracized, wronged, or underappriciated, since a group of similar thinking people offers identity, validation, and a refuge for insecurity. 
+
+> The spectacle is the ruling order’s nonstop discourse about itself, its never-ending monologue of self-praise, its self-portrait at the stage of totalitarian domination of all aspects of life.
+>
+> — Guy Debord, The Society of the Spectacle
+
+Turning art into spectacle is a tactic frequently employed by fascist regimes. In 1937, Hitler’s regime opened two art exhibitions in Munich. One, the *Great German Art Exhibition*, displayed statues with the idealized proportions of ancient Greek sculpture and portraits of German farmers painted in a style familiar from centuries of European art {{< cite key="BIZ37" >}}. The other, *Degenerate Art*, displayed modernist works confiscated from German museums for public ridicule {{< cite key="USHMM37" >}}. Mussolini did something similar in Rome that same year {{< cite key="PdF37" >}}, as did Imperial Japan in 1943 {{< cite key="Kob16" note="p. 163" >}}.
+
+{{< figure
+  id="fig-degenerate-art-exhibition"
+  src="https://encyclopedia.ushmm.org/images/large/b3faa395-a292-4f78-9f92-fc29b9a1685e.jpg"
+  alt="Visitors stand shoulder to shoulder facing paintings. A slogan in large lettering runs along the wall above them."
+  caption="Visitors at the *Degenerate Art* exhibition in Munich’s Hofgarten, July 1937. Paintings by Lovis Corinth and Franz Marc are visible. [US Holocaust Memorial Museum](https://encyclopedia.ushmm.org/content/en/photo/degenerate-art-exhibition), courtesy of bpk-Bildagentur."
+  width="100%">}}
+
+In such spectacles, the cult value of art reaches its peak and the aura of art is turned into a formidable ideological weapon. A German farmer who saw men like himself painted in the tradition of the European Old Masters might feel that some of the prestige of that tradition belonged to him, too. The *Degenerate Art* exhibition played on that same psychology, inviting him to see a modernist painting, with its angular figures and bold colors, as an insult to his own heritage. Here the aura becomes a perversion of itself — stripped of the human element that gave it its authenticity. The regime hijacks the aura, steps between you and the artist, and when the painting looks back at you, it is the regime whose gaze you meet. 
+
+> The passive acceptance it demands is already effectively imposed by its monopoly of appearances, its manner of appearing without allowing any reply.
+> 
+> — Guy Debord, The Society of the Spectacle,
+
+We live in an age when mathematics is becoming a spectacle, staged by you-know-who, with the usual tech bros in the front row, who treat it paradoxically with both reverence and philistinism.
+No one applauds a proof more loudly or shows less inclination to read it.
+This sentiment, amplified by Elon Musk tweet, echoed 
+
+
+The lack of transparancy of those companies mirrors uncannily the words of Benjamin again. 
+
+
+> Today the cult value would seem to demand that the work of art remain hidden. Certain statues of gods are accessible only to the priest in the cella; certain Madonnas remain covered nearly all year round; certain sculptures on medieval cathedrals are invisible to the spectator on ground level. 
+> 
+> — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
+
+
+It came as no surprise of course, that those who stage this spectacle make so much of the cult value of math. From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}} (there are existential risks of those machines, but the bulk of that comes from the ones controls them). Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
+
+> Humanity’s alienation from itself has gone so far that it can experience its own annihilation as an aesthetic pleasure of the highest order.
+> 
+> — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
+
+Through the machines, the human element and authenticity in the aura is perversed, estranged from us, reduced into weights in a neuro-network, much like how Hitler’s regime steps between the artist and the spectator. 
+In such spectacle, there is little difference between the prompter who understands but a fraction of the proof they claimed, and the spectators, who understands even less. No amount of flowery language attempting to blur the line between human and machine contribution can salvage that. 
+
+
+The cult value of math, born from the aura of math, sustained by mathematicians, absorbed by the public, now exploited by those whose machines threaten to replace us. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
+
+
+
+
+
+Championing the cult value of mathematics, the source of academic prestige, while feigning a nonchalance against academic prestige. 
+
+Anti establishment
+
+
+
+## Ego and the Cult of Science
+
+
+
+
+In trying to understand the ideologies of our future AI corporate overlords.
+I stumbled upon this thing called the “rationalist community”.
+Everying I know about them is against my will.
+
+overdosing on Gell-Mann amnesia
+
+A fetishization of the self as a genius lonly dissenter. Eliezer Yudkowsky
+
+
+
+Dario Amodei is no run-of-the-mill tech bro. He is tech bro Pro Max Ultra. 
+
+
+More ego, less math.
+
+
+People confuse ego with being egotistical.
+The ego is part of a healthy trio that makes up a self: the id, the ego, and the superego.
+
+## Mathematics for Exhibition
+
+What we now know today as mathematics
+
+exhibition
+
+That crazy idea in the back of your mind that you dismiss as crankery. 
+
+A mathematician is a philosopher who is paranoid about rigor? 
+
+Paracitic dependence on ritual
+
+meaningless abstraction
+
+Jacob Tsimerman claims 
+l'art pour l'art. 
+
+Mathematics is not ontologizable by any concrete framework. 
+
+Cryptography
+
+Philosophical justification for motivation. 
+
+Mathematicians should engage politically with the public. 
+
+## References
+
+{{< bibliography >}}
+  {{< bibitem key="Ben68" author="Walter Benjamin" type="incollection" booktitle="Illuminations" editor="Hannah Arendt" translator="Harry Zohn" publisher="Harcourt, Brace & World" address="New York" year="1968" pages="217–251" url="https://writing.upenn.edu/~taransky/Art%20in%20the%20age%20of%20mechanical.pdf" >}}
+  The Work of Art in the Age of Mechanical Reproduction
+  {{< /bibitem >}}
+  {{< bibitem key="Ben68b" author="Walter Benjamin" type="incollection" booktitle="Illuminations" editor="Hannah Arendt" translator="Harry Zohn" publisher="Harcourt, Brace & World" address="New York" year="1968" pages="155–200" url="https://rtraba.com/wp-content/uploads/2016/03/benjamin-walter-illuminations.pdf" >}}
+  On Some Motifs in Baudelaire
+  {{< /bibitem >}}
+  {{< bibitem key="Pos98" author="Carl J. Posy" type="article" journal="Science in Context" volume="11" number="2" pages="291–325" year="1998" doi="10.1017/S0269889700003021" >}}
+  Brouwer versus Hilbert: 1907–1928
+  {{< /bibitem >}}
+  {{< bibitem key="Deb14" author="Guy Debord" type="book" translator="Ken Knabb" publisher="Bureau of Public Secrets" address="Berkeley" year="2014" note="Originally published in French in 1967" url="https://www.bopsecrets.org/SI/debord/" >}}
+  The Society of the Spectacle
+  {{< /bibitem >}}
+  {{< bibitem key="BIZ37" type="article" journal="Berliner Illustrirte Zeitung" volume="46" number="29" year="1937" note="July 22 issue. Reproduced in German History in Documents and Images, image 3252 (bpk-Bildagentur, image no. 30028181)" url="https://germanhistorydocs.org/en/nazi-germany-1933-1945/ghdi:image-3252" urldate="December 10, 2026" >}}
+  Richtunggebende Werke für die deutsche Kunst
+  {{< /bibitem >}}
+  {{< bibitem key="USHMM37" type="misc" publisher="United States Holocaust Memorial Museum, Holocaust Encyclopedia" month="July" year="1937" note="Photograph, Munich Hofgarten. Courtesy of bpk-Bildagentur" url="https://encyclopedia.ushmm.org/content/en/photo/degenerate-art-exhibition" urldate="December 10, 2026" >}}
+  “Degenerate Art” Exhibition
+  {{< /bibitem >}}
+  {{< bibitem key="PdF37" type="article" journal="Il Popolo del Friuli" volume="6" number="229" month="September 24," year="1937" url="https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/popolo_del_friuli/1937/popolo_del_friuli_19370924.pdf" >}}
+  Mussolini inaugura le Mostre imperiali
+  {{< /bibitem >}}
+  {{< bibitem key="Kob16" author="Kumiko Kobayashi" type="article" journal="Studies in Art Education" volume="48" number="1" year="2016" pages="161–168" doi="10.19008/uaesj.48.161" >}}
+  Paintings and Wars II
+  {{< /bibitem >}}
+  {{< bibitem key="Ant26" type="online" author="Anthropic" month="January 22," year="2026" url="https://claude.com/resources/articles/building-agents-with-skills-equipping-agents-for-specialized-work" urldate="December 11, 2026" >}}
+  Building agents with Agent Skills: Equipping agents for specialized work
+  {{< /bibitem >}}
+  {{< bibitem key="Amo24" type="online" author="Dario Amodei" month="October" year="2024" url="https://darioamodei.com/essay/machines-of-loving-grace" urldate="December 11, 2026" >}}
+  Machines of Loving Grace
+  {{< /bibitem >}}
+  {{< bibitem key="Alp26b" type="misc" author="Levent Alpöge" publisher="X" month="October 6," year="2026" url="https://x.com/__alpoge__/status/2107616859595981117" urldate="December 11, 2026" >}}
+  Big, big, big, big props for quasiriemann and no Siegel zeroes…
+  {{< /bibitem >}}
+  {{< bibitem key="Alp26" type="online" author="Levent Alpöge" month="November 20," year="2026" url="https://alpo.ge/remark.pdf" urldate="December 11, 2026" >}}
+  A remark by Levent Alpöge
+  {{< /bibitem >}}
+  {{< bibitem key="Loi23" type="article" author="Connie Loizos" journal="TechCrunch" month="January 17," year="2023" note="StrictlyVC interview with Sam Altman" url="https://techcrunch.com/2023/01/17/that-microsoft-deal-isnt-exclusive-video-is-coming-and-more-from-openai-ceo-sam-altman/" urldate="December 11, 2026" >}}
+  Video is coming and more from OpenAI CEO Sam Altman
+  {{< /bibitem >}}
+{{< /bibliography >}}
