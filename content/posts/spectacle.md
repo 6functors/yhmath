@@ -1,6 +1,6 @@
 +++
 date = '2026-11-26T15:34:55-05:00'
-draft = false
+draft = true
 title = 'Mathematics as Spectacle'
 slug = '2747c31'
 aliases = ['/posts/work-of-math-age-of-reprod/']
