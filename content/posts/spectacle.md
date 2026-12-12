@@ -38,7 +38,7 @@ As mechanical reproduction and mass media have made images of art abundant, the 
 >
 > — Walter Benjamin, “On Some Motifs in Baudelaire” {{< cite key="Ben68b" note="p. 188" >}}
 
-The parallel with mathematics is striking. Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither. It is unsurprising that mathematicians mourn this loss.
+The parallel with mathematics is striking. Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither. It is unsurprising that mathematicians laments this loss.
 There is something deeply human in the aura of mathematics. 
 It is not just the aesthetic pleasure we take in the elegance of a proof or the profundity of a theory.
 Something beautiful happens when an idea you have been working out on your own finally takes shape. For a moment, you feel closer to mathematics itself. And when you work through another mathematician’s proof, you may catch a glimpse of what they once saw and feel a spiritual kinship with them, even if they have been dead for centuries.
@@ -111,13 +111,13 @@ In such spectacle, there is little difference between the ones who stage it (the
 Yet the prompters would have us applaud them, too. 
 It is futile, of course, for them to continue this game, to claim ever more glory for themselves or their machine.
 The cult value of math is dead, by their own hands. 
-No amount of flowery language attempting to blur the line between human and machine contributions can salvage that. 
 They would have to go after more and more prestigious problems, one millenium prize problem after another, and eventually, run out of prestige to feed on.
 
 What I find curious is the disdain for academia and academic norms that unites those who stage the spectacle and those who applaud it. 
 From the run-of-the-mill tech bro crying “Gatekeepers!” or “Math priests!” when mathematicians point out the blatant abuse of the very openness that made these machines possible, to researchers from frontier labs who quipped that “mathematicians are coping so hard they might abolish irrational numbers again and turn the field into a guild” {{< cite key="Kir26" >}}.
-There were mathematicians such as Terrence Tao who hoped that by engaging with these companies we might persuade them to be more transparent, but Prof. Tao has clearly not studied Walter Benjamin. 
-The cult value in a ritual is most effective when its source it is not shown. 
+Meanwhile, the companies behind such spectacles are rather less forthcoming with the full transcripts of their interactions with the machines, and all the more forthcoming with flowery language blurring the line between human and machine contributions.
+There were mathematicians such as Terence Tao who hoped that by engaging with these companies we might persuade them to be more transparent, but Prof. Tao has clearly not studied Walter Benjamin. 
+The cult value in a ritual is most effective when its source it is not shown — “what mattered was their existence, not their being on view.” 
 The less they are shown, the more mysterious they become. 
 When they are completely hidden, they can be anywhere. 
 
@@ -128,7 +128,7 @@ When they are completely hidden, they can be anywhere.
 
 There are, of course, structures of power in academia, and there needs to be an honest discussion about them. But in these cries of “Gatekeeping!” I hear no genuine desire for such a discussion. 
 What they really accuse us of is hoarding the cult value of mathematics — of refusing to share it with them. 
-It made no sense to me that one should put on a performance of nonchalance about academic prestige and yet be moved to poetry by the cult value of math — the very source of that prestige.
+It made little sense to me that one should put on a performance of nonchalance about academic prestige and yet be moved to poetry by the cult value of math — the very source of that prestige.
 It made even less sense to me that one should be moved to such poetry without ever having undertaken a long and arduous journey like Andrew Wiles’s — the very source of the aura.
 
 It is anti-elitist rhetoric in the service of a new elite. 
@@ -146,7 +146,7 @@ Who are we really handing it over to?
 > — Umberto Eco, “Ur-Fascism” {{< cite key="Eco95" note="§ 13" >}}
 
 
-The cult value of math, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those whose machines threaten to displace our agency and to do far worse. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
+The cult value of math, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those who threaten to displace our agency and to do far worse. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
 
 
 
@@ -155,12 +155,13 @@ The cult value of math, born of aura, upheld by mathematicians, absorbed by the 
 
 
 In the course of researching the ideologies of our future corporate overlords for this essay, I stumbled upon this thing called the “rationalist community”. Everything I know about them, I learned against my will.
+If you don’t know who they are (and I envy you), 
 
 overdosing on Gell-Mann amnesia
 
 Marinetti
 
-A fetishization of the self as a genius lonly dissenter. Eliezer Yudkowsky
+A fetish of the self as a genius lonly dissenter. Eliezer Yudkowsky
 
 
 **More ego, less math.**
@@ -190,7 +191,7 @@ Mathematics is the spontaneous interaction we have with the world and each other
 Jacob Tsimerman claims 
 l'art pour l'art. 
 
-Mathematics is not ontologizable by any concrete framework. 
+Mathematics is ontologizable by no concrete framework, no axioms one could write down on a piece of paper. 
 
 Cryptography
 
