@@ -134,11 +134,14 @@ It made even less sense to me that one should be moved to such poetry without ev
 It is anti-elitist rhetoric in the service of a new elite. 
 Except that what the old elite earn in a year, the new elite could afford to leave as a tip. 
 At the height of his power, a member of the old elite might get away with sexually harassing an undergraduate. His counterpart in the new elite might get away with helping to bomb children in Gaza {{< cite key="BMB25" >}}. This is not that original of an idea. The fascists were masters of this particular tactic. 
-Hitler was very enthusiastic about “democratizing art”.
+Hitler, too, was quite enthusiastic about the idea of *Kunst dem Volk* — art for the people.
+At the opening of the *Great German Art Exhibition* in 1937, Hitler declared that the artist creates “for the people” and promised that “it is the people who will henceforth be called upon again to judge his art” {{< cite key="Hit37" >}}.
 
+> Having lost their power of delegation, citizens do not act; they are only called on to play the role of the People. Thus the People is only a theatrical fiction.
+>
+> — Umberto Eco, “Ur-Fascism” {{< cite key="Eco95" note="§ 13" >}}
 
-
-The cult value of math, born from aura, sustained by mathematicians, absorbed by the public, and now finally exploited by those whose machines threaten to displace our agency and potentially do much worse things. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
+The cult value of math, born from aura, upholded by mathematicians, absorbed by the public, and now finally exploited by those whose machines threaten to displace our agency and potentially do far worse. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
 
 
 
@@ -147,8 +150,7 @@ The cult value of math, born from aura, sustained by mathematicians, absorbed by
 
 
 
-Lately, in trying to research the ideologies of our future corporate overlords, 
-I stumbled upon this thing called the “rationalist community”.
+In the process of writing this article, in trying to research the ideologies of our future corporate overlords, I stumbled upon this thing called the “rationalist community”.
 Everying I know about them is against my will.
 
 overdosing on Gell-Mann amnesia
@@ -156,7 +158,7 @@ overdosing on Gell-Mann amnesia
 A fetishization of the self as a genius lonly dissenter. Eliezer Yudkowsky
 
 
-More ego, less math.
+**More ego, less math.**
 
 
 People confuse ego with being egotistical.
@@ -175,6 +177,8 @@ A mathematician is a philosopher who is paranoid about rigor?
 Paracitic dependence on ritual
 
 meaningless abstraction
+
+I reject the notion of an “industrial age” of mathematics. 
 
 Mathematics is the spontaneous interaction 
 
@@ -244,5 +248,11 @@ Platonism is cult value of mathematics internalized.
   {{< /bibitem >}}
   {{< bibitem key="BMB25" type="article" author="Michael Biesecker, Sam Mednick, and Garance Burke" journal="The Associated Press" month="February 18," year="2025" url="https://apnews.com/article/israel-palestinians-ai-technology-737bc17af7b03e98c29cec4e15d0f108" urldate="December 11, 2026" >}}
   As Israel uses US-made AI models in war, concerns arise about tech’s role in who lives and who dies
+  {{< /bibitem >}}
+  {{< bibitem key="Hit37" type="misc" author="Adolf Hitler" publisher="German History in Documents and Images" month="July 18," year="1937" note="English translation by the staff of the German Historical Institute" url="https://germanhistorydocs.org/en/nazi-germany-1933-1945/ghdi:document-1577" urldate="December 12, 2026" >}}
+  Hitler’s Speech at the Opening of the House of German Art in Munich
+  {{< /bibitem >}}
+  {{< bibitem key="Eco95" type="article" author="Umberto Eco" journal="The New York Review of Books" month="June 22," year="1995" url="https://www.nybooks.com/articles/1995/06/22/ur-fascism/" urldate="December 12, 2026" >}}
+  Ur-Fascism
   {{< /bibitem >}}
 {{< /bibliography >}}
