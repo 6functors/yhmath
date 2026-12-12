@@ -10,7 +10,7 @@ aliases = ['/posts/work-of-math-age-of-reprod/']
 That which withers in the age of mechanical reproduction is the aura of the work of art. This is a symptomatic process whose significance points beyond the realm of art.
 {{< /pullquote >}}
 
-For the longest time, we mathematicians have had the luxury of being complacent about our self-preceived role in the world, without ever pausing to ask deeper questions about it — “a mathematician is a machine for turning coffee into theorems”, in the words of Alfréd Rényi.
+For the longest time, we mathematicians have had the luxury of being complacent about our supposed role in the world — “a mathematician is a machine for turning coffee into theorems”, in the words of Alfréd Rényi.
 This is no longer the case, for reasons we all know — trillion dollar companies now have actual machines that can turn electricity, along with the world’s ecological future and people’s livelihoods, into theorems.
 Karmically, we are now forced to confront philosophical questions about our role and our work — questions we have long shunned.
 I propose that the most important branch of mathematics right now is philosophy of mathematics, and I urge my fellow mathematicians to think more deeply about how our work relates to the world.
@@ -38,8 +38,7 @@ As mechanical reproduction and mass media have made images of art abundant, the 
 >
 > — Walter Benjamin, “On Some Motifs in Baudelaire” {{< cite key="Ben68b" note="p. 188" >}}
 
-The parallel with mathematics is striking. Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither. 
-
+The parallel with mathematics is striking. Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither. It is unsurprising that mathematicians mourn this loss.
 There is something deeply human in the aura of mathematics. 
 It is not just the aesthetic pleasure we take in the elegance of a proof or the profundity of a theory.
 Something beautiful happens when an idea you have been working out on your own finally takes shape. For a moment, you feel closer to mathematics itself. And when you work through another mathematician’s proof, you may catch a glimpse of what they once saw and feel a spiritual kinship with them, even if they have been dead for centuries.
@@ -78,7 +77,7 @@ Fascism gives people the expression of power without actual power.
 >
 > — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
 
-This is, what Guy Debord calls, a *spectacle* {{< cite key="Deb14" >}}. Through what they put on display, those who stage a spectacle can make their own measure of greatness seem like one we all share. And when we see ourselves in the greatness on display, admiring it becomes a way of admiring ourselves. A sly move indeed, and an especially effective one to those who felt ostracized, wronged, or underappriciated, since a group of similar thinking people offers identity, validation, and a refuge for insecurity. 
+This is, what Guy Debord calls, a *spectacle* {{< cite key="Deb14" >}}. Through what they put on display, those who stage a spectacle can make their own measure of greatness seem like one we all share. And when we see ourselves in the greatness on display, admiring it becomes a way of admiring ourselves. A sly move indeed, and an especially effective one to those who felt ostracized, wronged, or underappriciated, since a group of similar thinking people offers identity, validation, and a refuge for their insecurity. 
 
 > The spectacle is the ruling order’s nonstop discourse about itself, its never-ending monologue of self-praise, its self-portrait at the stage of totalitarian domination of all aspects of life.
 >
@@ -99,38 +98,49 @@ In such spectacles, the cult value of art reaches its peak and the aura of art i
 > 
 > — Guy Debord, The Society of the Spectacle,
 
-We live in an age when mathematics is becoming a spectacle, staged by you-know-who, with the usual tech bros in the front row, who treat it paradoxically with both reverence and philistinism.
-No one applauds a proof more loudly or shows less inclination to read it.
-This sentiment, amplified by Elon Musk tweet, echoed 
+We live in an age when mathematics is becoming a spectacle, staged by you-know-who, with the usual “tech bros” in the front row, who treat it paradoxically with both reverence and philistinism.
+No one applauds a proof more loudly or shows less inclination to read it. It came as no surprise of course, that those who stage this spectacle make so much of the cult value of math. From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}} (there are existential risks of those machines, but the bulk of that comes from the ones controls them). Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
 
+> Humanity’s alienation from itself has gone so far that it can experience its own annihilation as an aesthetic pleasure of the highest order.
+> 
+> — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
 
-The lack of transparancy of those companies mirrors uncannily the words of Benjamin again. 
+As the regime steps between the viewer and the artist, so the owners of the machines steps between one mathematician and another. And the human element that gives the aura its authenticity is perverted, estranged from us, reduced to weights in a neural network. 
+
+In such spectacle, there is little difference between the ones who stage it (the prompters) who understands but a fraction of the proof they claimed, and the spectators, who understands even less. 
+Yet the prompters would have us applaud them, too. 
+It is futile, of course, for them to continue this game, to claim ever more glory for themselves or their machine.
+The cult value of math is dead, by their own hands. 
+No amount of flowery language attempting to blur the line between human and machine contributions can salvage that. 
+They would have to go after more and more prestigious problems, one millenium prize problem after another, and eventually, run out of prestige to feed on.
+
+What I find curious is the disdain for academia and academic norms that unites those who stage the spectacle and those who applaud it. 
+From the run-of-the-mill tech bro crying “Gatekeepers!” or “Math priests!” when mathematicians point out the blatant abuse of the very openness that made these machines possible, to researchers from frontier labs who quipped that “mathematicians are coping so hard they might abolish irrational numbers again and turn the field into a guild” {{< cite key="Kir26" >}}.
+There were mathematicians such as Terrence Tao who hoped that by engaging with these companies we might persuade them to be more transparent, but Prof. Tao has clearly not studied Walter Benjamin. 
+The cult value in a ritual is most effective when its source it is not shown. 
+The less they are shown, the more mysterious they become. 
+When they are completely hidden, they can be anywhere. 
 
 
 > Today the cult value would seem to demand that the work of art remain hidden. Certain statues of gods are accessible only to the priest in the cella; certain Madonnas remain covered nearly all year round; certain sculptures on medieval cathedrals are invisible to the spectator on ground level. 
 > 
 > — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
 
-
-It came as no surprise of course, that those who stage this spectacle make so much of the cult value of math. From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}} (there are existential risks of those machines, but the bulk of that comes from the ones controls them). Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
-
-> Humanity’s alienation from itself has gone so far that it can experience its own annihilation as an aesthetic pleasure of the highest order.
-> 
-> — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
-
-Through the machines, the human element and authenticity in the aura is perversed, estranged from us, reduced into weights in a neuro-network, much like how Hitler’s regime steps between the artist and the spectator. 
-In such spectacle, there is little difference between the prompter who understands but a fraction of the proof they claimed, and the spectators, who understands even less. No amount of flowery language attempting to blur the line between human and machine contribution can salvage that. 
-
-
-The cult value of math, born from the aura of math, sustained by mathematicians, absorbed by the public, now exploited by those whose machines threaten to replace us. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
-
-
-
+There are of course, structures of power in academia. Anti-elitist rhetoric in the service of a new elite
 
 
 Championing the cult value of mathematics, the source of academic prestige, while feigning a nonchalance against academic prestige. 
 
-Anti establishment
+
+
+The cult value of math, born from aura, sustained by mathematicians, absorbed by the public, now exploited by those whose machines threaten to displace our agency. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
+
+
+
+Platonism is mathematician's internalized cult value. 
+
+
+
 
 
 
@@ -146,10 +156,6 @@ Everying I know about them is against my will.
 overdosing on Gell-Mann amnesia
 
 A fetishization of the self as a genius lonly dissenter. Eliezer Yudkowsky
-
-
-
-Dario Amodei is no run-of-the-mill tech bro. He is tech bro Pro Max Ultra. 
 
 
 More ego, less math.
@@ -179,9 +185,13 @@ Mathematics is not ontologizable by any concrete framework.
 
 Cryptography
 
+Do not despair. 
+
 Philosophical justification for motivation. 
 
 Mathematicians should engage politically with the public. 
+
+Wittgenstein Deleuze. 
 
 ## References
 
@@ -224,5 +234,8 @@ Mathematicians should engage politically with the public.
   {{< /bibitem >}}
   {{< bibitem key="Loi23" type="article" author="Connie Loizos" journal="TechCrunch" month="January 17," year="2023" note="StrictlyVC interview with Sam Altman" url="https://techcrunch.com/2023/01/17/that-microsoft-deal-isnt-exclusive-video-is-coming-and-more-from-openai-ceo-sam-altman/" urldate="December 11, 2026" >}}
   Video is coming and more from OpenAI CEO Sam Altman
+  {{< /bibitem >}}
+  {{< bibitem key="Kir26" type="misc" author="Andreas Kirsch" publisher="X" month="October 8," year="2026" url="https://x.com/blackhc/status/2108110997399785595" urldate="December 11, 2026" >}}
+  Mathematicians are coping so hard they might abolish irrational numbers again…
   {{< /bibitem >}}
 {{< /bibliography >}}
