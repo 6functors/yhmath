@@ -67,7 +67,7 @@ However, just because there is cult value associated with aura does not mean we 
 
 Take Fermat’s Last Theorem for example. The cult value of Wiles’s proof lies in our celebration of his achievement, while its aura stems from the years he spent slowly coming to understand why the theorem is true. When we follow his reasoning and one of his ideas finally clicks for us, we share in something of that journey. Aura is the human element — an authenticity that resonates through time and space — and math is the medium through which we experience it. And it need not be something as grand as FLT, microscopic moments of authenticity such as these happen day to day in mathematical life.  With the advent of the mechanical reproduction of proofs, this aura withers as we grow reluctant to share our ideas and turn to machines for the help we once sought from one another. When we mourn, we mourn the loss of aura, not the loss of cult value.
 
-## Mathematics as Spectacle
+## The Spectacle
 
 In his essay, Benjamin warns about fascism and its *aestheticization of politics*, enabled by technologies of mechanical reproduction. 
 Imagine standing in a crowd at a mass rally, all you can see is the people around you. However, later in a newsreel, you see what the camera saw from above: the immense crowd of which you were a part. What fascism offers you, in Benjamin’s account, is the chance to marvel at your own collective power while someone else decides how it will be used. 
@@ -136,12 +136,17 @@ Except that what the old elite earn in a year, the new elite could afford to lea
 At the height of his power, a member of the old elite might get away with sexually harassing an undergraduate. His counterpart in the new elite might get away with helping to bomb children in Gaza {{< cite key="BMB25" >}}. This is not that original of an idea. The fascists were masters of this particular tactic. 
 Hitler, too, was quite enthusiastic about the idea of *Kunst dem Volk* — art for the people.
 At the opening of the *Great German Art Exhibition* in 1937, Hitler declared that the artist creates “for the people” and promised that “it is the people who will henceforth be called upon again to judge his art” {{< cite key="Hit37" >}}.
+Needless to say, art and art criticism suffered under him. So did the artists and the critics.
+Fascism declares that art belongs to the people. The right to speak for the people, however, belongs to the Party.
+This, to me, is a chilling reminder of those who advocate the handover of mathematical discovery to the machines, in the name of “democratizing mathematics”.
+Who are we really handing it over to? 
 
 > Having lost their power of delegation, citizens do not act; they are only called on to play the role of the People. Thus the People is only a theatrical fiction.
 >
 > — Umberto Eco, “Ur-Fascism” {{< cite key="Eco95" note="§ 13" >}}
 
-The cult value of math, born from aura, upholded by mathematicians, absorbed by the public, and now finally exploited by those whose machines threaten to displace our agency and potentially do far worse. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
+
+The cult value of math, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those whose machines threaten to displace our agency and to do far worse. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
 
 
 
@@ -149,11 +154,11 @@ The cult value of math, born from aura, upholded by mathematicians, absorbed by 
 
 
 
-
-In the process of writing this article, in trying to research the ideologies of our future corporate overlords, I stumbled upon this thing called the “rationalist community”.
-Everying I know about them is against my will.
+In the course of researching the ideologies of our future corporate overlords for this essay, I stumbled upon this thing called the “rationalist community”. Everything I know about them, I learned against my will.
 
 overdosing on Gell-Mann amnesia
+
+Marinetti
 
 A fetishization of the self as a genius lonly dissenter. Eliezer Yudkowsky
 
@@ -180,7 +185,7 @@ meaningless abstraction
 
 I reject the notion of an “industrial age” of mathematics. 
 
-Mathematics is the spontaneous interaction 
+Mathematics is the spontaneous interaction we have with the world and each other. 
 
 Jacob Tsimerman claims 
 l'art pour l'art. 
