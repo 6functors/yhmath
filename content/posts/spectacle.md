@@ -32,7 +32,7 @@ Before the widespread use of mechanical reproduction, to see the Mona Lisa, you 
 >
 > — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
 
-As mechanical reproduction and mass media have made images of art abundant, the aura of the original has diminished. Indeed, there is something very romantic about the aura of the original, a kind of beauty no replica possesses. When you stand before it, knowing that someone poured their soul into it, you feel a connection with the unique psychological journey they went through. 
+As mechanical reproduction and mass media have made images of art abundant, the aura of the original has diminished. Indeed, there is something very romantic about the aura of the original, a kind of beauty no replica possesses. When you stand before it, knowing that someone poured their soul into it, you feel a connection with the unique psychological journey they went through. When we look at it, it looks back at us in return. 
 
 > Experience of the aura thus rests on the transposition of a response common in human relationships to the relationship between the inanimate or natural object and man. The person we look at, or who feels he is being looked at, looks at us in turn. To perceive the aura of an object we look at means to invest it with the ability to look at us in return.
 >
@@ -105,7 +105,7 @@ No one applauds a proof more loudly or shows less inclination to read it. It cam
 > 
 > — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
 
-As the regime steps between the viewer and the artist, so the owners of the machines steps between one mathematician and another. And the human element that gives the aura its authenticity is perverted, estranged from us, reduced to weights in a neural network. 
+As the regimes step between the viewer and the artist, so the owners of the machines steps between one mathematician and another. And the human element that gives the aura its authenticity is perverted, estranged from us, reduced to weights in a neural network. It puzzles me how some people do not sense this discomfort. 
 
 In such spectacle, there is little difference between the ones who stage it (the prompters) who understands but a fraction of the proof they claimed, and the spectators, who understands even less. 
 Yet the prompters would have us applaud them, too. 
@@ -126,21 +126,19 @@ When they are completely hidden, they can be anywhere.
 > 
 > — Walter Benjamin, The Work of Art in the Age of Mechanical Reproduction
 
-There are of course, structures of power in academia. Anti-elitist rhetoric in the service of a new elite
+There are, of course, structures of power in academia, and there needs to be an honest discussion about them. But in these cries of “Gatekeeping!” I hear no genuine desire for such a discussion. 
+What they really accuse us of is hoarding the cult value of mathematics — of refusing to share it with them. 
+It made no sense to me that one should put on a performance of nonchalance about academic prestige and yet be moved to poetry by the cult value of math — the very source of that prestige.
+It made even less sense to me that one should be moved to such poetry without ever having undertaken a long and arduous journey like Andrew Wiles’s — the very source of the aura.
 
-
-Championing the cult value of mathematics, the source of academic prestige, while feigning a nonchalance against academic prestige. 
-
-
-
-The cult value of math, born from aura, sustained by mathematicians, absorbed by the public, now exploited by those whose machines threaten to displace our agency. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
-
-
-
-Platonism is mathematician's internalized cult value. 
+It is anti-elitist rhetoric in the service of a new elite. 
+Except that what the old elite earn in a year, the new elite could afford to leave as a tip. 
+At the height of his power, a member of the old elite might get away with sexually harassing an undergraduate. His counterpart in the new elite might get away with helping to bomb children in Gaza {{< cite key="BMB25" >}}. This is not that original of an idea. The fascists were masters of this particular tactic. 
+Hitler was very enthusiastic about “democratizing art”.
 
 
 
+The cult value of math, born from aura, sustained by mathematicians, absorbed by the public, and now finally exploited by those whose machines threaten to displace our agency and potentially do much worse things. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
 
 
 
@@ -149,7 +147,7 @@ Platonism is mathematician's internalized cult value.
 
 
 
-In trying to understand the ideologies of our future AI corporate overlords.
+Lately, in trying to research the ideologies of our future corporate overlords, 
 I stumbled upon this thing called the “rationalist community”.
 Everying I know about them is against my will.
 
@@ -162,7 +160,7 @@ More ego, less math.
 
 
 People confuse ego with being egotistical.
-The ego is part of a healthy trio that makes up a self: the id, the ego, and the superego.
+The ego is part of a healthy trio that makes up a psyche: the id, the ego, and the superego.
 
 ## Mathematics for Exhibition
 
@@ -178,6 +176,8 @@ Paracitic dependence on ritual
 
 meaningless abstraction
 
+Mathematics is the spontaneous interaction 
+
 Jacob Tsimerman claims 
 l'art pour l'art. 
 
@@ -187,11 +187,15 @@ Cryptography
 
 Do not despair. 
 
+I would consider myself someone who hates to care about politics. 
+
 Philosophical justification for motivation. 
 
 Mathematicians should engage politically with the public. 
 
 Wittgenstein Deleuze. 
+
+Platonism is cult value of mathematics internalized. 
 
 ## References
 
@@ -237,5 +241,8 @@ Wittgenstein Deleuze.
   {{< /bibitem >}}
   {{< bibitem key="Kir26" type="misc" author="Andreas Kirsch" publisher="X" month="October 8," year="2026" url="https://x.com/blackhc/status/2108110997399785595" urldate="December 11, 2026" >}}
   Mathematicians are coping so hard they might abolish irrational numbers again…
+  {{< /bibitem >}}
+  {{< bibitem key="BMB25" type="article" author="Michael Biesecker, Sam Mednick, and Garance Burke" journal="The Associated Press" month="February 18," year="2025" url="https://apnews.com/article/israel-palestinians-ai-technology-737bc17af7b03e98c29cec4e15d0f108" urldate="December 11, 2026" >}}
+  As Israel uses US-made AI models in war, concerns arise about tech’s role in who lives and who dies
   {{< /bibitem >}}
 {{< /bibliography >}}
