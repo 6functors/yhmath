@@ -67,7 +67,7 @@ Take Fermat’s Last Theorem for example. The cult value of Wiles’s proof lies
 
 ## The Spectacle
 
-In his essay, Benjamin warns about fascism and its *aestheticization of politics*, enabled by technologies of mechanical reproduction. 
+In his essay, Benjamin warns about fascism and its *aestheticization of politics*, made enormously more effective by technologies of mechanical reproduction.
 Imagine standing in a crowd at a mass rally, all you can see is the people around you. However, later in a newsreel, you see what the camera saw from above: the immense crowd of which you were a part. What fascism offers you, in Benjamin’s account, is the chance to marvel at your own collective power while someone else decides how it will be used. 
 Fascism gives people the expression of power without actual power. 
 
@@ -81,7 +81,17 @@ This is, what Guy Debord calls, a *spectacle* {{< cite key="Deb14" >}}. Through 
 >
 > — Guy Debord, The Society of the Spectacle
 
-Turning art into spectacle is a tactic frequently employed by fascist regimes. In 1937, Hitler’s regime opened two art exhibitions in Munich. One, the *Great German Art Exhibition*, displayed statues with the idealized proportions of ancient Greek sculpture and portraits of German farmers painted in a style familiar from centuries of European art {{< cite key="BIZ37" >}}. The other, *Degenerate Art*, displayed modernist works confiscated from German museums for public ridicule {{< cite key="USHMM37" >}}. Mussolini did something similar in Rome that same year {{< cite key="PdF37" >}}, as did Imperial Japan in 1943 {{< cite key="Kob16" note="p. 163" >}}.
+Turning art into spectacle is a tactic frequently employed by fascist regimes. In 1937, Hitler’s regime opened two art exhibitions in Munich. One, the *Great German Art Exhibition*, displayed statues with the idealized proportions of ancient Greek sculpture and portraits of German farmers painted in a style familiar from centuries of European art {{< cite key="BIZ37" >}}. 
+The other, *Degenerate Art*, displayed modernist works confiscated from German museums for public ridicule {{< cite key="USHMM37" >}}. 
+Mussolini did something similar in Rome that same year {{< cite key="PdF37" >}}, as did Imperial Japan in 1943 {{< cite key="Kob16" note="p. 163" >}}. 
+You did not have to go to Munich to see portraits of the farmers. Four days after the exhibition opened, with the power of photomechanical reproduction, they were already on the pages of the *Berliner Illustrirte Zeitung* {{< cite key="BIZ37" >}}. The painting came to you, and with it came instructions on how to look at it.
+
+{{< figure
+  id="fig-great-german-art-exhibition"
+  src="https://germanhistorydocs.org/media/volume-7/image-3252/4173_ca_object_representations_media_4770_frontend.jpg"
+  alt="Two facing magazine pages reproduce seven paintings. A group of farmers appears on the left page and a large portrait of Hitler in uniform on the right."
+  caption="The *Berliner Illustrirte Zeitung* on the *Great German Art Exhibition*, July 22, 1937. The caption to *Group of Farmers* (left page, upper right) praises Adolf Wissel for “working in the spirit of the Old Masters”. © bpk / Staatsbibliothek zu Berlin. [Scan and translation](https://germanhistorydocs.org/en/nazi-germany-1933-1945/ghdi:image-3252)."
+  width="100%">}}
 
 {{< figure
   id="fig-degenerate-art-exhibition"
@@ -105,7 +115,7 @@ No one applauds a proof more loudly or shows less inclination to read it. It cam
 
 As the regimes step between the viewer and the artist, so the owners of the machines steps between one mathematician and another. And the human element that gives the aura its authenticity is perverted, estranged from us, reduced to weights in a neural network. It puzzles me how some people do not sense this discomfort. 
 
-In such spectacle, there is little difference between the ones who stage it (the prompters) who understands but a fraction of the proof they claimed, and the spectators, who understands even less. 
+In such spectacle, there is little difference between the ones who stage it (the prompters) who understands but a tiny fraction of the proof they claimed, and the spectators, who understands even less. 
 Yet the prompters would have us applaud them, too. 
 It is futile, of course, for them to continue this game, to claim ever more glory for themselves or their machine.
 The cult value of math is dead, by their own hands. 
@@ -153,11 +163,10 @@ The cult value of math, born of aura, upheld by mathematicians, absorbed by the 
 
 
 In the course of researching the ideologies of our future corporate overlords for this essay, I stumbled upon this thing called the “rationalist community”. 
-Everything I know about them, I learned against my will. 
+Their rationalism is not to be confused with rationalism in the traditional philosophical sense, as opposed to empiricism.
 The rationalist community is, in part, an outgrowth of the New Atheism movement, exemplified by the likes of Richard Dawkins and Sam Harris. 
 It coalesced around online forums such as LessWrong, whose readership is drawn predominantly from STEM fields.
 They have quite the extended family — transhumanists, effective altruists, longtermists, singularitarians, and so on.
-Their rationalism is not to be confused with rationalism in the traditional philosophical sense, as opposed to empiricism.
 Dario Amodei, CEO of the company behind the proof of the Riemann hypothesis, has a long history in these circles. 
 
 Now, perhaps I’m not online enough to pass judgement on their ideology, but in reading them I find one persistent theme. 
@@ -167,41 +176,64 @@ They often dismiss the methods of inquiry employed in the humanities as unduly c
 It is, I think, a profound mistake to suppose that rationality requires the suppression of emotion.
 In my experience, studying mathematics calls upon the imagination and the emotions as much as it does our powers of reasoning.
 In human affairs, how do you even begin to understand a problem, let alone solve it, without a great deal of empathy and emotional sensitivity?
-Had this community remained a niche on these internet forums, I wouldn’t have batted an eye.
+Had this community remained a niche on these forums, I wouldn’t have batted an eye.
 But some of the people who frequent these circles now wield an uncomfortable amount of power, such as Greg Brockman, Peter Thiel, and Dustin Moskovitz. 
 We should be suspicious of them when they say “It’s really team humanity” {{< cite key="Zef26" >}}, just as we should be suspicious of fascists when they say “It’s really for the People.”
 
 
 I believe there is a real danger in trying to reduce human affairs to a set of problems that can be solved with enough science, enough rigour, enough “rationality” — and in hoping that some future “superintelligence” will solve them all for us.
 One can’t help but wonder whether the very notion of “superintelligence” is itself born of the cult value of science.
+They overestimate how far the scientific method can take us in the messy and unpredictable business of human affairs.
+And they severely overestimate the power of “intelligence” — a ludicrously ill-defined term that reeks of cult value.
 Like mathematics, the other sciences have their own myths of genius.
-Little wonder, then, that the fetishization of the self as the lone genius, the lonely dissenter, should be so prevalent among rationalists. 
+Little wonder, then, that the fetishization of the self as the lone genius, the lonely dissenter, should be so prevalent among them. 
+Look no further than Eliezer Yudkowsky, the founder of LessWrong. 
+What I find particularly interesting is his choice of words in *The Level Above Mine* {{< cite key="Yud08" >}}, where he speaks of E. T. Jaynes’s “aura of formidability”. Aura, mind you, is his word.
 
-
-
-
-Gell—Mann amnesia
-
-Marinetti
-
-
-
-
+I find it particularly ironic, then, to hear some of these very people tell mathematicians, “More math, less ego.”
+There are mathematicians who agree with them too, who wish for an egoless creditless mathematics. 
+Here, I must emphatically advocate the opposite slogan. 
 **More ego, less math.**
+We had enough math lately. 
+Machines are churning out an obscene amount of slop as I write. 
+The ego, on the other hand, is part of a healthy trio that makes up the human psyche: the id, the ego, and the superego.
+People often confuse “having an ego” with “being egotistical.”
+I think having an ego is not just healthy but necessary if one is to do good mathematics.
+Good mathematics, like good art, comes from searching deeply within oneself, as Grothendieck has taught us. 
+
+> I simply trusted, as I had before, the humble voice of things, and followed that within me which knew how to listen.
+>
+> — Alexandre Grothendieck, *Récoltes et Semailles* {{< cite key="Gro86" note="§ 2.11, p. 37" >}}
+
+It is the people who tell you not to have an ego that you should be wary of.
+Here I am reminded of one man in particular — Filippo Tommaso Marinetti, the Italian poet, founder of Futurism and an ally of Mussolini.
+In his 1912 Technical Manifesto of Futurist Literature, Marinetti declared, “Destroy the “I” in literature: that is, all psychology.”
+In its place, he proposed “the lyrical obsession with matter”.
+
+This is why I am strongly in favor of human agency and human authorship in mathematics. 
 
 
-People confuse ego with being egotistical.
-The ego is part of a healthy trio that makes up a psyche: the id, the ego, and the superego.
+Gell-Mann amnesia
+
+
+I was hesitant to write this article, for fear that analogies with fascism would be too inflammatory. 
+Hereby I must stress that I am by no means accusing anyone of such extreme ideology. 
+I simply want to point out that there are an uncomfortable amount of similarities between the tactics employed. 
+
 
 ## Mathematics for Exhibition
 
 What we now know today as mathematics
 
+Mathematical ability is not a linearly ordered set. 
+I propose each person’s mathematical ability is a unique high dimensional manifold. 
+Academic selection projects them down to one dimensions
+
 exhibition
 
 That crazy idea in the back of your mind that you dismiss as crankery. 
 
-A mathematician is a philosopher who is paranoid about rigor? 
+Is it not apt to say that a mathematician is a philosopher who is paranoid about rigor? 
 
 Paracitic dependence on ritual
 
@@ -219,10 +251,14 @@ Jacob Tsimerman claims
 l'art pour l'art. 
 
 Perhaps we have been immersed in dogma for so long that we forget one simple fact. 
-Mathematics is never ontologized by the ZFC axioms, nor Lean’s Calculus of Construction, or any rigorous set of rules one can write down on a piece of paper. 
+Mathematics is never ontologized by the ZFC axioms, nor Lean’s Calculus of Construction, nor any dogmatic set of rules one can write down on a piece of paper. 
 Mathematics is the spontaneous intellectual interaction we have with the world and with each other. 
 
 Cryptography
+
+We should not thank these companies. 
+
+Abolish fields medal, awards with age limit that perpetuate the myth of the lone genius. 
 
 Do not despair. 
 
@@ -292,5 +328,11 @@ Platonism is a symptom of the cult value of mathematics internalized.
   {{< /bibitem >}}
   {{< bibitem key="Zef26" type="article" author="Maxwell Zeff" journal="WIRED" month="February 12," year="2026" note="Discussing his political donations, Greg Brockman said, “It’s really team humanity”" url="https://www.wired.com/story/openai-president-greg-brockman-political-donations-trump-humanity/" urldate="December 12, 2026" >}}
   OpenAI’s President Gave Millions to Trump. He Says It’s for Humanity
+  {{< /bibitem >}}
+  {{< bibitem key="Yud08" type="misc" author="Eliezer Yudkowsky" publisher="LessWrong" month="September 26," year="2008" url="https://www.lesswrong.com/posts/kXSETKZ3X9oidMozA/the-level-above-mine" urldate="December 12, 2026" >}}
+  The Level Above Mine
+  {{< /bibitem >}}
+  {{< bibitem key="Gro86" author="Alexandre Grothendieck" type="book" translator="Saad Slaoui and Jackson Van Dyke" year="1986" note="English translation in progress" url="https://web.ma.utexas.edu/users/slaoui/notes/recoltes_et_semailles.pdf#page=37" urldate="December 13, 2026" >}}
+  Récoltes et Semailles
   {{< /bibitem >}}
 {{< /bibliography >}}
