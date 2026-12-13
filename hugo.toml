@@ -3,7 +3,7 @@ enableGitInfo = true
 enableRobotsTXT = true
 hasCJKLanguage = true
 locale = 'en-us'
-title = 'Yunhai Xiang'
+title = 'Yun-Hai Hsiang'
 theme = 'texify'
 ignoreLogs = ['warning-goldmark-raw-html']
 
@@ -44,12 +44,12 @@ categories = "categories"
   keepWhitespace = true
 
 [author]
-name = "Yunhai Xiang"
+name = "Yun-Hai Hsiang"
 
 [params]
 postsPerPage = 10
-title = "Yunhai Xiang"
-author = "Yunhai Xiang"
+title = "Yun-Hai Hsiang"
+author = "Yun-Hai Hsiang"
 description = ""
 footnote = """
 Powered by  <a class=link href=https://gohugo.io target=_blank rel=noopener>Hugo</a>
