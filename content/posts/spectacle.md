@@ -24,7 +24,6 @@ But I’m not here today to settle these questions. What I do want to say is thi
 
 One of my favorite works of philosophy is Walter Benjamin’s *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" >}}, first drafted in 1935. 
 By mechanical reproduction, Benjamin refers to technologies such as photography and film, both relatively new technologies in his day. They made it possible to capture a face, an artwork, or a performance, reproduce its image on a mass scale, and bring it before vast audiences far removed from the original scene. Thus began the era of *mass media*. 
-
 For Benjamin, these technologies transformed both the making and the experience of art.
 Before the widespread use of mechanical reproduction, to see the Mona Lisa, you would have to go to the Louvre in Paris and be in its physical presence, or its *aura*, as Benjamin would say – it is “the unique presence of the artwork in space and time.”
 
@@ -41,8 +40,7 @@ As mechanical reproduction and mass media have made images of art abundant, the 
 The parallel with mathematics is striking. Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither. It is unsurprising that mathematicians laments this loss.
 There is something deeply human in the aura of mathematics. 
 It is not just the aesthetic pleasure we take in the elegance of a proof or the profundity of a theory.
-Something beautiful happens when an idea you have been working out on your own finally takes shape. For a moment, you feel closer to mathematics itself. And when you work through another mathematician’s proof, you may catch a glimpse of what they once saw and feel a spiritual kinship with them, even if they have been dead for centuries.
-
+Something beautiful happens when things click in your head, when you feel what other mathematicians have felt. For a moment, you feel close to them on a spiritual level — even to those who have been dead for centuries.
 Benjamin feels much the same way about art. He finds something deeply human in the last traces of aura in early photographic portraits. It is there that we find, in his words, “incomparable beauty.”
 
 >It is no accident that the portrait was the focal point of early photography. The cult of remembrance of loved ones, absent or dead, offers a last refuge for the cult value of the picture. For the last time the aura emanates from the early photographs in the fleeting expression of a human face. This is what constitutes their melancholy, incomparable beauty.
@@ -96,7 +94,7 @@ In such spectacles, the cult value of art reaches its peak and the aura of art i
 
 > The passive acceptance it demands is already effectively imposed by its monopoly of appearances, its manner of appearing without allowing any reply.
 > 
-> — Guy Debord, The Society of the Spectacle,
+> — Guy Debord, The Society of the Spectacle
 
 We live in an age when mathematics is becoming a spectacle, staged by you-know-who, with the usual “tech bros” in the front row, who treat it paradoxically with both reverence and philistinism.
 No one applauds a proof more loudly or shows less inclination to read it. It came as no surprise of course, that those who stage this spectacle make so much of the cult value of math. From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}} (there are existential risks of those machines, but the bulk of that comes from the ones controls them). Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
@@ -129,7 +127,7 @@ When they are completely hidden, they can be anywhere.
 There are, of course, structures of power in academia, and there needs to be an honest discussion about them. But in these cries of “Gatekeeping!” I hear no genuine desire for such a discussion. 
 What they really accuse us of is hoarding the cult value of mathematics — of refusing to share it with them. 
 It made little sense to me that one should put on a performance of nonchalance about academic prestige and yet be moved to poetry by the cult value of math — the very source of that prestige.
-It made even less sense to me that one should be moved to such poetry without ever having undertaken a long and arduous journey like Andrew Wiles’s — the very source of the aura.
+It made even less sense to me that one should be moved to such poetry without ever having undertaken a long and arduous mental journey like Andrew Wiles’s — the very source of the aura.
 
 It is anti-elitist rhetoric in the service of a new elite. 
 Except that what the old elite earn in a year, the new elite could afford to leave as a tip. 
@@ -138,7 +136,7 @@ Hitler, too, was quite enthusiastic about the idea of *Kunst dem Volk* — art f
 At the opening of the *Great German Art Exhibition* in 1937, Hitler declared that the artist creates “for the people” and promised that “it is the people who will henceforth be called upon again to judge his art” {{< cite key="Hit37" >}}.
 Needless to say, art and art criticism suffered under him. So did the artists and the critics.
 Fascism declares that art belongs to the people. The right to speak for the people, however, belongs to the Party.
-This, to me, is a chilling reminder of those who advocate the handover of mathematical discovery to the machines, in the name of “democratizing mathematics”.
+This, to me, is a chilling reminder of those who advocate the handover of mathematical discovery to the machines, in the name of “democratizing mathematics.”
 Who are we really handing it over to? 
 
 > Having lost their power of delegation, citizens do not act; they are only called on to play the role of the People. Thus the People is only a theatrical fiction.
@@ -146,7 +144,7 @@ Who are we really handing it over to?
 > — Umberto Eco, “Ur-Fascism” {{< cite key="Eco95" note="§ 13" >}}
 
 
-The cult value of math, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those who threaten to displace our agency and to do far worse. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
+The cult value of math, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those who threaten to displace our agency. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
 
 
 
@@ -154,14 +152,39 @@ The cult value of math, born of aura, upheld by mathematicians, absorbed by the 
 
 
 
-In the course of researching the ideologies of our future corporate overlords for this essay, I stumbled upon this thing called the “rationalist community”. Everything I know about them, I learned against my will.
-If you don’t know who they are (and I envy you), 
+In the course of researching the ideologies of our future corporate overlords for this essay, I stumbled upon this thing called the “rationalist community”. 
+Everything I know about them, I learned against my will. 
+The rationalist community is, in part, an outgrowth of the New Atheism movement, exemplified by the likes of Richard Dawkins and Sam Harris. 
+It coalesced around online forums such as LessWrong, whose readership is drawn predominantly from STEM fields.
+They have quite the extended family — transhumanists, effective altruists, longtermists, singularitarians, and so on.
+Their rationalism is not to be confused with rationalism in the traditional philosophical sense, as opposed to empiricism.
+Dario Amodei, CEO of the company behind the proof of the Riemann hypothesis, has a long history in these circles. 
 
-overdosing on Gell-Mann amnesia
+Now, perhaps I’m not online enough to pass judgement on their ideology, but in reading them I find one persistent theme. 
+A tendency to reduce human affairs, individual and collective, to abstract optimization problems, couched in the language of Bayesian inference and expected utility. 
+One typical pattern is to take a simplistic assumption such as “there will be superintelligence”, push it to its logical extreme — “either we all die or we achieve utopia” — and mistake the rigidity of the deduction for the soundness of the premise.
+They often dismiss the methods of inquiry employed in the humanities as unduly coloured by emotion.
+It is, I think, a profound mistake to suppose that rationality requires the suppression of emotion.
+In my experience, studying mathematics calls upon the imagination and the emotions as much as it does our powers of reasoning.
+In human affairs, how do you even begin to understand a problem, let alone solve it, without a great deal of empathy and emotional sensitivity?
+Had this community remained a niche on these internet forums, I wouldn’t have batted an eye.
+But some of the people who frequent these circles now wield an uncomfortable amount of power, such as Greg Brockman, Peter Thiel, and Dustin Moskovitz. 
+We should be suspicious of them when they say “It’s really team humanity” {{< cite key="Zef26" >}}, just as we should be suspicious of fascists when they say “It’s really for the People.”
+
+
+I believe there is a real danger in trying to reduce human affairs to a set of problems that can be solved with enough science, enough rigour, enough “rationality” — and in hoping that some future “superintelligence” will solve them all for us.
+One can’t help but wonder whether the very notion of “superintelligence” is itself born of the cult value of science.
+Like mathematics, the other sciences have their own myths of genius.
+Little wonder, then, that the fetishization of the self as the lone genius, the lonely dissenter, should be so prevalent among rationalists. 
+
+
+
+
+Gell—Mann amnesia
 
 Marinetti
 
-A fetish of the self as a genius lonly dissenter. Eliezer Yudkowsky
+
 
 
 **More ego, less math.**
@@ -184,14 +207,20 @@ Paracitic dependence on ritual
 
 meaningless abstraction
 
+Just as we should get rid of the mechanistic ways that rationalists approach things, we should get rid of the mechanistic way we do mathematics. 
+
 I reject the notion of an “industrial age” of mathematics. 
 
-Mathematics is the spontaneous interaction we have with the world and each other. 
+> Mathematics is not the rigid and rigidity-producing schema that the layman thinks it is; rather, in it we find ourselves at that meeting point of constraint and freedom that is the very essence of human nature. 
+> 
+> — Hermann Weyl
 
 Jacob Tsimerman claims 
 l'art pour l'art. 
 
-Mathematics is ontologizable by no concrete framework, no axioms one could write down on a piece of paper. 
+Perhaps we have been immersed in dogma for so long that we forget one simple fact. 
+Mathematics is never ontologized by the ZFC axioms, nor Lean’s Calculus of Construction, or any rigorous set of rules one can write down on a piece of paper. 
+Mathematics is the spontaneous intellectual interaction we have with the world and with each other. 
 
 Cryptography
 
@@ -205,7 +234,7 @@ Mathematicians should engage politically with the public.
 
 Wittgenstein Deleuze. 
 
-Platonism is cult value of mathematics internalized. 
+Platonism is a symptom of the cult value of mathematics internalized. 
 
 ## References
 
@@ -260,5 +289,8 @@ Platonism is cult value of mathematics internalized.
   {{< /bibitem >}}
   {{< bibitem key="Eco95" type="article" author="Umberto Eco" journal="The New York Review of Books" month="June 22," year="1995" url="https://www.nybooks.com/articles/1995/06/22/ur-fascism/" urldate="December 12, 2026" >}}
   Ur-Fascism
+  {{< /bibitem >}}
+  {{< bibitem key="Zef26" type="article" author="Maxwell Zeff" journal="WIRED" month="February 12," year="2026" note="Discussing his political donations, Greg Brockman said, “It’s really team humanity”" url="https://www.wired.com/story/openai-president-greg-brockman-political-donations-trump-humanity/" urldate="December 12, 2026" >}}
+  OpenAI’s President Gave Millions to Trump. He Says It’s for Humanity
   {{< /bibitem >}}
 {{< /bibliography >}}
