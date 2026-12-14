@@ -277,6 +277,7 @@ I would argue that much the same happens with logicism (math can be reduced to l
 > — Reuben Hersh, “What Kind of Thing Is a Number?” {{< cite key="Her97" >}}
 
 For me, what makes mathematics unique is the way it blends the analytic with the creative, the scientific with the human. 
+Take either away, and you lose mathematics itself.
 It lies somewhere between science and art, yet is quite unlike either.
 I think of mathematics as a branch of philosophy. What is a mathematician, after all, if not a philosopher who is paranoid about rigor?
 
