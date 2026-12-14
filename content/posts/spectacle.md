@@ -177,7 +177,7 @@ It is, I think, a profound mistake to suppose that rationality requires the supp
 In my experience, studying mathematics calls upon the imagination and the emotions as much as it does our powers of reasoning.
 In human affairs, how do you even begin to understand a problem, let alone solve it, without a great deal of empathy and emotional sensitivity?
 Had this community remained a niche on these forums, I wouldn’t have batted an eye.
-But some of the people who frequent these circles now wield an uncomfortable amount of power, such as Greg Brockman, Peter Thiel, and Dustin Moskovitz. 
+But some of the people who frequent these circles now wield an uncomfortable amount of power.
 We should be suspicious of them when they say “It’s really team humanity” {{< cite key="Zef26" >}}, just as we should be suspicious of fascists when they say “It’s really for the People.”
 
 
