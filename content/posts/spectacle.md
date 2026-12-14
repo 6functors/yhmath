@@ -197,13 +197,13 @@ Little wonder, then, that the fetishization of the self as the lone genius, the 
 Look no further than Eliezer Yudkowsky, the founder of LessWrong. 
 What I find particularly interesting is his choice of words in *The Level Above Mine* {{< cite key="Yud08" >}}, where he speaks of E. T. Jaynes’s “aura of formidability”. Aura, mind you, is his word.
 
-I find it particularly ironic, then, to hear some of these very people tell mathematicians, “More math, less ego.”
-There are mathematicians who agree with them too, who wish for an egoless creditless mathematics. 
-Here, I must emphatically advocate the opposite slogan. 
+I find it particularly ironic, then, that when mathematicians object to attempts to automate their research, some of these very people should tell them, “More math, less ego.”
+In fact, some mathematicians agree with them and would like to see an egoless, creditless mathematics.
+Here, I must emphatically advocate the opposite slogan: 
 **More ego, less math.**
 We had enough math lately. 
 Machines are churning out an obscene amount of slop as I write. 
-The ego, on the other hand, is part of a healthy trio that makes up the human psyche: the id, the ego, and the superego {{< cite key="Fre23" >}}.
+The ego, on the other hand, is part of a healthy trio that makes up the human psyche: the id, the ego, and the superego.
 People often confuse “having an ego” with “being egotistical.”
 I believe that having an ego is not just healthy but necessary if one is to do good mathematics.
 Good mathematics, like good art, comes from searching deeply within oneself, as Grothendieck has taught us. 
@@ -240,16 +240,22 @@ He is all the worst tech bro stereotypes rolled into one: the technological utop
 
 
 Am I the only one getting a serious case of déjà vu here?
-This is why, now more than ever, I am a staunch advocate of human agency and human authorship in math.
-Dehumanization has a way of creeping up on you. Each time you give yourself over to the cult of math and science, each time you reduce human affairs to mere numbers, each time you dismiss the suffering of others as a small price to pay for technological progress, it takes a little bite out of your conscience.
+This is why, now more than ever, I am a staunch advocate of human agency, human authorship, and human creativity in mathematics.
+Dehumanization has a way of creeping up on you. Each time you give yourself over to the cult of math and science, each time you reduce human affairs to mere numbers, each time you dismiss the suffering of others as a small price to pay for technological progress, it takes a little bite out of your conscience. 
+
+Benjamin saw this coming nearly a century ago. In his critique of Marinetti, Benjamin draws our attention to an inversion of subject and object. Technology, originally a means to human ends, appears to acquire ends of its own, with human beings reduced to the means of achieving them.
+
+> Imperialistic war is a rebellion of technology which collects, in the form of “human material,” the claims to which society has denied its natural material.
+>
+> — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="p. 242" >}}
+
 To be honest, I hesitated to write this article, for fear that drawing parallels with fascism might be too inflammatory. 
 Let me stress that I am by no means accusing any individuals or organizations of extreme ideologies.
 But the parallels are too numerous, and at times too uncanny, to ignore.
 History does not repeat itself, but it does tend to rhyme.
 
-## Mathematics for Exhibition
+## Where Does Mathematics Live?
 
-What we now know today as mathematics
 
 It is not for me to decide. It is something that we have to build together. 
 
@@ -257,7 +263,10 @@ Mathematical ability is not a linearly ordered set.
 I propose each person’s mathematical ability is a unique high dimensional manifold. 
 Academic selection projects them down to one dimensions
 
+There is no such thing as absolute mathematical truth. 
+
 The source of mathematics is never some mystical realm, it is people. It is how humans perceive the world, abstract the world, and communicate them with each other. 
+What we now know today as mathematics
 exhibition
 
 That crazy idea in the back of your mind that you dismiss as crankery. 
@@ -268,7 +277,7 @@ Paracitic dependence on ritual
 
 meaningless abstraction
 
-Just as we should get rid of the mechanistic ways that rationalists approach things, we should get rid of the mechanistic way we do mathematics. 
+Just as we should do away with the mechanistic ways that “rationalists” approach the world, we should do away with the mechanistic way we did mathematics. 
 
 I reject the notion of an “industrial age” of mathematics. 
 
@@ -293,9 +302,8 @@ We should not thank these companies.
 
 Abolish fields medal, awards with age limit that perpetuate the myth of the lone genius. 
 
-Do not despair. 
 
-I would consider myself someone who hates to care about politics. 
+
 
 Philosophical justification for motivation. 
 
@@ -304,6 +312,8 @@ Mathematicians should engage politically with the public.
 Wittgenstein Deleuze. 
 
 Platonism is a symptom of the cult value of mathematics internalized. 
+
+For my fellow junior mathematicians, I want to say this: Do not despair. 
 
 ## References
 
