@@ -288,6 +288,7 @@ I think of mathematics as a branch of philosophy. What is a mathematician, after
 
 “Yes,” I hear you say, “but where do we go from here?”
 And there’s the rub.
+
 The truth is, I have no idea. Nor is it for me alone to decide. The future of mathematics is something we have to build together. 
 But I suggest, as a first step, that we turn once more to Walter Benjamin.
 Drawing on what I have learned from him, I propose a few necessary but not sufficient conditions for building that future.
@@ -328,10 +329,14 @@ However much they may seem like “abstract nonsense,” good abstractions have 
 Even category theory, the epitome of “abstract nonsense,” has found its way into formal software verification, a promising line of defense against autonomous cyberattacks.
 This is not to say all mathematics needs to be applied mathematics — it is myopic to require all of math to be concretely motivated by specific real world applications. 
 We should be free to pursue mathematics without having to justify its usefulness, but we should not go so far as to claim that mathematics derives its value from its very uselessness.
-Nor should we pursue mathematics aimlessly under the pretext of doing “mathematics for its own sake.”
-
+Nor should we pursue mathematics aimlessly under the pretext of doing “mathematics for its own sake,” a view G. H. Hardy famously defended.
+(J. B. S. Haldane’s critique of Hardy’s position {{< cite key="Hal51" >}} is well worth reading.)
 Benjamin was deeply suspicious of the doctrine of *l’art pour l’art* — art for art’s sake, a central tenet of nineteenth-century Aestheticism which held that art need serve no moral, political, or practical end. He called it “a theology of art.”
 
+> “Fiat ars — pereat mundus” [Let there be art, though the world perish], declares Fascism. As Marinetti admits, it looks to war for the artistic satisfaction of a sensory perception transformed by technology. Here, evidently, *l’art pour l’art* reaches its consummation.
+> Humanity, once an object of spectacle for the Olympian gods in Homer, has now become a spectacle for itself.
+>
+> — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben80" note="Epilogue, p. 508, translated from the German" >}}
 
 Fifth, we must vehemently reject the notion of an “industrial age” of mathematics. 
 Has it been so long that the world has forgotten the the immense pain and suffering industrialization has brought the world? 
@@ -366,6 +371,9 @@ For my fellow junior mathematicians, I want to say this: Do not despair.
   {{< /bibitem >}}
   {{< bibitem key="Ben68b" author="Walter Benjamin" type="incollection" booktitle="Illuminations" editor="Hannah Arendt" translator="Harry Zohn" publisher="Harcourt, Brace & World" address="New York" year="1968" pages="155–200" url="https://rtraba.com/wp-content/uploads/2016/03/benjamin-walter-illuminations.pdf" >}}
   On Some Motifs in Baudelaire
+  {{< /bibitem >}}
+  {{< bibitem key="Ben80" author="Walter Benjamin" type="incollection" booktitle="Gesammelte Schriften, Band I, Teil 2" editor="Rolf Tiedemann and Hermann Schweppenhäuser" publisher="Suhrkamp" address="Frankfurt am Main" year="1980" pages="471–508" url="https://de.wikisource.org/wiki/Seite:Das_Kunstwerk_im_Zeitalter_seiner_technischen_Reproduzierbarkeit_(Dritte_Fassung).pdf/38" >}}
+  Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit (Dritte Fassung)
   {{< /bibitem >}}
   {{< bibitem key="Pos98" author="Carl J. Posy" type="article" journal="Science in Context" volume="11" number="2" pages="291–325" year="1998" doi="10.1017/S0269889700003021" >}}
   Brouwer versus Hilbert: 1907–1928
@@ -456,5 +464,8 @@ For my fellow junior mathematicians, I want to say this: Do not despair.
   {{< /bibitem >}}
   {{< bibitem key="Her97" type="misc" author="Reuben Hersh" publisher="Edge" month="February 10," year="1997" url="https://www.edge.org/conversation/reuben_hersh-what-kind-of-thing-is-a-number" urldate="December 14, 2026" >}}
   What Kind of Thing Is a Number?
+  {{< /bibitem >}}
+  {{< bibitem key="Hal51" type="incollection" author="J. B. S. Haldane" booktitle="Everything Has a History" publisher="George Allen & Unwin" year="1951" url="https://www.arvindguptatoys.com/arvindgupta/historyjbs.pdf#page=110" >}}
+  G. H. Hardy
   {{< /bibitem >}}
 {{< /bibliography >}}
