@@ -6,7 +6,7 @@ aliases = ['/posts/primeria/']
 draft = true
 +++
 
-Hi, I want to share with you a board game I invented yesterday. It is a two-player board game which combines clever strategies with quick mental arithmetic skills. I have here an [interactive UI](https://yunhaixiang.github.io/primeria/) which you can try out.
+Hi, I want to share with you a board game I invented yesterday. It is a two-player board game which combines clever strategies with quick mental arithmetic skills. I have here an [interactive UI](https://6functors.github.io/primeria/) which you can try out.
 
 {{< figure
   src="/img/primeria-board.jpg?v=territory-captures-r42-played"

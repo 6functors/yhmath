@@ -23,7 +23,7 @@ enableInlineShortcodes = true
 [commentEngine]
 code = """
 <script src="https://giscus.app/client.js"
-        data-repo="yunhaixiang/yhmath"
+        data-repo="6functors/yhmath"
         data-repo-id="R_kgDOQj059g"
         data-category="Announcements"
         data-category-id="DIC_kwDOQj059s4CzenA"
