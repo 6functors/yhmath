@@ -192,9 +192,8 @@ I believe there is a real danger in trying to reduce human affairs to a set of p
 One can’t help but wonder whether the very notion of “superintelligence” is itself born of the cult value of science.
 They overestimate how far the scientific method can take us in the messy and unpredictable business of human affairs.
 And they severely overestimate the power of “intelligence” (human or otherwise) — a ludicrously ill-defined term that reeks of cult value.
-
 Like mathematics, the other sciences have their own myths of genius.
-Little wonder, then, that the fetishization of the self as the lone genius, the lonely dissenter, should be so prevalent among them. 
+Little wonder, then, that the fetishization of oneself or others as the lone genius, the lonely dissenter, should be so prevalent among them.
 Look no further than Eliezer Yudkowsky, the founder of LessWrong. 
 What I find particularly interesting is his choice of words in *The Level Above Mine* {{< cite key="Yud08" >}}, where he speaks of E. T. Jaynes’s “aura of formidability”. Aura, mind you, is his word.
 
@@ -269,8 +268,9 @@ Mathematics does not come from some mystical realm. It comes from people. From u
 The roots of the Platonism, I believe, are psychological. 
 It is an illusion sustained by the cult of mathematics. 
 At the heart of the Platonic illusion lies precisely the inversion of subject and object that Benjamin diagnosed.
-We have come to revere mathematics so much that we find it hard to believe we could have created it ourselves.
+We have come to revere mathematics so much that we find it hard to believe it is *part of us, not beyond us.*
 I would argue that much the same happens with logicism (math can be reduced to logic) and formalism (math can be reduced to the manipulation of symbols according to rules), the former born of the cult of logic, the latter of the cult of syntax.
+(I do not believe mathematics is invented either, for inventions serve a particular material purpose, but mathematics, as part of our humanity, should not be of service for anything but each other.)
 
 > Mathematics is neither physical nor mental, it’s social. It’s part of culture, it’s part of history […] There’s no math without people.
 >
@@ -285,38 +285,50 @@ I think of mathematics as a branch of philosophy. What is a mathematician, after
 > 
 > — Hermann Weyl
 
-It is not for me to decide. It is something that we have to build together. But I suggest, as a first step, that we take lesson from Walter Benjamin again. 
+“Yes,” I hear you say, “but where do we go from here?”
+And there’s the rub.
+The truth is, I have no idea. Nor is it for me alone to decide. The future of mathematics is something we have to build together. 
+But I suggest, as a first step, that we turn once more to Walter Benjamin.
+Drawing on what I have learned from him, I propose a few necessary but not sufficient conditions for building that future.
 
-Mathematical ability is not a linearly ordered set. 
-I propose each person’s mathematical ability is a unique high dimensional manifold. 
-Academic selection projects them down to one dimensions
+First, we should do away with the cult of mathematics and, with it, the myth of genius that has long plagued our discipline. 
+Mathematical ability is not a linearly ordered set like the real line. 
+Instead, I propose that each person’s mathematical ability is a unique high-dimensional manifold. 
+Academic selection is the process of projecting these manifolds onto the one-dimensional real line. 
+It favors those who fit a particular mold and discards most of the higher-dimensional information in the process.
+If we declare that only those who fit this mold are good at mathematics, we may never know what mathematics might have looked like in the hands of those who don’t. 
+We should abolish the Fields Medal and other age-restricted awards that perpetuate the myth of the precocious mathematical genius.
 
-There is no such thing as absolute mathematical truth. 
+Second, we should not be bound by conventional wisdom of any kind in mathematics. There is no such thing as absolute mathematical truth. 
+Just as we should reject the mechanistic way in which “rationalists” approach the world, we should reject the mechanistic way in which we ourselves have approached mathematics.
+Indulge that crazy idea you had as an undergraduate — the one you dismissed as crankery but have kept in the back of your mind all these years.
+Mathematics is never ontologized by the ZFC axioms, nor Lean’s Calculus of Constructions, nor any dogmatic set of rules some old man once wrote down.
+Mathematics is no scripture, it is not the $\forall$ and $\exists$ we write on a piece of paper. 
+Mathematics is the spontaneous intellectual interaction we have with the world and with each other. 
+
+Third, we should think more philosophically about the mathematics we do. Why do we ask the questions we ask? 
+What do we hope to understand by answering them? 
+We have much to learn from philosophers in this regard. 
+And we should devote more space in our papers to these very questions.
+Mathematicians who do not care about philosophy miss out on so much. 
+Call me a crank, but I am a firm believer in the power of philosophical theories to inspire real mathematics.
+We should not be required to 
+
+Fourth, we must reject the notion of “pure” mathematics, or the idea that some mathematics is never practical. 
+
+Fifth, we must vehemently reject the notion of an “industrial age” of mathematics. 
+Has it been so long that the world has forgotten the the immense pain and suffering industrialization has brought the world? 
 
 
 exhibition
 
-That crazy idea in the back of your mind that you dismiss as crankery. 
-
-
-
 Paracitic dependence on ritual
 
-meaningless abstraction
 
-Just as we should do away with the mechanistic ways that “rationalists” approach the world, we should do away with the mechanistic way we did mathematics. 
-
-I reject the notion of an “industrial age” of mathematics. 
-
-
-
-Jacob Tsimerman claims 
 l'art pour l'art. 
 
 
-Mathematics is never ontologized by the ZFC axioms, nor Lean’s Calculus of Construction, nor any dogmatic set of rules.
-Mathematics is no scripture, it is not the $\forall$ and $\exists$ we write on a piece of paper.  
-Mathematics is the spontaneous intellectual interaction we have with the world and with each other. 
+
 
 
 Cryptography
@@ -325,7 +337,7 @@ We should not thank these companies.
 
 
 
-Abolish fields medal, awards with age limit that perpetuate the myth of the lone genius. 
+
 
 
 
