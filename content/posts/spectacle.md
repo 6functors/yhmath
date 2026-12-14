@@ -331,17 +331,17 @@ This is not to say all mathematics needs to be applied mathematics — it is myo
 We should be free to pursue mathematics without having to justify its usefulness, but we should not go so far as to claim that mathematics derives its value from its very uselessness.
 Nor should we pursue mathematics aimlessly under the pretext of doing “mathematics for its own sake,” a view G. H. Hardy famously defended.
 (J. B. S. Haldane’s critique of Hardy’s position {{< cite key="Hal51" >}} is well worth reading.)
-Benjamin was deeply suspicious of the doctrine of *l’art pour l’art* — art for art’s sake, a central tenet of nineteenth-century Aestheticism which held that art need serve no moral, political, or practical end. He called it “a theology of art.”
+Benjamin was deeply suspicious of the doctrine of *l’art pour l’art* — art for art’s sake, a central tenet of nineteenth-century Aestheticism which held that art need serve no moral, political, or practical end. He called it “a theology of art” and saw its consummation in Marinetti’s aestheticization of war.
 
 > “Fiat ars — pereat mundus” [Let there be art, though the world perish], declares Fascism. As Marinetti admits, it looks to war for the artistic satisfaction of a sensory perception transformed by technology. Here, evidently, *l’art pour l’art* reaches its consummation.
 > Humanity, once an object of spectacle for the Olympian gods in Homer, has now become a spectacle for itself.
 >
-> — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben80" note="Epilogue, p. 508, translated from the German" >}}
+> — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben80" note="Epilogue, p. 508" >}}
 
 Fifth, we must vehemently reject the notion of an “industrial age” of mathematics. 
 Has it been so long that the world has forgotten the the immense pain and suffering industrialization has brought the world? 
 
-Sixth, popularization of math. Mathematicians should engage with the public. 
+Sixth, popularization of math should be viewed more important. We should reject the stetrotype that mathematicians are ivory tower dwellers. Mathematicians should engage with the public. 
 
 Finally, and a bit surprisingly perhaps, I think we should embrace the new technologies, but with a caveat. 
 
