@@ -125,7 +125,7 @@ It is futile, of course, for them to continue this game, to claim ever more glor
 The cult value of math is dead, by their own hands. 
 They would have to go after more and more prestigious problems, one millenium prize problem after another, and eventually, run out of prestige to feed on.
 
-What I find curious is the disdain for academia and academic norms that unites those who stage the spectacle and those who applaud it. 
+What I find curious is the disdain for academia and its ethical standards that unites those who stage the spectacle and those who applaud it. 
 From the run-of-the-mill tech bro crying “Gatekeepers!” or “Math priests!” when mathematicians point out the blatant abuse of the very openness that made these machines possible, to researchers from frontier labs who quipped that “mathematicians are coping so hard they might abolish irrational numbers again and turn the field into a guild” {{< cite key="Kir26" >}}.
 Meanwhile, the companies behind such spectacles are rather less forthcoming with the full transcripts of their interactions with the machines, and all the more forthcoming with flowery language blurring the line between human and machine contributions.
 
@@ -240,6 +240,7 @@ He is all the worst tech bro stereotypes rolled into one: the technological utop
 
 
 Am I the only one getting a serious case of déjà vu here?
+
 This is why, now more than ever, I am a staunch advocate of human agency, human authorship, and human creativity in mathematics.
 Dehumanization has a way of creeping up on you. Each time you give yourself over to the cult of math and science, each time you reduce human affairs to mere numbers, each time you dismiss the suffering of others as a small price to pay for technological progress, it takes a little bite out of your conscience. 
 Benjamin saw this coming nearly a century ago. In his critique of Marinetti, Benjamin draws our attention to an inversion of subject and object. Technology, originally a means to human ends, appears to acquire ends of its own, with human beings reduced to the means of achieving them.
@@ -297,7 +298,10 @@ Instead, I propose that each person’s mathematical ability is a unique high-di
 Academic selection is the process of projecting these manifolds onto the one-dimensional real line. 
 It favors those who fit a particular mold and discards most of the higher-dimensional information in the process.
 If we declare that only those who fit this mold are good at mathematics, we may never know what mathematics might have looked like in the hands of those who don’t. 
-We should abolish the Fields Medal and other age-restricted awards that perpetuate the myth of the precocious mathematical genius.
+Therefore, we should abolish the Fields Medal and other age-restricted awards that perpetuate the myth of the precocious mathematical genius. 
+We should do away with distinctions based on academic seniority.
+We should abandon the practice of conferring prestige on certain problems and, in turn, on whoever solves them first.
+We should stop mistaking difficulty for depth, technical sophistication for originality, and obscurity for profundity.
 
 Second, we should not be bound by conventional wisdom of any kind in mathematics. There is no such thing as absolute mathematical truth. 
 Just as we should reject the mechanistic way in which “rationalists” approach the world, we should reject the mechanistic way in which we ourselves have approached mathematics.
@@ -312,12 +316,33 @@ We have much to learn from philosophers in this regard.
 And we should devote more space in our papers to these very questions.
 Mathematicians who do not care about philosophy miss out on so much. 
 Call me a crank, but I am a firm believer in the power of philosophical theories to inspire real mathematics.
-We should not be required to 
+We should write mathematics the way philosophers write philosophy. 
+Less emphasis on rigor, more on ideas and how we arrived at them.
+How often have you read a proof, understood every single line of it, and still had absolutely no idea how anyone could have come up with it?
+Tell me the philosophy behind your theorems. Tell me what you think they mean. Tell me what you tried, what went wrong, and why.
+(And, much to Marinetti’s dismay, I would like to see more of the first person singular in mathematical writing.)
 
-Fourth, we must reject the notion of “pure” mathematics, or the idea that some mathematics is never practical. 
+Fourth, we must reject the notion of a “pure” mathematics, or the idea that abstract mathematics can never be of practical use.
+The best abstractions in mathematics are seldom the result of *abstraction for abstraction’s sake*.
+However much they may seem like “abstract nonsense,” good abstractions have a way of finding practical applications.
+Even category theory, the epitome of “abstract nonsense,” has found its way into formal software verification, a promising line of defense against autonomous cyberattacks.
+This is not to say all mathematics needs to be applied mathematics — it is myopic to require all of math to be concretely motivated by specific real world applications. 
+We should be free to pursue mathematics without having to justify its usefulness, but we should not go so far as to claim that mathematics derives its value from its very uselessness.
+Nor should we pursue mathematics aimlessly under the pretext of doing “mathematics for its own sake.”
+
+Benjamin was deeply suspicious of the doctrine of *l’art pour l’art* — art for art’s sake, a central tenet of nineteenth-century Aestheticism which held that art need serve no moral, political, or practical end. He called it “a theology of art.”
+
 
 Fifth, we must vehemently reject the notion of an “industrial age” of mathematics. 
 Has it been so long that the world has forgotten the the immense pain and suffering industrialization has brought the world? 
+
+Sixth, popularization of math. Mathematicians should engage with the public. 
+
+Finally, and a bit surprisingly perhaps, I think we should embrace the new technologies, but with a caveat. 
+
+We are not powerless in this fight. 
+With our knowledge, we can try to devise, for example fully homomorphic encryption for large language models, methods of collaborative distillation. 
+We should not thank these companies. We owe them no moral . 
 
 
 exhibition
@@ -325,28 +350,9 @@ exhibition
 Paracitic dependence on ritual
 
 
-l'art pour l'art. 
 
 
-
-
-
-Cryptography
-
-We should not thank these companies. 
-
-
-
-
-
-
-
-
-Philosophical justification for motivation. 
-
-Mathematicians should engage politically with the public. 
-
-Wittgenstein Deleuze. 
+I shall end this article with a story of Wittgenstein and Deleuze. 
 
 
 
