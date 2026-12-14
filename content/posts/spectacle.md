@@ -276,6 +276,14 @@ I would argue that much the same happens with logicism (math can be reduced to l
 >
 > — Reuben Hersh, “What Kind of Thing Is a Number?” {{< cite key="Her97" >}}
 
+For me, what makes mathematics unique is the way it blends the analytic with the creative, the scientific with the human. 
+It lies somewhere between science and art, yet is quite unlike either.
+I think of mathematics as a branch of philosophy. What is a mathematician, after all, if not a philosopher who is paranoid about rigor?
+
+> Mathematics is not the rigid and rigidity-producing schema that the layman thinks it is; rather, in it we find ourselves at that meeting point of constraint and freedom that is the very essence of human nature. 
+> 
+> — Hermann Weyl
+
 It is not for me to decide. It is something that we have to build together. But I suggest, as a first step, that we take lesson from Walter Benjamin again. 
 
 Mathematical ability is not a linearly ordered set. 
@@ -289,7 +297,7 @@ exhibition
 
 That crazy idea in the back of your mind that you dismiss as crankery. 
 
-Is it not apt to say that a mathematician is a philosopher who is paranoid about rigor? 
+
 
 Paracitic dependence on ritual
 
@@ -299,9 +307,7 @@ Just as we should do away with the mechanistic ways that “rationalists” appr
 
 I reject the notion of an “industrial age” of mathematics. 
 
-> Mathematics is not the rigid and rigidity-producing schema that the layman thinks it is; rather, in it we find ourselves at that meeting point of constraint and freedom that is the very essence of human nature. 
-> 
-> — Hermann Weyl
+
 
 Jacob Tsimerman claims 
 l'art pour l'art. 
