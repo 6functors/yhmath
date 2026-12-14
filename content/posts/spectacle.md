@@ -24,6 +24,7 @@ But I’m not here today to settle these questions. What I do want to say is thi
 
 One of my favorite works of philosophy is Walter Benjamin’s *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" >}}, first drafted in 1935. 
 By mechanical reproduction, Benjamin refers to technologies such as photography and film, both relatively new technologies in his day. They made it possible to capture a face, an artwork, or a performance, reproduce its image on a mass scale, and bring it before vast audiences far removed from the original scene. Thus began the era of *mass media*. 
+
 For Benjamin, these technologies transformed both the making and the experience of art.
 Before the widespread use of mechanical reproduction, to see the Mona Lisa, you would have to go to the Louvre in Paris and be in its physical presence, or its *aura*, as Benjamin would say – it is “the unique presence of the artwork in space and time.”
 
@@ -107,7 +108,9 @@ In such spectacles, the cult value of art reaches its peak and the aura of art i
 > — Guy Debord, The Society of the Spectacle
 
 We live in an age when mathematics is becoming a spectacle, staged by you-know-who, with the usual “tech bros” in the front row, who treat it paradoxically with both reverence and philistinism.
-No one applauds a proof more loudly or shows less inclination to read it. It came as no surprise of course, that those who stage this spectacle make so much of the cult value of math. From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}} (there are existential risks of those machines, but the bulk of that comes from the ones controls them). Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
+No one applauds a proof more loudly or shows less inclination to read it. It came as no surprise of course, that those who stage this spectacle make so much of the cult value of math. 
+
+From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}} (there are existential risks of those machines, but the bulk of that comes from the ones controls them). Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
 
 > Humanity’s alienation from itself has gone so far that it can experience its own annihilation as an aesthetic pleasure of the highest order.
 > 
@@ -124,6 +127,7 @@ They would have to go after more and more prestigious problems, one millenium pr
 What I find curious is the disdain for academia and academic norms that unites those who stage the spectacle and those who applaud it. 
 From the run-of-the-mill tech bro crying “Gatekeepers!” or “Math priests!” when mathematicians point out the blatant abuse of the very openness that made these machines possible, to researchers from frontier labs who quipped that “mathematicians are coping so hard they might abolish irrational numbers again and turn the field into a guild” {{< cite key="Kir26" >}}.
 Meanwhile, the companies behind such spectacles are rather less forthcoming with the full transcripts of their interactions with the machines, and all the more forthcoming with flowery language blurring the line between human and machine contributions.
+
 There were mathematicians such as Terence Tao who hoped that by engaging with these companies we might persuade them to be more transparent, but Prof. Tao has clearly not studied Walter Benjamin. 
 The cult value in a ritual is most effective when its source it is not shown — “what mattered was their existence, not their being on view.” 
 The less they are shown, the more mysterious they become. 
@@ -143,6 +147,7 @@ It is anti-elitist rhetoric in the service of a new elite.
 Except that what the old elite earn in a year, the new elite could afford to leave as a tip. 
 At the height of his power, a member of the old elite might get away with sexually harassing an undergraduate. His counterpart in the new elite might get away with helping to bomb children in Gaza {{< cite key="BMB25" >}}. This is not that original of an idea. The fascists were masters of this particular tactic. 
 Hitler, too, was quite enthusiastic about the idea of *Kunst dem Volk* — art for the people.
+
 At the opening of the *Great German Art Exhibition* in 1937, Hitler declared that the artist creates “for the people” and promised that “it is the people who will henceforth be called upon again to judge his art” {{< cite key="Hit37" >}}.
 Needless to say, art and art criticism suffered under him. So did the artists and the critics.
 Fascism declares that art belongs to the people. The right to speak for the people, however, belongs to the Party.
@@ -163,8 +168,8 @@ The cult value of math, born of aura, upheld by mathematicians, absorbed by the 
 
 
 In the course of researching the ideologies of our future corporate overlords for this essay, I stumbled upon this thing called the “rationalist community”. 
-Their rationalism is not to be confused with rationalism in the traditional philosophical sense, as opposed to empiricism.
 The rationalist community is, in part, an outgrowth of the New Atheism movement, exemplified by the likes of Richard Dawkins and Sam Harris. 
+Their rationalism is not to be confused with rationalism in the traditional philosophical sense, as opposed to empiricism.
 It coalesced around online forums such as LessWrong, whose readership is drawn predominantly from STEM fields.
 They have quite the extended family — transhumanists, effective altruists, longtermists, singularitarians, and so on.
 Dario Amodei, CEO of the company behind the proof of the Riemann hypothesis, has a long history in these circles. 
@@ -173,18 +178,20 @@ Now, perhaps I’m not online enough to pass judgement on their ideology, but in
 A tendency to reduce human affairs, individual and collective, to abstract optimization problems, couched in the language of Bayesian inference and expected utility. 
 One typical pattern is to take a simplistic assumption such as “there will be superintelligence”, push it to its logical extreme — “either we all die or we achieve utopia” — and mistake the rigidity of the deduction for the soundness of the premise.
 They often dismiss the methods of inquiry employed in the humanities as unduly coloured by emotion.
+
 It is, I think, a profound mistake to suppose that rationality requires the suppression of emotion.
-In my experience, studying mathematics calls upon the imagination and the emotions as much as it does our powers of reasoning.
-In human affairs, how do you even begin to understand a problem, let alone solve it, without a great deal of empathy and emotional sensitivity?
+In my experience, even mathematics calls upon the imagination and the emotions as much as it does our powers of reasoning.
+In human affairs, how do you even begin to understand a problem, let alone solve it, without a great deal of empathy and emotional acuity?
 Had this community remained a niche on these forums, I wouldn’t have batted an eye.
 But some of the people who frequent these circles now wield an uncomfortable amount of power.
 We should be suspicious of them when they say “It’s really team humanity” {{< cite key="Zef26" >}}, just as we should be suspicious of fascists when they say “It’s really for the People.”
 
 
-I believe there is a real danger in trying to reduce human affairs to a set of problems that can be solved with enough science, enough rigour, enough “rationality” — and in hoping that some future “superintelligence” will solve them all for us.
+I believe there is a real danger in trying to reduce human affairs to a set of problems that can be solved with enough science, enough rigour, enough compute, enough “rationality” — and in hoping that some future “superintelligence” will solve them all for us.
 One can’t help but wonder whether the very notion of “superintelligence” is itself born of the cult value of science.
 They overestimate how far the scientific method can take us in the messy and unpredictable business of human affairs.
-And they severely overestimate the power of “intelligence” — a ludicrously ill-defined term that reeks of cult value.
+And they severely overestimate the power of “intelligence” (human or otherwise) — a ludicrously ill-defined term that reeks of cult value.
+
 Like mathematics, the other sciences have their own myths of genius.
 Little wonder, then, that the fetishization of the self as the lone genius, the lonely dissenter, should be so prevalent among them. 
 Look no further than Eliezer Yudkowsky, the founder of LessWrong. 
@@ -206,20 +213,30 @@ Good mathematics, like good art, comes from searching deeply within oneself, as 
 > — Alexandre Grothendieck, *Récoltes et Semailles* {{< cite key="Gro86" note="§ 2.11, p. 37" >}}
 
 It is the people who tell you not to have an ego that you should be wary of.
-Here I am reminded of one man in particular — Filippo Tommaso Marinetti, the Italian poet, founder of Futurism and an ally of Mussolini.
-In his 1912 Technical Manifesto of Futurist Literature, Marinetti declared, “Destroy the “I” in literature: that is, all psychology.”
-In its place, he proposed “the lyrical obsession with matter”.
+Here I am reminded of one man — Filippo Tommaso Marinetti, the Italian poet, founder of Futurism and an ally of Mussolini.
+Under Mussolini, he headed the Fascist writers’ syndicate and later chaired the literary subcommittee of the regime’s Commission for the Purging of Books.
+The core of Marinetti’s ideology was twofold — the dehumanization of the human and the humanization of the machine.
 
-This is why I am strongly in favor of human agency and human authorship in mathematics. 
+He was one of the first to propose ridding literature of the human ego.
+In his 1912 *Technical Manifesto of Futurist Literature*, Marinetti declared, “Destroy the ‘I’ in literature: that is, all psychology.”
+He went so far as to demand that verbs be used in the infinitive, *to see* in place of *I see*, so that they might “not be subordinated to the I of the writer who observes or imagines.”
 
+And, as it happens, he wanted more math, too.
+Marinetti was enamored of math and science and sought to extend their dominion over virtually every sphere of human activity.
+Marinetti proposed replacing literary criticism with what he called “measurement” {{< cite key="Mar27" >}}.
+He advocated applying rational mechanics to the evaluation of paintings and sculptures. He even went so far as to suggest that we “measure our regrets algebraically” {{< cite key="Mar40" >}}.
 
-Gell-Mann amnesia
+In Marinetti, of course, we also find an ardent champion of the cult value of math and science. He, too, subscribed to the myth of the lone scientific genius. And every such genius, it seems, needs a foil — an ignorant, hidebound academic establishment standing in his way. In 1909, Marinetti declared his intention to destroy “academies of every kind.” Twenty years later, he accepted an appointment to the Royal Academy of Italy.
 
+When it came to machines, Marinetti was an incurable romantic.
 
-I was hesitant to write this article, for fear that analogies with fascism would be too inflammatory. 
-Hereby I must stress that I am by no means accusing anyone of such extreme ideology. 
-I simply want to point out that there are an uncomfortable amount of similarities between the tactics employed. 
-
+Am I the only one getting a serious case of déjà vu here?
+This is why, now more than ever, I am a staunch advocate of human agency and human authorship in math.
+Dehumanization has a way of creeping up on you. Once you succumb to the cult of math and science, once you grow accustomed to reducing human affairs to numbers, it is remarkably easy to lose sight of the human beings behind them.
+To be honest, I hesitated to write this article, for fear that drawing parallels with fascism might be too inflammatory. 
+Let me stress that I am by no means accusing any individuals or organizations of extreme ideologies.
+But the parallels are too numerous, and at times too uncanny, to ignore.
+History does not repeat itself, but it does tend to rhyme.
 
 ## Mathematics for Exhibition
 
@@ -250,13 +267,17 @@ I reject the notion of an “industrial age” of mathematics.
 Jacob Tsimerman claims 
 l'art pour l'art. 
 
-Perhaps we have been immersed in dogma for so long that we forget one simple fact. 
-Mathematics is never ontologized by the ZFC axioms, nor Lean’s Calculus of Construction, nor any dogmatic set of rules one can write down on a piece of paper. 
+
+Mathematics is never ontologized by the ZFC axioms, nor Lean’s Calculus of Construction, nor any dogmatic set of rules.
+Mathematics is no scripture, it is not the $\forall$ and $\exists$ we write on a piece of paper.  
 Mathematics is the spontaneous intellectual interaction we have with the world and with each other. 
+
 
 Cryptography
 
 We should not thank these companies. 
+
+
 
 Abolish fields medal, awards with age limit that perpetuate the myth of the lone genius. 
 
@@ -334,5 +355,11 @@ Platonism is a symptom of the cult value of mathematics internalized.
   {{< /bibitem >}}
   {{< bibitem key="Gro86" author="Alexandre Grothendieck" type="book" translator="Saad Slaoui and Jackson Van Dyke" year="1986" note="English translation in progress" url="https://web.ma.utexas.edu/users/slaoui/notes/recoltes_et_semailles.pdf#page=37" urldate="December 13, 2026" >}}
   Récoltes et Semailles
+  {{< /bibitem >}}
+  {{< bibitem key="Mar27" author="Filippo Tommaso Marinetti" type="article" journal="La Fiera Letteraria" year="1927" note="Italian text in Manifesti futuristi, Accademia della Crusca and Fondazione Memofonte" url="https://futurismo.accademiadellacrusca.org/testo.asp?IDDoc=116&IDR=118&idc=1" >}}
+  La misurazione futurista
+  {{< /bibitem >}}
+  {{< bibitem key="Mar40" author="Filippo Tommaso Marinetti, with Marcello Puma and Pino Masnata" type="article" journal="La Gazzetta del Popolo" month="February 2," year="1940" note="Reprinted as “Calcolo poetico delle battaglie” in PierLuigi Albini, ed., Manifesti futuristi: scienza, macchine, natura (rev. 2012), pp. 40–42. Italian original on p. 41 reads “misuriamo algebricamente i rimpianti”" url="https://www.homolaicus.com/arte/futurismo/testi/Manifesti_futuristi_scienza_macchine_natura.pdf#page=40" >}}
+  La matematica futurista
   {{< /bibitem >}}
 {{< /bibliography >}}
