@@ -17,7 +17,8 @@ I propose that the most important branch of mathematics right now is philosophy 
 
 Amid the epistemic ruins these companies have left behind, I discern an ontological schism within the mathematical community — one that has lain dormant for long stretches but is now fully awake, entangled with and amplified by politics both within and far beyond academia. Where does mathematics live — in a body of truths independent of us, or in our efforts to make sense of mathematical ideas? We caught a glimpse of this tension a century ago, in the debates between Hilbert and Brouwer {{< cite key="Pos98" >}}. Modulo the ethical concerns about said companies (and they’re hard to overlook), my impression is that mathematicians who lean towards the former tend to be more receptive to the changes these companies are bringing to mathematics and to their vision of its future, and those who lean toward the latter view seem more inclined to reject both.
 
-But I’m not here today to settle these questions. What I do want to say is this. These disputes, however innocuous or academic they may seem, are inherently political — they will have serious implications far beyond mathematics.
+But I’m not here today to settle these questions. 
+What I do want to argue is that these disputes, however innocuous or purely academic they may seem, are symptoms of a deeper sociopolitical conflict whose significance points beyond the realm of mathematics.
 
 
 ## The Aura and Cult of Mathematics
@@ -255,9 +256,7 @@ History does not repeat itself, but it does tend to rhyme.
 
 ## Where Mathematics Lives — From Cult to Exhibition
 
-> Mathematics is neither physical nor mental, it’s social. It’s part of culture, it’s part of history […] There’s no math without people.
->
-> — Reuben Hersh, “What Kind of Thing Is a Number?” {{< cite key="Her97" >}}
+
 
 This brings us back to the question with which we began.
 Where does mathematics live — in a body of truths independent of us, or in our efforts to make sense of mathematical ideas?
@@ -266,10 +265,18 @@ One view particularly popular among mathematicians is Platonism — the idea tha
 As a mere amateur in philosophy, I have only a superficial understanding of the literature, so I won’t embarrass myself by attempting a sophisticated philosophical argument against Platonism.
 
 But I believe this: Platonism is a symptom of the cult value of mathematics internalized. 
+Mathematics does not come from some mystical realm. It comes from people. From us. It is how we perceive the world, how we abstract from it, and how we communicate those abstractions to one another that has given rise to what we know today as mathematics. 
+The roots of the Platonism, I believe, are psychological. 
+It is an illusion sustained by the cult of mathematics. 
+At the heart of the Platonic illusion lies precisely the inversion of subject and object that Benjamin diagnosed.
+We have come to revere mathematics so much that we find it hard to believe we could have created it ourselves.
+I would argue that much the same happens with logicism (math can be reduced to logic) and formalism (math can be reduced to the manipulation of symbols according to rules), the former born of the cult of logic, the latter of the cult of syntax.
 
+> Mathematics is neither physical nor mental, it’s social. It’s part of culture, it’s part of history […] There’s no math without people.
+>
+> — Reuben Hersh, “What Kind of Thing Is a Number?” {{< cite key="Her97" >}}
 
-
-It is not for me to decide. It is something that we have to build together. 
+It is not for me to decide. It is something that we have to build together. But I suggest, as a first step, that we take lesson from Walter Benjamin again. 
 
 Mathematical ability is not a linearly ordered set. 
 I propose each person’s mathematical ability is a unique high dimensional manifold. 
@@ -277,8 +284,7 @@ Academic selection projects them down to one dimensions
 
 There is no such thing as absolute mathematical truth. 
 
-The source of mathematics is never some mystical realm, it is people. It is how humans perceive the world, abstract the world, and communicate them with each other. 
-What we now know today as mathematics
+
 exhibition
 
 That crazy idea in the back of your mind that you dismiss as crankery. 
