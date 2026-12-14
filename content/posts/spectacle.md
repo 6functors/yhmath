@@ -331,28 +331,36 @@ This is not to say all mathematics needs to be applied mathematics — it is myo
 We should be free to pursue mathematics without having to justify its usefulness, but we should not go so far as to claim that mathematics derives its value from its very uselessness.
 Nor should we pursue mathematics aimlessly under the pretext of doing “mathematics for its own sake,” a view G. H. Hardy famously defended.
 (J. B. S. Haldane’s critique of Hardy’s position {{< cite key="Hal51" >}} is well worth reading.)
-Benjamin was deeply suspicious of the doctrine of *l’art pour l’art* — art for art’s sake, a central tenet of nineteenth-century Aestheticism which held that art need serve no moral, political, or practical end. He called it “a theology of art” and saw its consummation in Marinetti’s aestheticization of war.
+Benjamin was deeply suspicious of the doctrine of *l’art pour l’art* — art for art’s sake, a central tenet of nineteenth-century Aestheticism which sought to free art from the obligation to serve any moral, political, or practical end. He called it “a theology of art” and saw its consummation in Marinetti’s aestheticization of war.
 
 > “Fiat ars — pereat mundus” [Let there be art, though the world perish], declares Fascism. As Marinetti admits, it looks to war for the artistic satisfaction of a sensory perception transformed by technology. Here, evidently, *l’art pour l’art* reaches its consummation.
 > Humanity, once an object of spectacle for the Olympian gods in Homer, has now become a spectacle for itself.
 >
 > — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben80" note="Epilogue, p. 508" >}}
 
-Fifth, we must vehemently reject the notion of an “industrial age” of mathematics. 
-Has it been so long that the world has forgotten the the immense pain and suffering industrialization has brought the world? 
+Fifth, we must vehemently reject the notion of an “industrial era” of mathematics {{< cite key="Tao26" >}}.
+Have we so soon forgotten the immense pain and suffering that industrialization and colonialism have inflicted on humanity?
+Perhaps mathematicians in the First World have little sense of the traumatic associations the word “industrialization” carries for much of the rest of the world.
+What exactly does it mean to industrialize mathematics?
+What is the product? What are the raw materials? Who owns the means of production? And who supplies the labour?
+Industrialization entails a division of labour, the standardization of production, the mechanization of individual tasks, and the pursuit of ever greater efficiency.
+One of its great economic advantages is that the worker need no longer understand the entirety of the process in which he participates.
+Is this really what we want for mathematics?
+We already see the alienation of labour, the concentration of capital, and the self-destructive pursuit of efficiency in virtually every other line of work. Must we bring all this into mathematics, too?
 
 Sixth, popularization of math should be viewed more important. We should reject the stetrotype that mathematicians are ivory tower dwellers. Mathematicians should engage with the public. 
 
 Finally, and a bit surprisingly perhaps, I think we should embrace the new technologies, but with a caveat. 
 
 We are not powerless in this fight. 
-With our knowledge, we can try to devise, for example fully homomorphic encryption for large language models, methods of collaborative distillation. 
+With our knowledge, we can try to devise, for example, fully homomorphic encryption schemes for large language models, and methods of collaborative distillation. 
 We should not thank these companies. We owe them no moral . 
 
 
 exhibition
 
-Paracitic dependence on ritual
+As mechanical reproduction of art rids it of its paracitic dependence on ritual, I believe similar things will happen in math. 
+This is why, fundamentally, I feel that I am supportive of this technology. 
 
 
 
@@ -467,5 +475,8 @@ For my fellow junior mathematicians, I want to say this: Do not despair.
   {{< /bibitem >}}
   {{< bibitem key="Hal51" type="incollection" author="J. B. S. Haldane" booktitle="Everything Has a History" publisher="George Allen & Unwin" year="1951" url="https://www.arvindguptatoys.com/arvindgupta/historyjbs.pdf#page=110" >}}
   G. H. Hardy
+  {{< /bibitem >}}
+  {{< bibitem key="Tao26" type="misc" author="Terence Tao" publisher="The Numberphile Podcast" month="October 15," year="2026" note="Tao uses the phrase “industrial era” to describe a shift toward mathematical research in larger teams" url="https://www.numberphile.com/podcast/terence-tao-ai" >}}
+  No More Heroes - Terry Tao on AI in Mathematics
   {{< /bibitem >}}
 {{< /bibliography >}}
