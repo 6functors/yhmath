@@ -242,7 +242,6 @@ He is all the worst tech bro stereotypes rolled into one: the technological utop
 Am I the only one getting a serious case of déjà vu here?
 This is why, now more than ever, I am a staunch advocate of human agency, human authorship, and human creativity in mathematics.
 Dehumanization has a way of creeping up on you. Each time you give yourself over to the cult of math and science, each time you reduce human affairs to mere numbers, each time you dismiss the suffering of others as a small price to pay for technological progress, it takes a little bite out of your conscience. 
-
 Benjamin saw this coming nearly a century ago. In his critique of Marinetti, Benjamin draws our attention to an inversion of subject and object. Technology, originally a means to human ends, appears to acquire ends of its own, with human beings reduced to the means of achieving them.
 
 > Imperialistic war is a rebellion of technology which collects, in the form of “human material,” the claims to which society has denied its natural material.
@@ -254,7 +253,20 @@ Let me stress that I am by no means accusing any individuals or organizations of
 But the parallels are too numerous, and at times too uncanny, to ignore.
 History does not repeat itself, but it does tend to rhyme.
 
-## Where Does Mathematics Live?
+## Where Mathematics Lives — From Cult to Exhibition
+
+> Mathematics is neither physical nor mental, it’s social. It’s part of culture, it’s part of history […] There’s no math without people.
+>
+> — Reuben Hersh, “What Kind of Thing Is a Number?” {{< cite key="Her97" >}}
+
+This brings us back to the question with which we began.
+Where does mathematics live — in a body of truths independent of us, or in our efforts to make sense of mathematical ideas?
+There is a wealth of philosophical literature on this question. 
+One view particularly popular among mathematicians is Platonism — the idea that mathematical objects exist independently of us in an abstract realm beyond space and time, awaiting discovery.
+As a mere amateur in philosophy, I have only a superficial understanding of the literature, so I won’t embarrass myself by attempting a sophisticated philosophical argument against Platonism.
+
+But I believe this: Platonism is a symptom of the cult value of mathematics internalized. 
+
 
 
 It is not for me to decide. It is something that we have to build together. 
@@ -311,7 +323,7 @@ Mathematicians should engage politically with the public.
 
 Wittgenstein Deleuze. 
 
-Platonism is a symptom of the cult value of mathematics internalized. 
+
 
 For my fellow junior mathematicians, I want to say this: Do not despair. 
 
@@ -410,5 +422,8 @@ For my fellow junior mathematicians, I want to say this: Do not despair.
   {{< /bibitem >}}
   {{< bibitem key="Mar09" author="Filippo Tommaso Marinetti" type="incollection" booktitle="Futurist Manifestos" editor="Umbro Apollonio" translator="R. W. Flint" publisher="Viking Press" year="1973" pages="19–24" note="Published in French in Le Figaro, February 20, 1909" url="https://www.italianfuturism.org/manifestos/foundingmanifesto/" >}}
   The Founding and Manifesto of Futurism
+  {{< /bibitem >}}
+  {{< bibitem key="Her97" type="misc" author="Reuben Hersh" publisher="Edge" month="February 10," year="1997" url="https://www.edge.org/conversation/reuben_hersh-what-kind-of-thing-is-a-number" urldate="December 14, 2026" >}}
+  What Kind of Thing Is a Number?
   {{< /bibitem >}}
 {{< /bibliography >}}
