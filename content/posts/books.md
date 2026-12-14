@@ -72,6 +72,7 @@ tags: []
 - E. R. Berlekamp, David Wolfe, *Mathematical Go: Chilling Gets the Last Point* (1994)
 - E. R. Berlekamp, J. Conway, R. Guy, *Winning Ways for Your Mathematical Plays* (1982)
 - Peter Winkler, *Mathematical Puzzles: A Connoisseur's Collection* (2003)
+- Boris A. Kordemsky, *The Moscow Puzzles: 359 Mathematical Recreations* (1992)
 - Martin Gardner, *Mathematics, Magic and Mystery* (1956)
 - Martin Gardner, *Mathematical Magic Show* (1977)
 - Colm Mulcahy, *Mathematical Card Magic: Fifty-Two New Effects* (2013)

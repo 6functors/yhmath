@@ -203,9 +203,9 @@ Here, I must emphatically advocate the opposite slogan.
 **More ego, less math.**
 We had enough math lately. 
 Machines are churning out an obscene amount of slop as I write. 
-The ego, on the other hand, is part of a healthy trio that makes up the human psyche: the id, the ego, and the superego.
+The ego, on the other hand, is part of a healthy trio that makes up the human psyche: the id, the ego, and the superego {{< cite key="Fre23" >}}.
 People often confuse “having an ego” with “being egotistical.”
-I think having an ego is not just healthy but necessary if one is to do good mathematics.
+I believe that having an ego is not just healthy but necessary if one is to do good mathematics.
 Good mathematics, like good art, comes from searching deeply within oneself, as Grothendieck has taught us. 
 
 > I simply trusted, as I had before, the humble voice of things, and followed that within me which knew how to listen.
@@ -214,25 +214,34 @@ Good mathematics, like good art, comes from searching deeply within oneself, as 
 
 It is the people who tell you not to have an ego that you should be wary of.
 Here I am reminded of one man — Filippo Tommaso Marinetti, the Italian poet, founder of Futurism and an ally of Mussolini.
-Under Mussolini, he headed the Fascist writers’ syndicate and later chaired the literary subcommittee of the regime’s Commission for the Purging of Books.
+Under Mussolini, he headed the Fascist writers’ syndicate {{< cite key="EI34" >}} and later chaired the literary subcommittee of the regime’s Commission for the Purging of Books {{< cite key="Bor12" note="p. 132" >}}.
 The core of Marinetti’s ideology was twofold — the dehumanization of the human and the humanization of the machine.
 
 He was one of the first to propose ridding literature of the human ego.
-In his 1912 *Technical Manifesto of Futurist Literature*, Marinetti declared, “Destroy the ‘I’ in literature: that is, all psychology.”
-He went so far as to demand that verbs be used in the infinitive, *to see* in place of *I see*, so that they might “not be subordinated to the I of the writer who observes or imagines.”
+In his 1912 *Technical Manifesto of Futurist Literature*, Marinetti declared, “Destroy the ‘I’ in literature: that is, all psychology” {{< cite key="Mar12" note="§ 11, p. 122" >}}.
+He went so far as to demand that verbs be used in the infinitive, *to see* in place of *I see*, so that they might “not be subordinated to the I of the writer who observes or imagines” {{< cite key="Mar12" note="§ 2, pp. 119–120" >}}.
+By 1916, even the physical presence of the poet had become a problem. In his manifesto *Dynamic and Synoptic Declamation*, Marinetti instructed those reciting Futurist poetry to “completely dehumanize the voice” and to “completely dehumanize the face” {{< cite key="Mar16" note="§§ 2–3, p. 2" >}}.
 
 And, as it happens, he wanted more math, too.
 Marinetti was enamored of math and science and sought to extend their dominion over virtually every sphere of human activity.
-Marinetti proposed replacing literary criticism with what he called “measurement” {{< cite key="Mar27" >}}.
-He advocated applying rational mechanics to the evaluation of paintings and sculptures. He even went so far as to suggest that we “measure our regrets algebraically” {{< cite key="Mar40" >}}.
+He proposed replacing punctuation with mathematical symbols {{< cite key="Mar12" note="§ 6, p. 120" >}}.
+He called for “measurement” to take the place of literary criticism {{< cite key="Mar27" >}}.
+He advocated applying rational mechanics to the evaluation of paintings and sculptures {{< cite key="Mar40" note="p. 40" >}}. He even went so far as to suggest that we “measure our regrets algebraically” {{< cite key="Mar40" note="p. 41" >}}.
+When it came to machines, Marinetti was an incurable romantic. He wrote of the “lyrical initiative of electricity,” the “grand solidarity of nervous motors” {{< cite key="Mar14" note="p. 176" >}}, and the “quick and ardent soul” of a locomotive {{< cite key="Mar11" note="p. 90" >}}.
+He looked forward to the creation of the “mechanical man with interchangeable parts” {{< cite key="Mar12" note="p. 125" >}}, who would be “naturally cruel, omniscient, and combative” {{< cite key="Mar11" note="p. 90" >}}.
 
-In Marinetti, of course, we also find an ardent champion of the cult value of math and science. He, too, subscribed to the myth of the lone scientific genius. And every such genius, it seems, needs a foil — an ignorant, hidebound academic establishment standing in his way. In 1909, Marinetti declared his intention to destroy “academies of every kind.” Twenty years later, he accepted an appointment to the Royal Academy of Italy.
 
-When it came to machines, Marinetti was an incurable romantic.
+In Marinetti, of course, we also find an ardent champion of the cult value of math and science. He, too, subscribed to the myth of the lone scientific genius {{< cite key="Anto12" note="pp. 71–74" >}}.
+“Great inventors,” he wrote in a private note, “are madmen who have solidified their madness” {{< cite key="Anto12" note="p. 71, n. 45" >}}.
+And every such genius, it seems, needs a foil — an ignorant, hidebound academic establishment standing in his way.
+In 1909, Marinetti declared his intention to destroy “academies of every kind” {{< cite key="Mar09" note="§ 10" >}}. Ironically, 20 years later, he accepted an appointment to the Royal Academy of Italy {{< cite key="EI34" >}}.
+He is all the worst tech bro stereotypes rolled into one: the technological utopianism, the anti-establishment rhetoric, the anthropomorphization of machines, the fetishization of scientific genius, and the contempt for human subjectivity.
+
+
 
 Am I the only one getting a serious case of déjà vu here?
 This is why, now more than ever, I am a staunch advocate of human agency and human authorship in math.
-Dehumanization has a way of creeping up on you. Once you succumb to the cult of math and science, once you grow accustomed to reducing human affairs to numbers, it is remarkably easy to lose sight of the human beings behind them.
+Dehumanization has a way of creeping up on you. Each time you give yourself over to the cult of math and science, each time you reduce human affairs to mere numbers, each time you dismiss the suffering of others as a small price to pay for technological progress, it takes a little bite out of your conscience.
 To be honest, I hesitated to write this article, for fear that drawing parallels with fascism might be too inflammatory. 
 Let me stress that I am by no means accusing any individuals or organizations of extreme ideologies.
 But the parallels are too numerous, and at times too uncanny, to ignore.
@@ -242,10 +251,13 @@ History does not repeat itself, but it does tend to rhyme.
 
 What we now know today as mathematics
 
+It is not for me to decide. It is something that we have to build together. 
+
 Mathematical ability is not a linearly ordered set. 
 I propose each person’s mathematical ability is a unique high dimensional manifold. 
 Academic selection projects them down to one dimensions
 
+The source of mathematics is never some mystical realm, it is people. It is how humans perceive the world, abstract the world, and communicate them with each other. 
 exhibition
 
 That crazy idea in the back of your mind that you dismiss as crankery. 
@@ -353,13 +365,40 @@ Platonism is a symptom of the cult value of mathematics internalized.
   {{< bibitem key="Yud08" type="misc" author="Eliezer Yudkowsky" publisher="LessWrong" month="September 26," year="2008" url="https://www.lesswrong.com/posts/kXSETKZ3X9oidMozA/the-level-above-mine" urldate="December 12, 2026" >}}
   The Level Above Mine
   {{< /bibitem >}}
+  {{< bibitem key="Fre23" author="Sigmund Freud" type="book" year="1923" note="See the Library of Congress exhibition Sigmund Freud: Conflict & Culture for the three-part model of the psyche" url="https://www.loc.gov/exhibits/freud/ex/73a.html" >}}
+  The Ego and the Id
+  {{< /bibitem >}}
   {{< bibitem key="Gro86" author="Alexandre Grothendieck" type="book" translator="Saad Slaoui and Jackson Van Dyke" year="1986" note="English translation in progress" url="https://web.ma.utexas.edu/users/slaoui/notes/recoltes_et_semailles.pdf#page=37" urldate="December 13, 2026" >}}
   Récoltes et Semailles
+  {{< /bibitem >}}
+  {{< bibitem key="EI34" type="incollection" booktitle="Enciclopedia Italiana" publisher="Istituto della Enciclopedia Italiana" year="1934" url="https://www.treccani.it/enciclopedia/filippo-tommaso-marinetti_%28Enciclopedia-Italiana%29/" >}}
+  Marinetti, Filippo Tommaso (Emilio)
+  {{< /bibitem >}}
+  {{< bibitem key="Bor12" author="Rita Borioni" type="incollection" booktitle="Vedere, sentire, comprendere l’altro" editor="Paolo Coen" publisher="Rubbettino" year="2012" url="https://www.academia.edu/10965718/Vedere_lAltro_vedere_la_Shoah_ed_by_Paolo_Coen" >}}
+  Le industrie culturali in Italia di fronte alle leggi razziali del 1938
+  {{< /bibitem >}}
+  {{< bibitem key="Mar12" author="Filippo Tommaso Marinetti" type="incollection" booktitle="Futurism: An Anthology" editor="Lawrence Rainey, Christine Poggi, and Laura Wittman" translator="Lawrence Rainey" publisher="Yale University Press" year="2009" pages="119–125" note="Originally published May 11, 1912" url="https://markdyal.com/wp-content/uploads/2015/03/futurism-anthology.pdf#page=134" >}}
+  Technical Manifesto of Futurist Literature
+  {{< /bibitem >}}
+  {{< bibitem key="Mar16" author="Filippo Tommaso Marinetti" type="misc" month="March 11," year="1916" note="Italian original, Fondazione Memofonte. The quotations are translated directly from the Italian" url="https://www.memofonte.it/files/Progetti/Futurismo/Manifesti/I/79.pdf#page=2" >}}
+  La declamazione dinamica e sinottica
   {{< /bibitem >}}
   {{< bibitem key="Mar27" author="Filippo Tommaso Marinetti" type="article" journal="La Fiera Letteraria" year="1927" note="Italian text in Manifesti futuristi, Accademia della Crusca and Fondazione Memofonte" url="https://futurismo.accademiadellacrusca.org/testo.asp?IDDoc=116&IDR=118&idc=1" >}}
   La misurazione futurista
   {{< /bibitem >}}
   {{< bibitem key="Mar40" author="Filippo Tommaso Marinetti, with Marcello Puma and Pino Masnata" type="article" journal="La Gazzetta del Popolo" month="February 2," year="1940" note="Reprinted as “Calcolo poetico delle battaglie” in PierLuigi Albini, ed., Manifesti futuristi: scienza, macchine, natura (rev. 2012), pp. 40–42. Italian original on p. 41 reads “misuriamo algebricamente i rimpianti”" url="https://www.homolaicus.com/arte/futurismo/testi/Manifesti_futuristi_scienza_macchine_natura.pdf#page=40" >}}
   La matematica futurista
+  {{< /bibitem >}}
+  {{< bibitem key="Mar14" author="Filippo Tommaso Marinetti" type="incollection" booktitle="Futurism: An Anthology" editor="Lawrence Rainey, Christine Poggi, and Laura Wittman" translator="Lawrence Rainey" publisher="Yale University Press" year="2009" pages="175–180" note="Manifesto dated March 18, 1914" url="https://markdyal.com/wp-content/uploads/2015/03/futurism-anthology.pdf#page=191" >}}
+  Geometrical and Mechanical Splendor and the Numerical Sensibility
+  {{< /bibitem >}}
+  {{< bibitem key="Mar11" author="Filippo Tommaso Marinetti" type="incollection" booktitle="Futurism: An Anthology" editor="Lawrence Rainey, Christine Poggi, and Laura Wittman" translator="Lawrence Rainey" publisher="Yale University Press" year="2009" pages="89–92" note="From Le Futurisme (1911)" url="https://markdyal.com/wp-content/uploads/2015/03/futurism-anthology.pdf#page=105" >}}
+  Multiplied Man and the Reign of the Machine
+  {{< /bibitem >}}
+  {{< bibitem key="Anto12" author="Pierpaolo Antonello" type="book" publisher="Nino Aragno Editore" address="Turin" year="2012" url="https://www.academia.edu/1599989/Contro_il_materialismo_Le_due_culture_in_Italia_bilancio_di_un_secolo_Turin_Aragno_2012" >}}
+  Contro il materialismo. Le «due culture» in Italia: bilancio di un secolo
+  {{< /bibitem >}}
+  {{< bibitem key="Mar09" author="Filippo Tommaso Marinetti" type="incollection" booktitle="Futurist Manifestos" editor="Umbro Apollonio" translator="R. W. Flint" publisher="Viking Press" year="1973" pages="19–24" note="Published in French in Le Figaro, February 20, 1909" url="https://www.italianfuturism.org/manifestos/foundingmanifesto/" >}}
+  The Founding and Manifesto of Futurism
   {{< /bibitem >}}
 {{< /bibliography >}}
