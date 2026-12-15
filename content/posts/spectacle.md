@@ -348,13 +348,19 @@ One of its great economic advantages is that the worker need no longer understan
 Is this really what we want for mathematics?
 We already see the alienation of labour, the concentration of capital, and the self-destructive pursuit of efficiency in virtually every other line of work. Must we bring all this into mathematics, too?
 
-Sixth, popularization of math should be viewed more important. We should reject the stetrotype that mathematicians are ivory tower dwellers. Mathematicians should engage with the public. 
+Sixth, we should attach greater importance to the popularization of mathematics. 
+We should reject the stereotype of mathematicians as ivory tower dwellers. 
+We need mathematicians who actively engage with the public, and we should create positions in which those who excel at it can devote most of their time to doing so.
+The reason we are in this predicament is precisely that the public, too, has internalized the cult value of mathematics.
+We should devote time to ridding the world of this poison and encouraging people to take an active part in mathematics once again.
+How we should go about this is a question of crucial importance, one that deserves an article of its own.
 
 Finally, and a bit surprisingly perhaps, I think we should embrace the new technologies, but with a caveat. 
+So far, I have spoken at length about the cult value of mathematics. I have said very little, however, about its counterpart in Benjamin’s analysis — its exhibition value.
 
 We are not powerless in this fight. 
 With our knowledge, we can try to devise, for example, fully homomorphic encryption schemes for large language models, and methods of collaborative distillation. 
-We should not thank these companies. We owe them no moral . 
+We should not thank these companies. We owe them no moral baggage. 
 
 
 exhibition
