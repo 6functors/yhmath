@@ -119,7 +119,7 @@ From the anthropomorphization of their machines as “math genius” {{< cite ke
 > 
 > — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction*
 
-Just as these regimes stepped between the viewer and the artist, so the owners of the machines now step between one mathematician and another. And the human element that gives the aura its authenticity is perverted, estranged from us, reduced to weights in a neural network. It puzzles me that some people feel no such discomfort.
+Just as these regimes stepped between the viewer and the artist, so the owners of the machines now step between one mathematician and another. And the human element that gives the aura its authenticity is perverted, estranged from us, reduced to weights in a neural network. It puzzles me how some people do not sense this discomfort.
 
 In such a spectacle, there is little difference between those who stage it (the prompters), who understand but a tiny fraction of the proof they claim credit for, and the spectators, who understand even less.
 Yet the prompters would have us applaud them, too. 
