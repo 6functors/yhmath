@@ -145,6 +145,7 @@ When they are completely hidden, they can be anywhere.
 > — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="p. 225" >}}
 
 There are, of course, structures of power in academia, and there needs to be an honest discussion about them. But in these cries of “Gatekeeping!” I hear no genuine desire for such a discussion. 
+What, after all, have we been keeping from them?
 What they really accuse us of is hoarding the cult value of mathematics — of refusing to share it with them. 
 
 It is anti-elitist rhetoric in the service of a new elite. 
