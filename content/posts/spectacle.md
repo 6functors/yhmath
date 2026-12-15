@@ -376,7 +376,7 @@ Benjamin observed that film opens up entirely new dimensions of sensory experien
 > — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="p. 236" >}}
 
 There is, however, a world of difference between mathematics *as spectacle* and mathematics *for exhibition*. In the former, what is exhibited is the power of those who possess the means of doing mathematics. In the latter, what is exhibited is mathematics itself.
-A proof may be made available to everyone and still remain a spectacle. The question is whether those who come to see it are given the means to exercise their own intellectual agency. Are we, in Benjamin’s words, *“making co-workers out of readers or spectators”* {{< cite key="Ben70" note="p. 93" >}}?
+A proof may be made available to everyone and still remain a spectacle. The question is whether those who come to see it are given the means to exercise their own intellectual agency. Are we, in Benjamin’s words, “making co-workers out of readers or spectators” {{< cite key="Ben70" note="p. 93" >}}?
 
 The caveat is that these technologies must be in the hands of the many, not the few. This is something we will have to fight for.
 We are not powerless in this fight. We can put our mathematical knowledge to work by developing, for example, fully homomorphic encryption schemes for large language models and methods of collaborative distillation to improve open-source and open-weight models.
