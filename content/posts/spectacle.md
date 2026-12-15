@@ -159,7 +159,7 @@ Who are we really handing it over to?
 > — Umberto Eco, “Ur-Fascism” {{< cite key="Eco95" note="§ 13" >}}
 
 
-The cult value of math, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those who threaten to displace our agency. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace. 
+The cult of mathematics, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those who threaten to displace our agency. We have dug our own graves. Alas, it is finally dead. Let it die, and may it rest in peace.
 
 
 
