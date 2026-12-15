@@ -394,8 +394,11 @@ button.copy-button {
 
 .content p {
   -webkit-hyphens: auto;
+  -webkit-hyphenate-limit-before: 6;
+  -webkit-hyphenate-limit-after: 5;
   overflow-wrap: anywhere;
   hyphens: auto;
+  hyphenate-limit-chars: 13 6 5;
   text-align: justify;
   text-wrap: pretty;
 }
