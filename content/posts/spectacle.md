@@ -192,7 +192,7 @@ We should be suspicious of them when they say “It’s really team humanity” 
 
 
 I believe there is a real danger in trying to reduce human affairs to a set of problems that can be solved with enough science, enough rigor, enough compute, enough “rationality” — and in hoping that some future “superintelligence” will solve them all for us.
-One can’t help but wonder whether the very notion of “superintelligence” is itself born of the cult value of science.
+One can’t help but wonder whether the very notion of “superintelligence” is itself born of the cult of science.
 They overestimate how far the scientific method can take us in the messy and unpredictable business of human affairs.
 And they severely overestimate the power of “intelligence” (human or otherwise) — a ludicrously ill-defined term that reeks of cult value.
 
