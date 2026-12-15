@@ -289,9 +289,10 @@ I think of mathematics as a branch of philosophy. What is a mathematician, after
 “Yes,” I hear you say, “but where do we go from here?”
 And there’s the rub.
 
-The truth is, I have no idea. Nor is it for me alone to decide. The future of mathematics is something we have to build together. 
+The truth is, I have no idea. Nor is it for me alone to decide. 
+The future of mathematics is something we have to build together. 
 But I suggest, as a first step, that we turn once more to Walter Benjamin.
-Drawing on what I have learned from him, I propose a few necessary but not sufficient conditions for building that future.
+Drawing on what I have learned from Benjamin, I propose a few necessary but not sufficient conditions for what I will tentatively call *mathematics for exhibition*.
 
 First, we should do away with the cult of mathematics and, with it, the myth of genius that has long plagued our discipline. 
 Mathematical ability is not a linearly ordered set like the real line. 
@@ -322,7 +323,7 @@ Mathematicians who do not care about philosophy miss out on so much.
 Call me a crank, but I am a firm believer in the power of philosophical theories to inspire real mathematics.
 We should write mathematics the way philosophers write philosophy. 
 Less emphasis on rigor, more on ideas and how we arrived at them.
-How often have you read a proof, understood every single line of it, and still had absolutely no idea how anyone could have come up with it?
+How often have you read a proof, understood every single line of it, and still come away feeling that you understood nothing?
 Tell me the philosophy behind your theorems. Tell me what you think they mean. Tell me what you tried, what went wrong, and why.
 (And, much to Marinetti’s dismay, I would like to see more of the first person singular in mathematical writing.)
 
@@ -360,10 +361,14 @@ How we should go about this is a question of crucial importance, one that deserv
 
 Finally, and perhaps a little surprisingly, I think we should embrace the technologies of mechanical reproduction of mathematics, but with one caveat.
 So far, I have spoken at length about the cult value of mathematics. I have said very little, however, about its counterpart in Benjamin’s analysis — its *exhibition value*.
+The exhibition value of a work of art is the value it derives from being exhibited to an audience. 
+As art is emancipated from its dependence on ritual, its exhibition value increasingly comes to the fore.
+As mechanical reproduction of art rids it of its paracitic dependence on ritual, I believe similar things will happen in math. 
+This is why, fundamentally, I am supportive of this technology. 
 
 The caveat is that these technologies must be in the hands of the many, not the few. This is something we will have to fight for.
 We are not powerless in this fight. With our knowledge, we can try to devise, for example, fully homomorphic encryption schemes for large language models and methods of collaborative distillation to improve open-source and open-weight models.
-We owe these companies no debt of gratitude. Nor do I see anything inherently immoral about distilling their models. What, after all, is pretraining itself if not the distillation of the collective knowledge of humanity on the internet, often without the consent of those who contributed to it?
+We owe these companies no debt of gratitude. Nor do I see anything immoral about distilling their models. What, after all, is pretraining itself if not the distillation of the collective knowledge of humanity on the internet, often without the consent of those who contributed to it?
 In distilling their models, we are simply taking back what is ours.
 It is our answer to their demonstration of power.
 
@@ -371,8 +376,8 @@ It is our answer to their demonstration of power.
 >
 > — Nishad Kothari, in conversation with Joseph Newton {{< cite key="New26" >}}
 
-As mechanical reproduction of art rids it of its paracitic dependence on ritual, I believe similar things will happen in math. 
-This is why, fundamentally,  I am supportive of this technology. 
+
+
 For my fellow junior mathematicians, I want to say this: Do not despair. 
 
 
