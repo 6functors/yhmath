@@ -110,7 +110,7 @@ In such spectacles, the cult value of art reaches its peak and the aura of art i
 We live in an age when mathematics is becoming a spectacle, staged by you-know-who, with the usual “tech bros” in the front row, who treat it paradoxically with both reverence and philistinism.
 No one applauds a proof more loudly or shows less inclination to read it. It came as no surprise, of course, that those who stage this spectacle make so much of the cult value of math.
 
-From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}} (those machines do pose existential risks, but most of the danger comes from those who control them). Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
+From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}} (those machines do pose existential risks, but the bulk of that comes from those who control them). Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
 
 > Humanity’s alienation from itself has gone so far that it can experience its own annihilation as an aesthetic pleasure of the highest order.
 > 
@@ -130,7 +130,7 @@ Meanwhile, the companies behind such spectacles are rather less forthcoming with
 
 There were mathematicians such as Terence Tao who hoped that by engaging with these companies we might persuade them to be more transparent, but Prof. Tao has clearly not studied Walter Benjamin. 
 The cult value in a ritual is most effective when its source is not shown — “what mattered was their existence, not their being on view.”
-The less we see of these machines, the more mysterious they become.
+The less they are shown, the more mysterious they become.
 When they are completely hidden, they can be anywhere. 
 
 
