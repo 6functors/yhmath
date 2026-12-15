@@ -228,7 +228,7 @@ He went so far as to demand that verbs be used in the infinitive, *to see* in pl
 By 1916, even the physical presence of the poet had become a problem. In his manifesto *Dynamic and Synoptic Declamation*, Marinetti instructed those reciting Futurist poetry to “completely dehumanize the voice” and to “completely dehumanize the face” {{< cite key="Mar16" note="§§ 2–3, p. 2" >}}.
 
 And, as it happens, he wanted more math, too.
-Marinetti was enamored of math and science and sought to extend their dominion over virtually every sphere of human activity.
+Marinetti was enamored of math, science, and technology and sought to extend their dominion over virtually every sphere of human activity.
 He proposed replacing punctuation with mathematical symbols {{< cite key="Mar12" note="§ 6, p. 120" >}}.
 He called for “measurement” to take the place of literary criticism {{< cite key="Mar27" >}}.
 He urged that rational mechanics be applied to the evaluation of paintings and sculptures {{< cite key="Mar40" note="p. 40" >}}. He even went so far as to suggest that we “measure our regrets algebraically” {{< cite key="Mar40" note="p. 41" >}}.
