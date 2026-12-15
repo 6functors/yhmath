@@ -144,7 +144,7 @@ When they are completely hidden, they can be anywhere.
 There are, of course, structures of power in academia, and there needs to be an honest discussion about them. But in these cries of “Gatekeeping!” I hear no genuine desire for such a discussion. 
 What they really accuse us of is hoarding the cult value of mathematics — of refusing to share it with them. 
 It made little sense to me that one should put on a performance of nonchalance about academic prestige and yet be moved to poetry by the cult value of math — the very source of that prestige.
-It made even less sense to me that one should be moved to such poetry while showing so little interest in the process of doing mathematics, in a journey like that of Andrew Wiles — the very source of the aura.
+It made even less sense to me that one should be moved to such poetry while showing so little interest in the human experience of doing mathematics, in a journey like that of Andrew Wiles — the very source of the aura.
 
 It is anti-elitist rhetoric in the service of a new elite. 
 Except that what the old elite earn in a year, the new elite could afford to leave as a tip. 
@@ -366,15 +366,17 @@ Finally, and perhaps a little surprisingly, I think we should embrace the techno
 So far, I have spoken at length about the cult value of mathematics. I have said very little, however, about its counterpart in Benjamin’s analysis — its *exhibition value*.
 The exhibition value of a work of art is the value it derives from being exhibited to an audience. 
 As mechanical reproduction emancipates art from what Benjamin calls its “parasitical dependence on ritual,” its exhibition value increasingly comes to the fore. I believe the mechanical production of proofs may do much the same for mathematics.
-This, fundamentally, is why I support these technologies.
+It is this possibility, above all, that leads me to embrace these technologies.
 The very nature of *mathematics for exhibition* is something we have yet to explore together.
-(There is, however, a world of difference between mathematics as spectacle and mathematics for exhibition. In the former, what is exhibited is the power of those who possess the means of doing mathematics. In the latter, what is exhibited is mathematics itself.)
 Photography and film, the very technologies that contributed to the withering of the aura of art, became art forms in their own right.
 Benjamin observed that film opens up entirely new dimensions of sensory experience.
 
 > With the close-up, space expands; with slow motion, movement is extended. The enlargement of a snapshot does not simply render more precise what in any case was visible, though unclear: it reveals entirely new structural formations of the subject.
 >
 > — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="p. 236" >}}
+
+There is, however, a world of difference between mathematics *as spectacle* and mathematics *for exhibition*. In the former, what is exhibited is the power of those who possess the means of doing mathematics. In the latter, what is exhibited is mathematics itself.
+A proof may be made available to everyone and still remain a spectacle. The question is whether those who come to see it are given the means to exercise their own intellectual agency. Are we, in Benjamin’s words, *“making co-workers out of readers or spectators”* {{< cite key="Ben70" note="p. 93" >}}?
 
 The caveat is that these technologies must be in the hands of the many, not the few. This is something we will have to fight for.
 We are not powerless in this fight. We can put our mathematical knowledge to work by developing, for example, fully homomorphic encryption schemes for large language models and methods of collaborative distillation to improve open-source and open-weight models.
@@ -406,6 +408,9 @@ And we have only just begun.
   {{< /bibitem >}}
   {{< bibitem key="Ben68b" author="Walter Benjamin" type="incollection" booktitle="Illuminations" editor="Hannah Arendt" translator="Harry Zohn" publisher="Harcourt, Brace & World" address="New York" year="1968" pages="155–200" url="https://rtraba.com/wp-content/uploads/2016/03/benjamin-walter-illuminations.pdf" >}}
   On Some Motifs in Baudelaire
+  {{< /bibitem >}}
+  {{< bibitem key="Ben70" author="Walter Benjamin" type="article" journal="New Left Review" volume="I" number="62" month="July–August" year="1970" pages="83–96" url="https://newleftreview.org/issues/i62/articles/walter-benjamin-the-author-as-producer" >}}
+  The Author as Producer
   {{< /bibitem >}}
   {{< bibitem key="Ben80" author="Walter Benjamin" type="incollection" booktitle="Gesammelte Schriften, Band I, Teil 2" editor="Rolf Tiedemann and Hermann Schweppenhäuser" publisher="Suhrkamp" address="Frankfurt am Main" year="1980" pages="471–508" url="https://de.wikisource.org/wiki/Seite:Das_Kunstwerk_im_Zeitalter_seiner_technischen_Reproduzierbarkeit_(Dritte_Fassung).pdf/38" >}}
   Das Kunstwerk im Zeitalter seiner technischen Reproduzierbarkeit (Dritte Fassung)
