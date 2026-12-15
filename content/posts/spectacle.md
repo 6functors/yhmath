@@ -39,8 +39,9 @@ As mechanical reproduction and mass media have made images of art abundant, the 
 > — Walter Benjamin, “On Some Motifs in Baudelaire” {{< cite key="Ben68b" note="p. 188" >}}
 
 The parallel with mathematics is striking. In the past, the printing press could *reproduce* a mathematical proof. Today, a machine can *produce* one.
+Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither.
 
-Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither. It is unsurprising that mathematicians lament this loss.
+It is unsurprising that mathematicians lament this loss.
 There is something deeply human in the aura of mathematics. 
 It is not just the aesthetic pleasure we take in the elegance of a proof or the profundity of a theory.
 Something beautiful happens when things click in your head, when you feel what other mathematicians have felt. For a moment, you feel close to them on a spiritual level — even to those who have been dead for centuries.
