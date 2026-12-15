@@ -198,7 +198,7 @@ What I find particularly interesting is his choice of words in *The Level Above 
 
 I find it particularly ironic, then, that when mathematicians object to attempts to automate their research, some of these very people should tell them, “More math, less ego.”
 In fact, some mathematicians agree with them and would like to see an egoless, creditless mathematics.
-Here, I must emphatically advocate the opposite slogan: 
+Here, I must emphatically insist on the opposite slogan:
 **More ego, less math.**
 We’ve had enough math lately.
 Machines are churning out an obscene amount of slop as I write. 
@@ -225,7 +225,7 @@ And, as it happens, he wanted more math, too.
 Marinetti was enamored of math and science and sought to extend their dominion over virtually every sphere of human activity.
 He proposed replacing punctuation with mathematical symbols {{< cite key="Mar12" note="§ 6, p. 120" >}}.
 He called for “measurement” to take the place of literary criticism {{< cite key="Mar27" >}}.
-He advocated applying rational mechanics to the evaluation of paintings and sculptures {{< cite key="Mar40" note="p. 40" >}}. He even went so far as to suggest that we “measure our regrets algebraically” {{< cite key="Mar40" note="p. 41" >}}.
+He called for the application of rational mechanics to the evaluation of paintings and sculptures {{< cite key="Mar40" note="p. 40" >}}. He even went so far as to suggest that we “measure our regrets algebraically” {{< cite key="Mar40" note="p. 41" >}}.
 When it came to machines, Marinetti was an incurable romantic. He wrote of the “lyrical initiative of electricity,” the “grand solidarity of nervous motors” {{< cite key="Mar14" note="p. 176" >}}, and the “quick and ardent soul” of a locomotive {{< cite key="Mar11" note="p. 90" >}}.
 He looked forward to the creation of the “mechanical man with interchangeable parts” {{< cite key="Mar12" note="p. 125" >}}, who would be “naturally cruel, omniscient, and combative” {{< cite key="Mar11" note="p. 90" >}}.
 
