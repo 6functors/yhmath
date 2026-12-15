@@ -271,7 +271,6 @@ It is an illusion sustained by the cult of mathematics.
 At the heart of the Platonic illusion lies precisely the inversion of subject and object that Benjamin diagnosed.
 We have come to revere mathematics so much that we find it hard to believe it is *part of us, not beyond us.*
 I would argue that much the same happens with logicism (math can be reduced to logic) and formalism (math can be reduced to the manipulation of symbols according to rules), the former born of the cult of logic, the latter of the cult of syntax.
-(I do not believe mathematics is invented either, for inventions serve a particular material purpose, but mathematics, as part of our humanity, should not be of service for anything but each other.)
 
 > Mathematics is neither physical nor mental, it’s social. It’s part of culture, it’s part of history […] There’s no math without people.
 >
