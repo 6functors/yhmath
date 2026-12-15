@@ -240,14 +240,13 @@ In Marinetti, of course, we also find an ardent champion of the cult value of ma
 “Great inventors,” he wrote in a private note, “are madmen who have solidified their madness” {{< cite key="Anto12" note="p. 71, n. 45" >}}.
 And every such genius, it seems, needs a foil — an ignorant, hidebound academic establishment standing in his way.
 In 1909, Marinetti declared his intention to destroy “academies of every kind” {{< cite key="Mar09" note="§ 10" >}}. Ironically, 20 years later, he accepted an appointment to the Royal Academy of Italy {{< cite key="EI34" >}}.
+
 He is all the worst tech bro stereotypes rolled into one: the technological utopianism, the anti-establishment rhetoric, the anthropomorphization of machines, the fetishization of scientific genius, and the contempt for human subjectivity.
-
-
-
 Am I the only one getting a serious case of déjà vu here?
 
 This is why, now more than ever, I am a staunch advocate of human agency, human authorship, and human creativity in mathematics.
 Dehumanization has a way of creeping up on you. Each time you give yourself over to the cult of math and science, each time you reduce human affairs to mere numbers, each time you dismiss the suffering of others as a small price to pay for technological progress, it takes a little bite out of your conscience. 
+
 Benjamin saw this coming nearly a century ago. In his critique of Marinetti, Benjamin draws our attention to an inversion of subject and object. Technology, originally a means to human ends, appears to acquire ends of its own, with human beings reduced to the means of achieving them.
 
 > Imperialistic war is a rebellion of technology which collects, in the form of “human material,” the claims to which society has denied its natural material.
