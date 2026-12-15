@@ -11,8 +11,8 @@ That which withers in the age of mechanical reproduction is the aura of the work
 {{< /pullquote >}}
 
 For the longest time, we mathematicians have had the luxury of being complacent about our supposed role in the world — “a mathematician is a machine for turning coffee into theorems”, in the words of Alfréd Rényi.
-This is no longer the case, for reasons we all know — trillion dollar companies now have actual machines that can turn electricity, along with the world’s ecological future and people’s livelihoods, into theorems.
-Karmically, we are now forced to confront philosophical questions about our role and our work — questions we have long shunned.
+This is no longer the case, for reasons we all know. Trillion dollar companies now have actual machines that can turn electricity, along with the world’s ecological future and people’s livelihoods, into theorems.
+Karmically, we are now forced to confront philosophical questions about our role and our work, which we have long shunned.
 I propose that the most important branch of mathematics right now is philosophy of mathematics, and I urge my fellow mathematicians to think more deeply about how our work relates to the world.
 
 Amid the epistemic ruins these companies have left behind, I discern an ontological schism within the mathematical community — one that has lain dormant for long stretches but is now fully awake, entangled with and amplified by politics both within and far beyond academia. Where does mathematics live — in a body of truths independent of us, or in our efforts to make sense of mathematical ideas? We caught a glimpse of this tension a century ago, in the debates between Hilbert and Brouwer {{< cite key="Pos98" >}}. Modulo the ethical concerns about said companies (and they’re hard to overlook), my impression is that mathematicians who lean towards the former tend to be more receptive to the changes these companies are bringing to mathematics and to their vision of its future, and those who lean toward the latter view seem more inclined to reject both.
@@ -307,9 +307,12 @@ We should stop mistaking difficulty for depth, technical sophistication for orig
 Second, we should not be bound by conventional wisdom of any kind in mathematics. There is no such thing as absolute mathematical truth. 
 Just as we should reject the mechanistic way in which “rationalists” approach the world, we should reject the mechanistic way in which we ourselves have approached mathematics.
 Indulge that crazy idea you had as an undergraduate — the one you dismissed as crankery but have kept in the back of your mind all these years.
-Mathematics is never ontologized by the ZFC axioms, nor Lean’s Calculus of Constructions, nor any dogmatic set of rules some old man once wrote down.
+I know I have one. 
+We have been marinating in dogma for so long that we have forgotten a very simple fact.
+Mathematics is never ontologized by the Zermelo–Fraenkel axioms, nor by Lean’s Calculus of Constructions, nor by any set of rules some very important old man once saw fit to lay down.
 Mathematics is no scripture, it is not the $\forall$ and $\exists$ we write on a piece of paper. 
 Mathematics is the spontaneous intellectual interaction we have with the world and with each other. 
+Why should we let what mathematics has been dictate what it can become?
 
 Third, we should think more philosophically about the mathematics we do. Why do we ask the questions we ask? 
 What do we hope to understand by answering them? 
@@ -355,18 +358,22 @@ The reason we are in this predicament is precisely that the public, too, has int
 We should devote time to ridding the world of this poison and encouraging people to take an active part in mathematics once again.
 How we should go about this is a question of crucial importance, one that deserves an article of its own.
 
-Finally, and a bit surprisingly perhaps, I think we should embrace the new technologies, but with a caveat. 
-So far, I have spoken at length about the cult value of mathematics. I have said very little, however, about its counterpart in Benjamin’s analysis — its exhibition value.
+Finally, and perhaps a little surprisingly, I think we should embrace the technologies of mechanical reproduction of mathematics, but with one caveat.
+So far, I have spoken at length about the cult value of mathematics. I have said very little, however, about its counterpart in Benjamin’s analysis — its *exhibition value*.
 
-We are not powerless in this fight. 
-With our knowledge, we can try to devise, for example, fully homomorphic encryption schemes for large language models, and methods of collaborative distillation. 
-We should not thank these companies. We owe them no moral baggage. 
+The caveat is that these technologies must be in the hands of the many, not the few. This is something we will have to fight for.
+We are not powerless in this fight. With our knowledge, we can try to devise, for example, fully homomorphic encryption schemes for large language models and methods of collaborative distillation to improve open-source and open-weight models.
+We owe these companies no debt of gratitude. Nor do I see anything inherently immoral about distilling their models. What, after all, is pretraining itself if not the distillation of the collective knowledge of humanity on the internet, often without the consent of those who contributed to it?
+In distilling their models, we are simply taking back what is ours.
+It is our answer to their demonstration of power.
 
-
-exhibition
+> The original inhabitants of the Indian subcontinent did not ask the so-called British Raj, the British Empire, to design and build a train network for us by exploiting our own people to do all of the labor. The train network that eventually came into existence should not be viewed as societal progress. It should be viewed as a demonstration of power. In fact, its primary purpose was to serve the interests of the British Empire.
+>
+> — Nishad Kothari, in conversation with Joseph Newton {{< cite key="New26" >}}
 
 As mechanical reproduction of art rids it of its paracitic dependence on ritual, I believe similar things will happen in math. 
-This is why, fundamentally, I feel that I am supportive of this technology. 
+This is why, fundamentally,  I am supportive of this technology. 
+For my fellow junior mathematicians, I want to say this: Do not despair. 
 
 
 
@@ -375,7 +382,7 @@ I shall end this article with a story of Wittgenstein and Deleuze.
 
 
 
-For my fellow junior mathematicians, I want to say this: Do not despair. 
+
 
 ## References
 
@@ -484,5 +491,8 @@ For my fellow junior mathematicians, I want to say this: Do not despair.
   {{< /bibitem >}}
   {{< bibitem key="Tao26" type="misc" author="Terence Tao" publisher="The Numberphile Podcast" month="October 15," year="2026" note="Tao uses the phrase “industrial era” to describe a shift toward mathematical research in larger teams" url="https://www.numberphile.com/podcast/terence-tao-ai" >}}
   No More Heroes - Terry Tao on AI in Mathematics
+  {{< /bibitem >}}
+  {{< bibitem key="New26" type="misc" author="Joseph Newton" publisher="YouTube" month="December 4," year="2026" url="https://www.youtube.com/watch?v=mM-j6xI2rsk" >}}
+  On the state of mathematics and AI
   {{< /bibitem >}}
 {{< /bibliography >}}
