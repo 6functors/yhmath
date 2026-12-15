@@ -1,6 +1,5 @@
 +++
 date = '2026-11-26T15:34:55-05:00'
-draft = true
 title = 'Mathematics as Spectacle'
 slug = '2747c31'
 aliases = ['/posts/work-of-math-age-of-reprod/']
@@ -285,7 +284,7 @@ I think of mathematics as a branch of philosophy. What is a mathematician, after
 > 
 > — Hermann Weyl
 
-“Yes,” I hear you say, “but where do we go from here?”
+“Sure,” I hear you say, “but where do we go from here?”
 And there’s the rub.
 
 The truth is, I have no idea. Nor is it for me alone to decide. 
