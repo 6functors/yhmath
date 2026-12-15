@@ -36,4 +36,4 @@ Here are my slides for past presentations
 
 Here are my essays on the philosophy of mathematics
 
-1. [_Mathematics as Spectacle_](https://6functors.github.io/spectacle/spectacle.pdf)
+1. [_Mathematics as Spectacle_](https://6functors.github.io/spectacle/spectacle.pdf) ([blog post version](/posts/2747c31/))
