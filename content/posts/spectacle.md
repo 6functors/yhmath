@@ -362,9 +362,16 @@ How we should go about this is a question of crucial importance, one that deserv
 Finally, and perhaps a little surprisingly, I think we should embrace the technologies of mechanical reproduction of mathematics, but with one caveat.
 So far, I have spoken at length about the cult value of mathematics. I have said very little, however, about its counterpart in Benjamin’s analysis — its *exhibition value*.
 The exhibition value of a work of art is the value it derives from being exhibited to an audience. 
-As art is emancipated from its dependence on ritual, its exhibition value increasingly comes to the fore.
-As mechanical reproduction of art rids it of its paracitic dependence on ritual, I believe similar things will happen in math. 
-This is why, fundamentally, I am supportive of this technology. 
+As mechanical reproduction emancipates art from what Benjamin calls its “parasitical dependence on ritual,” its exhibition value increasingly comes to the fore. I believe the same will happen in mathematics.
+This is why, fundamentally, I am supportive of this technology.
+The very nature of *mathematics for exhibition* is something we have yet to explore together.
+(There is, however, a world of difference between mathematics as spectacle and mathematics for exhibition. In the former, what is exhibited is the power of those who possess the means of doing mathematics. In the latter, what is exhibited is mathematics itself.)
+Photography and film, the very technologies that contributed to the withering of the aura of art, became art forms in their own right.
+Benjamin observed that film opens up entirely new dimensions of sensory experience.
+
+> With the close-up, space expands; with slow motion, movement is extended. The enlargement of a snapshot does not simply render more precise what in any case was visible, though unclear: it reveals entirely new structural formations of the subject.
+>
+> — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="p. 236" >}}
 
 The caveat is that these technologies must be in the hands of the many, not the few. This is something we will have to fight for.
 We are not powerless in this fight. With our knowledge, we can try to devise, for example, fully homomorphic encryption schemes for large language models and methods of collaborative distillation to improve open-source and open-weight models.
@@ -377,14 +384,13 @@ It is our answer to their demonstration of power.
 > — Nishad Kothari, in conversation with Joseph Newton {{< cite key="New26" >}}
 
 
+And to my fellow junior mathematicians, I say this:
 
-For my fellow junior mathematicians, I want to say this: Do not despair. 
+Do not despair.
 
+Mathematics lives in us.
 
-
-
-I shall end this article with a story of Wittgenstein and Deleuze. 
-
+And we have only just begun.
 
 
 
@@ -451,9 +457,6 @@ I shall end this article with a story of Wittgenstein and Deleuze.
   {{< /bibitem >}}
   {{< bibitem key="Yud08" type="misc" author="Eliezer Yudkowsky" publisher="LessWrong" month="September 26," year="2008" url="https://www.lesswrong.com/posts/kXSETKZ3X9oidMozA/the-level-above-mine" urldate="December 12, 2026" >}}
   The Level Above Mine
-  {{< /bibitem >}}
-  {{< bibitem key="Fre23" author="Sigmund Freud" type="book" year="1923" note="See the Library of Congress exhibition Sigmund Freud: Conflict & Culture for the three-part model of the psyche" url="https://www.loc.gov/exhibits/freud/ex/73a.html" >}}
-  The Ego and the Id
   {{< /bibitem >}}
   {{< bibitem key="Gro86" author="Alexandre Grothendieck" type="book" translator="Saad Slaoui and Jackson Van Dyke" year="1986" note="English translation in progress" url="https://web.ma.utexas.edu/users/slaoui/notes/recoltes_et_semailles.pdf#page=37" urldate="December 13, 2026" >}}
   Récoltes et Semailles
