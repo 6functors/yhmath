@@ -150,6 +150,7 @@ What they really accuse us of is hoarding the cult value of mathematics — of r
 
 It is anti-elitist rhetoric in the service of a new elite. 
 Except that what the old elite earn in a year, the new elite could afford to leave as a tip. 
+The power of the new elite dwarfs that of the old.
 At the height of his power, a member of the old elite might get away with sexually harassing an undergraduate. His counterpart in the new elite might get away with helping to bomb children in Gaza {{< cite key="BMB25" >}}. There is nothing particularly original about this tactic. The fascists were masters of it.
 Hitler, too, was quite enthusiastic about the idea of *Kunst dem Volk* — art for the people.
 
