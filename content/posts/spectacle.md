@@ -151,7 +151,7 @@ What they really accuse us of is hoarding the cult value of mathematics — of r
 It is anti-elitist rhetoric in the service of a new elite. 
 Except that what the old elite earn in a year, the new elite could afford to leave as a tip. 
 The power of the new elite dwarfs that of the old.
-At the height of his power, a member of the old elite might get away with sexually harassing an undergraduate. His counterpart in the new elite might get away with helping to bomb children in Gaza {{< cite key="BMB25" >}}. There is nothing particularly original about this tactic. The fascists were masters of it.
+There is nothing particularly original about this tactic. The fascists were masters of it.
 Hitler, too, was quite enthusiastic about the idea of *Kunst dem Volk* — art for the people.
 
 At the opening of the *Great German Art Exhibition* in 1937, Hitler declared that the artist creates “for the people” and promised that “it is the people who will henceforth be called upon again to judge his art” {{< cite key="Hit37" >}}.
@@ -453,9 +453,6 @@ And we have only just begun.
   {{< /bibitem >}}
   {{< bibitem key="Kir26" type="misc" author="Andreas Kirsch" publisher="X" month="October 8," year="2026" url="https://x.com/blackhc/status/2108110997399785595" urldate="December 11, 2026" >}}
   Mathematicians are coping so hard they might abolish irrational numbers again…
-  {{< /bibitem >}}
-  {{< bibitem key="BMB25" type="article" author="Michael Biesecker, Sam Mednick, and Garance Burke" journal="The Associated Press" month="February 18," year="2025" url="https://apnews.com/article/israel-palestinians-ai-technology-737bc17af7b03e98c29cec4e15d0f108" urldate="December 11, 2026" >}}
-  As Israel uses US-made AI models in war, concerns arise about tech’s role in who lives and who dies
   {{< /bibitem >}}
   {{< bibitem key="Hit37" type="misc" author="Adolf Hitler" publisher="German History in Documents and Images" month="July 18," year="1937" note="English translation by the staff of the German Historical Institute" url="https://germanhistorydocs.org/en/nazi-germany-1933-1945/ghdi:document-1577" urldate="December 12, 2026" >}}
   Hitler’s Speech at the Opening of the House of German Art in Munich
