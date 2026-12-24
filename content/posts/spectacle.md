@@ -169,37 +169,40 @@ The cult of mathematics, born of aura, upheld by mathematicians, absorbed by the
 
 
 
-## Ego and the Cult of Science
+## Ego and the Cult of Intelligence
 
 
 
 In the course of researching the ideologies of our future corporate overlords for this essay, I stumbled upon this thing called the “rationalist community.”
-The rationalist community is, in part, an outgrowth of the New Atheism movement, exemplified by the likes of Richard Dawkins and Sam Harris. 
-Their rationalism is not to be confused with rationalism in the traditional philosophical sense of the term, as distinguished from empiricism.
 It coalesced around online forums such as LessWrong, whose readership is drawn predominantly from STEM fields.
-They have quite the extended family — transhumanists, effective altruists, longtermists, singularitarians, and so on.
-Dario Amodei, CEO of the company behind the proof of the Riemann hypothesis, has a long history in these circles. 
+The origins of this community are somewhat complicated, but its members seem to agree on one thing — the importance of “rationality.”
+
+Their rationalism is not to be confused with rationalism in the traditional philosophical sense of the term, as distinguished from empiricism.
+They belong to a cluster of closely related ideological movements — transhumanism, effective altruism, longtermism, singularitarianism, and so on {{< cite key="GT24" note="§ 4.2" >}}.
+Dario Amodei, CEO of the company behind the proof of the Riemann hypothesis, has a long history in these circles, as do many other powerful figures in tech.
 
 Now, perhaps I’m not online enough to pass judgment on their ideology, but in reading them I find one persistent theme —
-a tendency to reduce human affairs, individual and collective, to abstract optimization problems, couched in the language of Bayesian inference and expected utility.
+a tendency to take a purely mechanistic view of human affairs, including our political decisions, moral judgments, intellectual pursuits, and even our innermost feelings.
+Their analyses are often couched in the language of mathematical optimization, expected utility, and Bayesian inference.
 One typical pattern is to take a simplistic assumption such as “machines will get better and better, without limit,” push it to its logical extreme — “either we all die or we achieve utopia” — and mistake the apparent rigor of the deduction for the truth of the premise.
+You frequently see in them this kind of determinism, rooted in that very worldview, as if human society were a clockwork mechanism.
 
-They also tend to dismiss the methods of inquiry employed in the humanities as unduly colored by emotion.
-It is, I think, a profound mistake to suppose that rationality requires the suppression of emotion.
-In my experience, even mathematics calls upon the imagination and the emotions as much as it does our powers of reasoning.
-In human affairs, how do you even begin to understand a problem, let alone solve it, without a great deal of empathy and emotional acuity?
-
-Had this community remained a niche on these forums, I wouldn’t have batted an eye.
+I find this mindset particularly dangerous. A reductive view of human subjectivity can all too easily lead to dehumanization.
+Had this community remained a niche on these forums, I might have left it at that.
 But some of the people who frequent these circles now wield an uncomfortable amount of power.
 We should be suspicious of them when they say “It’s really team humanity” {{< cite key="Zef26" >}}, just as we should be suspicious of fascists when they say “It’s really for the People.”
 
 
-I believe there is a real danger in trying to reduce human affairs to a set of problems that can be solved with enough science, enough rigor, enough compute, enough “rationality” — and in hoping that some future “superintelligence” will solve them all for us.
-One can’t help but wonder whether the very notion of “superintelligence” is itself born of the cult of science.
+I seriously doubt that human affairs can be reduced to a set of problems that can be solved with enough science, enough rigor, enough compute, enough “rationality” — let alone that some future “superintelligence” will solve them all for us.
+I can’t help but wonder whether the very notion of “superintelligence” is itself born of the cult of science and the cult of intelligence.
 They overestimate how far the scientific method can take us in the messy and unpredictable business of human affairs.
 And they severely overestimate the power of “intelligence” (human or otherwise) — a ludicrously ill-defined term that reeks of cult value.
 
-Like mathematics, the other sciences have their own myths of genius.
+It seems to me that Silicon Valley has developed a peculiar theology of intelligence, in which intelligence is conceived of as a single, objectively measurable quantity. This, I suspect, is the source of much of the hyperbole surrounding recursive self-improvement and superintelligence.
+I also suspect that these companies are exploiting this cult of intelligence to stoke public fear and, in turn, using that fear to justify their growing monopoly on knowledge.
+Consider, for example, the recent scare over the security of modern cryptography and the ensuing restrictions on the use of these companies’ models for cryptographic research {{< cite key="AO26" >}} {{< cite key="CR26" >}}.
+
+The cult of intelligence goes hand in hand with the cult of genius.
 Little wonder, then, that so many in these circles fetishize the figure of the lone genius, the lonely dissenter, whether they see that figure in themselves or in others.
 Look no further than Eliezer Yudkowsky, the founder of LessWrong. 
 What I find particularly interesting is his choice of words in *The Level Above Mine* {{< cite key="Yud08" >}}, where he speaks of E. T. Jaynes’s “aura of formidability.” Aura, mind you, is his word.
@@ -392,13 +395,7 @@ It is our answer to their demonstration of power.
 > — Nishad Kothari, in conversation with Joseph Newton {{< cite key="New26" note="chapter at 1:31:22" >}}
 
 
-And to my fellow junior mathematicians, I say this:
-
-Do not despair.
-
-Mathematics lives in us.
-
-And we have only just begun.
+And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And we have only just begun.*
 
 
 
@@ -460,8 +457,17 @@ And we have only just begun.
   {{< bibitem key="Eco95" type="article" author="Umberto Eco" journal="The New York Review of Books" month="June 22," year="1995" url="https://www.nybooks.com/articles/1995/06/22/ur-fascism/" urldate="December 12, 2026" >}}
   Ur-Fascism
   {{< /bibitem >}}
+  {{< bibitem key="GT24" type="article" author="Timnit Gebru and Émile P. Torres" journal="First Monday" volume="29" number="4" year="2024" doi="10.5210/fm.v29i4.13636" >}}
+  The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence
+  {{< /bibitem >}}
   {{< bibitem key="Zef26" type="article" author="Maxwell Zeff" journal="WIRED" month="February 12," year="2026" note="Discussing his political donations, Greg Brockman said, “It’s really team humanity”" url="https://www.wired.com/story/openai-president-greg-brockman-political-donations-trump-humanity/" urldate="December 12, 2026" >}}
   OpenAI’s President Gave Millions to Trump. He Says It’s for Humanity
+  {{< /bibitem >}}
+  {{< bibitem key="AO26" type="online" author="Anthropic and OpenAI" month="December 5," year="2026" url="https://www.anthropic.com/news/joint-statement-cryptography" urldate="December 24, 2026" >}}
+  Joint statement from Anthropic and OpenAI on recent advances in cryptography
+  {{< /bibitem >}}
+  {{< bibitem key="CR26" type="online" month="December 11," year="2026" url="https://cryptography-letter.ai/" urldate="December 24, 2026" >}}
+  A Statement from Cryptography Researchers
   {{< /bibitem >}}
   {{< bibitem key="Yud08" type="misc" author="Eliezer Yudkowsky" publisher="LessWrong" month="September 26," year="2008" url="https://www.lesswrong.com/posts/kXSETKZ3X9oidMozA/the-level-above-mine" urldate="December 12, 2026" >}}
   The Level Above Mine
