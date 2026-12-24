@@ -34,6 +34,6 @@ Here are my slides for past presentations
 1. [_Trace of Frobenius_](https://6functors.github.io/slides/trace_of_frob/main.pdf)
 2. [_Monodromy and Middle Convolution of $\ell$-adic Perverse Sheaves_ (PhD Candidacy Presentation)](https://6functors.github.io/candidacy/presentation/presentation.pdf)
 
-Here are my essays on the philosophy of mathematics
+Here are my essays on the philosophy of mathematics and philosophy more broadly
 
 1. [_Mathematics as Spectacle_](https://6functors.github.io/spectacle/spectacle.pdf) ([blog post version](/posts/2747c31/))
