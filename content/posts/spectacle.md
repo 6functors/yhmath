@@ -26,17 +26,19 @@ One of my favorite works of philosophy is Walter Benjamin’s *The Work of Art i
 By mechanical reproduction, Benjamin refers to technologies such as photography and film, both relatively new in his day. They made it possible to capture a face, an artwork, or a performance, reproduce its image on a mass scale, and bring it before vast audiences far removed from the original scene. Thus began the era of *mass media*.
 
 For Benjamin, these technologies transformed both the making and the experience of art.
-Before mechanical reproduction became widespread, anyone wishing to see the Mona Lisa would have had to travel to the Louvre in Paris and stand before the painting itself. There, one could experience what Benjamin calls its *aura* — its unique presence in space and time.
+Before mechanical reproduction became widespread, anyone wishing to see the Mona Lisa would have had to travel to the Louvre in Paris and stand before the painting itself. There, one could experience what Benjamin calls its *aura* — a sense of authenticity intimately tied to its unique presence in space and time.
 
-> For aura is tied to his presence; there can be no replica of it. The aura which, on the stage, emanates from Macbeth, cannot be separated for the spectators from that of the actor.
+> The concept of aura which was proposed above with reference to historical objects may usefully be illustrated with reference to the aura of natural ones. We define the aura of the latter as the unique phenomenon of a distance, however close it may be. If, while resting on a summer afternoon, you follow with your eyes a mountain range on the horizon or a branch which casts its shadow over you, you experience the aura of those mountains, of that branch.
 >
-> — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="p. 229" >}}
+> — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="pp. 222–223" >}}
 
-As mechanical reproduction and mass media have made images of art abundant, the aura of the original has diminished. Indeed, there is something very romantic about the aura of the original, a kind of beauty no replica possesses. When you stand before it, knowing that someone poured their soul into it, you feel a connection with the unique psychological journey of the artist. When you look at it, it looks back at you.
+Aura is the paradoxical feeling of both closeness and distance. When you stand before the Mona Lisa, knowing that Leonardo da Vinci poured his soul into it, you feel a connection with his unique psychological journey. You feel close to him, and yet that very closeness makes you acutely aware of the distance between your mind and his. You feel small in his presence and yet, at the same time, part of something greater than yourself. In a sense, you transpose your feelings toward the artist onto the artwork itself. When you look at the painting, it looks back at you.
 
 > Experience of the aura thus rests on the transposition of a response common in human relationships to the relationship between the inanimate or natural object and man. The person we look at, or who feels he is being looked at, looks at us in turn. To perceive the aura of an object we look at means to invest it with the ability to look at us in return.
 >
 > — Walter Benjamin, “On Some Motifs in Baudelaire” {{< cite key="Ben68b" note="p. 188" >}}
+
+As mechanical reproduction and mass media have made images of art abundant, the aura of the original has diminished. By the time you first stand before the Mona Lisa, you may already have seen her a thousand times. You have grown so accustomed to seeing her that, even in her presence, you can barely sense her aura.
 
 The parallel with mathematics is striking. In the past, the printing press could *reproduce* a mathematical proof. Today, a machine can *produce* one.
 Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither.
@@ -185,7 +187,7 @@ Now, perhaps I’m not online enough to pass judgment on their ideology, but in 
 a tendency to take a purely mechanistic view of human affairs, including our political decisions, moral judgments, intellectual pursuits, and even our innermost feelings.
 Their analyses are often couched in the language of mathematical optimization, expected utility, and Bayesian inference.
 One typical pattern is to take a simplistic assumption such as “machines will get better and better, without limit,” push it to its logical extreme — “either we all die or we achieve utopia” — and mistake the apparent rigor of the deduction for the truth of the premise.
-You frequently see in them this kind of determinism, rooted in that very worldview, as if human society were a clockwork mechanism.
+You frequently see in them this kind of determinism, as if human society were governed by laws as precise and immutable as those of physics.
 
 I find this mindset particularly dangerous. A reductive view of human subjectivity can all too easily lead to dehumanization.
 Had this community remained a niche on these forums, I might have left it at that.
@@ -242,7 +244,7 @@ When it came to machines, Marinetti was an incurable romantic. He wrote of the �
 He looked forward to the creation of the “mechanical man with interchangeable parts” {{< cite key="Mar12" note="p. 125" >}}, who would be “naturally cruel, omniscient, and combative” {{< cite key="Mar11" note="p. 90" >}}.
 
 
-In Marinetti, of course, we also find an ardent champion of the cult value of math and science. He, too, subscribed to the myth of the lone scientific genius {{< cite key="Anto12" note="pp. 71–74" >}}.
+In Marinetti, of course, we also find an ardent champion of the cult of math and science. He, too, subscribed to the myth of the lone scientific genius {{< cite key="Anto12" note="pp. 71–74" >}}.
 “Great inventors,” he wrote in a private note, “are madmen who have solidified their madness” {{< cite key="Anto12" note="p. 71, n. 45" >}}.
 And every such genius, it seems, needs a foil — an ignorant, hidebound academic establishment standing in his way.
 In 1909, Marinetti declared his intention to destroy “academies of every kind” {{< cite key="Mar09" note="§ 10" >}}. Ironically, 20 years later, he accepted an appointment to the Royal Academy of Italy {{< cite key="EI34" >}}.
