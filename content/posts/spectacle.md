@@ -43,11 +43,12 @@ This shift in power, I believe, lies at the heart of what Benjamin means by the 
 
 The parallel with mathematics is striking. In the past, the printing press could *reproduce* a mathematical proof. Today, a machine can *produce* one.
 Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither.
+
 It is unsurprising that mathematicians lament this loss.
 There is something deeply human in the aura of mathematics. 
 Something beautiful happens when things click in your head, when you feel what other mathematicians have felt. For a moment, you feel close to them on a spiritual level — even to those who have been dead for centuries.
 It is as if mathematics itself were looking back at you.
-And yet, even as you see what they saw, you wonder how on earth they ever thought of it in the first place. You feel small in the presence of such a mind and yet, at the same time, a little in awe of your own, for that very thought is now yours.
+And yet, even as you see what they saw, you wonder how on earth they ever thought of it in the first place. You feel small in the presence of such a mind and yet, at the same time, a little in awe of your own, too, for that very thought is now yours.
 
 But make no mistake — Benjamin mourns the loss of aura but does not deplore it. Benjamin recognizes that with aura comes the *cult value* of art. Cult value is the value that a work of art derives from what Benjamin calls “its ritual function” {{< cite key="Ben68" note="p. 224" >}}, and hence is bound up with the structures of power that sustain such rituals. Ritual is to be understood here in a broad sense. It need not be religious. Think of the pilgrimages we make to stand before the originals of paintings we already know by heart. This is one of the rituals of what Benjamin calls the “secular cult of beauty” {{< cite key="Ben68" note="p. 224" >}}.
 
@@ -55,13 +56,21 @@ But make no mistake — Benjamin mourns the loss of aura but does not deplore it
 > 
 > — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="pp. 224–225" >}}
 
-In my understanding, cult value arises when we come to regard the power that a work’s aura exerts over us as inherent in the work itself. In doing so, we sever that power from its very source — our connection with another human being. What began as a feeling of closeness to Leonardo became a reverence for the *Mona Lisa* herself. If the magical power of the painted elk is inherent in the image itself, then presumably it can work its magic just as well in the darkness of an empty cave. What matters above all for the efficacy of the ritual is the very existence of the image, not its being on view. The ritual confers power on the image, and the image, in turn, confers power on those who preside over the ritual.
+In my understanding, cult value arises when we come to regard the power that a work’s aura exerts over us as inherent in the work itself or in its creator. In either case, we lose sight of the very source of that power — our connection with another human being.
+
+If we regard that power as inherent in the artist himself, what began as a feeling of closeness to Leonardo may end in his deification. And in deifying him, we dehumanize him — and we dehumanize ourselves, too. We attribute the power the *Mona Lisa* exerts over us to Leonardo’s “genius” and lose sight of what he went through in painting her. The grandeur is now all his, the inadequacy all ours. It now seems almost sacrilegious to think that his mind might have anything in common with our own. And so we stifle our own creativity, denying others the chance to feel as close to us as we once felt to Leonardo. Why pick up a brush at all if we could never paint like Leonardo? “Genius” is such a profoundly dehumanizing compliment.
+
+If we regard that power as inherent in the painting, it is the *Mona Lisa* herself we come to revere. Notice how readily we grant the painting the very humanity we have just denied the painter. We may lose all interest in the human experience that brought the artwork into being, all sense of connection with the artist, and still revere it. An image so revered makes an ideal instrument of ritual power. As our connection with the artist fades, those who preside over the ritual can step in to fill the void.
+
+But must we even see the image? If the magical power of the painted elk is inherent in the image itself, then presumably it can work its magic just as well in the darkness of an empty cave. What matters above all for the efficacy of the ritual is that the image be known to exist, whether or not it is ever seen.
+
+What emerges is a self-reinforcing cycle. The ritual confers power on the image, and the image, by its very existence, confers power on those who preside over the ritual. Gradually, we come to associate the power of the image’s aura with the ritual itself and, by extension, with those who preside over it. Our reverence for the image becomes deference to their authority.
 
 The aura of mathematics, too, carries a cult value of its own. And as in art, the cult value of mathematics is entangled with structures of power, both inside and outside academia.
 
 Inside academia, we confer prestige on certain problems, and those problems, in turn, confer prestige on those who solve them. We see a lesser version of this in the prestige we attach to certain journals or academic positions.
 Consider how many proofs we accept as correct without ever having read them. We could hardly do mathematics otherwise. But suppose you *do* read a proof and come across a step you cannot follow. Is there a gap in the proof or a gap in your understanding? How much does your answer depend on the name at the top of the paper?
-Behind this seemingly sociological question lies a much deeper epistemological one — on what should we base our belief in the correctness of our proofs? That question deserves an article of its own.
+Behind this seemingly sociological question lies a much deeper epistemological one — on what should we base our belief in the correctness of our proofs? (I don’t believe we should offload the burden of trust onto machines, but I would need a separate article to explain the nuances of my position.)
 
 Outside academia, math is seen by many as a kind of magical power wielded by “smart people,” not unlike the power attributed to the painted elk in Benjamin’s example. 
 This is due in part to the sophisticated and obscure nature of higher mathematics, and in part to the way we popularize it. We have placed so much emphasis on mystery and stories of genius, and so little on the mathematics itself. We leave people in awe of the minds of mathematicians, while giving them so little occasion to be in awe of their own. We have thus made it infinitely easier for them to revere mathematics than to experience its aura. Benjamin sees something similar in art.
@@ -72,7 +81,7 @@ This is due in part to the sophisticated and obscure nature of higher mathematic
 
 And yet we have every reason to mourn the loss of aura. Mathematicians should be allowed to mourn the loss of aura, and mourning it should not be mistaken for championing cult value. Any mathematician who has a deep personal relationship with their work and with mathematical culture knows there is far more to it than prestige.
 
-Take Fermat’s Last Theorem, for example. The cult value of Wiles’s proof lies in our celebration of his achievement. To join in that celebration, we need never have read a single line of his proof. Its aura, on the other hand, stems from the long and arduous years he spent coming to understand why the theorem is true. When we follow his reasoning and one of his ideas finally clicks for us, we share in something of that journey. Aura is the human element — an authenticity that resonates through time and space — and math is the medium through which we experience it. And it takes nothing as grand as the proof of Fermat’s Last Theorem to experience it. Microscopic moments of authenticity such as these occur every day in mathematical life. It happens when a colleague draws a picture on the blackboard and you suddenly see what they have been trying to tell you. With the advent of the mechanical production of proofs, this aura withers as we grow reluctant to share our ideas for fear of being scooped and turn to machines for the help we once sought from one another.
+Take Fermat’s Last Theorem, for example. The cult value of Wiles’s proof lies in our celebration of his achievement. To join in that celebration, we need never have read a single line of his proof. Its aura, on the other hand, stems from the long and arduous years he spent coming to understand why the theorem is true. When we follow his reasoning and one of his ideas finally clicks for us, we share in something of that journey. Aura is the human element — an authenticity that resonates through time and space — and math is the medium through which we experience it. And it takes nothing as grand as the proof of Fermat’s Last Theorem to experience it. Microscopic moments of authenticity such as these occur every day in mathematical life. It happens when a colleague draws a picture on the blackboard and you suddenly see what they have been trying to tell you. With the advent of the mechanical production of proofs and the increasing prevalence of scooping, this aura withers as we grow reluctant to share our ideas and turn to machines for the help we once sought from one another.
 
 Benjamin feels much the same way about art. He finds something deeply human in the last traces of aura in early photographic portraits. It is there that we find, in his words, “incomparable beauty.”
 
@@ -85,6 +94,7 @@ And so, when we mourn, we mourn the loss of aura, not the loss of cult value.
 ## The Spectacle
 
 In his essay, Benjamin warns about fascism and its *aestheticization of politics*, made enormously more effective by technologies of mechanical reproduction.
+
 Imagine standing in a crowd at a mass rally. All you can see is the people around you. Later, watching a newsreel, you see what the camera saw from above — the immense crowd of which you were a part. What fascism offers you, in Benjamin’s account, is the chance to marvel at your own collective power while someone else decides how it will be used.
 Fascism gives people the expression of power without actual power. 
 
@@ -92,11 +102,13 @@ Fascism gives people the expression of power without actual power.
 >
 > — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="p. 241" >}}
 
-This is what Guy Debord calls a *spectacle* {{< cite key="Deb14" note="§§ 4–5" >}}. Through what they put on display, those who stage a spectacle can make their own measure of greatness seem like one we all share. And when we see ourselves in the greatness on display, admiring it becomes a way of admiring ourselves. A sly move indeed, and an especially effective one with those who feel ostracized, wronged, or underappreciated, since a group of like-minded people offers them a sense of identity, validation, and a refuge from their insecurities.
+This is what Guy Debord calls a *spectacle*. In my understanding, the peculiar power of the spectacle lies in its ability to speak for us to one another. In Debord’s words, “it is the opposite of dialogue” {{< cite key="Deb14" note="§ 18" >}}. Before we have even had a chance to disagree, we are told what we all agree on — we agree that we are great.
 
-> The spectacle is the ruling order’s nonstop discourse about itself, its never-ending monologue of self-praise, its self-portrait at the stage of totalitarian domination of all aspects of life.
+Through what they put on display, those who stage a spectacle can make their own measure of greatness seem like one we all share. And when we see ourselves in the greatness on display, admiring it becomes a way of admiring ourselves. A sly move indeed, and an especially effective one with those who feel ostracized, wronged, or underappreciated, since a group of like-minded people offers them a sense of identity, validation, and a refuge from their insecurities.
+
+> The spectacle is not a collection of images; it is a social relation between people that is mediated by images. […] The spectacle is the ruling order’s nonstop discourse about itself, its never-ending monologue of self-praise, its self-portrait at the stage of totalitarian domination of all aspects of life.
 >
-> — Guy Debord, *The Society of the Spectacle* {{< cite key="Deb14" note="§ 24" >}}
+> — Guy Debord, *The Society of the Spectacle* {{< cite key="Deb14" note="§§ 4, 24" >}}
 
 Turning art into spectacle is a tactic frequently employed by fascist regimes. In 1937, Hitler’s regime opened two art exhibitions in Munich. One, the *Great German Art Exhibition*, displayed statues with the idealized proportions of ancient Greek sculpture and portraits of German farmers painted in a style familiar from centuries of European art {{< cite key="BIZ37" note="p. 1058" >}}.
 The other, *Degenerate Art*, displayed modernist works confiscated from German museums for public ridicule {{< cite key="USHMM37" >}}. 
@@ -117,14 +129,16 @@ You did not have to go to Munich to see portraits of the farmers. Thanks to phot
   caption="Visitors at the *Degenerate Art* exhibition in Munich’s Hofgarten, July 1937. Paintings by Lovis Corinth and Franz Marc are visible. [US Holocaust Memorial Museum](https://encyclopedia.ushmm.org/content/en/photo/degenerate-art-exhibition), courtesy of bpk-Bildagentur."
   width="100%">}}
 
-In such spectacles, the cult value of art reaches its peak and the aura of art is turned into a formidable ideological weapon. A German farmer who saw men like himself painted in the tradition of the European Old Masters might feel that some of the prestige of that tradition belonged to him, too. The *Degenerate Art* exhibition played on that same psychology, inviting him to see a modernist painting, with its angular figures and bold colors, as an insult to his own heritage. Here the aura becomes a perversion of itself — stripped of the human element that gave it its authenticity. The regime hijacks the aura, steps between you and the artist, and when the painting looks back at you, it is the regime whose gaze you meet. 
+In such spectacles, the cult value of art reaches its peak and the aura of art is turned into a formidable ideological weapon. A German farmer who saw men like himself painted in the tradition of the European Old Masters might feel that some of the prestige of that tradition belonged to him, too. The *Degenerate Art* exhibition played on that same psychology, inviting him to see a modernist painting, with its angular figures and bold colors, as an insult to his own heritage.
+
+Here the aura becomes a perversion of itself — stripped of the human element that gave it its authenticity. As you step into the aura of a painting, that feeling of being part of something greater than yourself is given a very precise meaning by the regime. And yet you come to regard that meaning, like the power the painting exerts over you, as inherent in the painting itself. The regime hijacks the aura, severs your connection with the artist, and takes the artist’s place. When the painting looks back at you, it is the regime whose gaze you meet.
 
 > The passive acceptance it demands is already effectively imposed by its monopoly of appearances, its manner of appearing without allowing any reply.
 > 
 > — Guy Debord, *The Society of the Spectacle* {{< cite key="Deb14" note="§ 12" >}}
 
 We live in an age when mathematics is becoming a spectacle, staged by you-know-who, with the usual “tech bros” in the front row, who treat it paradoxically with both reverence and philistinism.
-No one applauds a proof more loudly or shows less inclination to read it. It came as no surprise, of course, that those who stage this spectacle make so much of the cult value of math.
+No one applauds a proof more loudly or shows less inclination to read it. The prestige of the problem tells them how much to admire the machine. It comes as no surprise, of course, that those who stage this spectacle make so much of the cult value of math.
 
 From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" note="p. 1" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}} (there are existential risks of those machines, but the bulk of that comes from those who control them). Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
 
@@ -132,7 +146,7 @@ From the anthropomorphization of their machines as “math genius” {{< cite ke
 > 
 > — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben80" note="German original, p. 508" >}}
 
-Just as these regimes stepped between the viewer and the artist, so the owners of the machines now step between one mathematician and another. And the human element that gives the aura its authenticity is perverted, estranged from us, reduced to weights in a neural network. It puzzles me how some people do not sense this discomfort.
+Just as these regimes stepped between the viewer and the artist, so the owners of the machines now step between one mathematician and another. And the human element that gives the aura its authenticity is perverted, estranged from us, reduced to weights in a neural network. It puzzles me how some people can feel no discomfort whatsoever about this.
 
 In such a spectacle, there is little difference between those who stage it (the prompters), who understand but a tiny fraction of the proof they claim credit for, and the spectators, who understand even less.
 Yet somehow the prompters would have us applaud them, too.
