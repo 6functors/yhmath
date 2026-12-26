@@ -159,10 +159,7 @@ The cult value in a ritual is most effective when its source is not shown — �
 As with the painted elk, the less we are shown, the more mysterious and powerful the machines become.
 
 There are, of course, structures of power in academia, and there needs to be an honest discussion about them. But in these cries of “Gatekeeping!” I hear no genuine desire for such a discussion. 
-What, after all, have we been keeping from them?
-What they really accuse us of is hoarding the cult value of mathematics — of refusing to share it with them. 
-
-It is anti-elitist rhetoric in the service of a new elite. 
+What I hear instead is anti-elitist rhetoric in the service of a new elite.
 Except that what the old elite earn in a year, the new elite could afford to leave as a tip. 
 The power of the new elite dwarfs that of the old.
 There is nothing particularly original about this tactic. The fascists were masters of it.
@@ -178,6 +175,7 @@ Who are we really handing it over to?
 >
 > — Umberto Eco, “Ur-Fascism” {{< cite key="Eco95" note="§ 13" >}}
 
+It is interesting to understand the psychology behind the spectators.
 
 It is futile, of course, for them to continue this game, to claim ever more glory for themselves or their machine.
 The cult value of math is dying at their very own hands.
