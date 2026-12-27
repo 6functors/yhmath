@@ -214,7 +214,8 @@ Benjamin observed that film, the very medium that had done so much to hasten the
 > — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="p. 231" >}}
 
 I wonder whether we might see something similar in mathematics.
-Will they, for example, one day be able to confer prestige on conjectures and theories proposed by their machines?
+Once the supply of prestigious problems runs out, will those who stage the spectacle be able to confer prestige on conjectures proposed by their own machines?
+Will they then, for example, have those machines churn out thousands of pages of “theory,” put it to some trivial use in proving those very conjectures, and claim still more glory?
 
 The cult of mathematics, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those who threaten to displace our agency. We have dug our own graves.
 
@@ -347,9 +348,9 @@ For me, what makes mathematics unique is the way it blends the analytic with the
 Take any one of these elements away, and you lose mathematics itself.
 It lies somewhere between science and art, yet is quite unlike either.
 I think of mathematics as a branch of philosophy. What is a mathematician, after all, if not a philosopher who is paranoid about rigor?
-Fundamentally, mathematics is the human activity through which we form our own intuitions about the world and shape one another’s.
+For me, mathematics is the human activity through which we form our own intuitions about the world and shape one another’s.
 It is a dialogue. To reiterate, the spectacle, in Debord’s words, is “the opposite of dialogue” {{< cite key="Deb14" note="§ 18" >}}.
-This is a topic that is worth another article.
+The precise ontological attitude we should take toward mathematics is a topic for another article.
 
 > Mathematics is not the rigid and rigidity-producing schema that the layman thinks it is; rather, in it we find ourselves at that meeting point of constraint and freedom that is the very essence of human nature. 
 > 
