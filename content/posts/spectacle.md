@@ -201,9 +201,19 @@ There is a peculiar satisfaction in identifying oneself with what one perceives 
 One derives a sense of power from the very force to which one submits.
 In submitting to it, one also acquires the power, however illusory, to subjugate others in its name, without ever having to acknowledge one’s own desire to do so <span class="bib-citation">[cf. <a class="bib-cite" href="#bib-Žiž07">Žiž07</a>, pp. 105–106]</span>.
 
-It is futile, of course, for them to continue this game, to claim ever more glory for themselves or their machine.
+The fundamental contradiction of this spectacle lies in the very machines that make it possible.
+The mechanical production of proofs has created the conditions for the abolition of the cult value of mathematics.
+Those who stage this spectacle may have realized this, too.
 The cult value of math is dying at their very own hands.
 They would have to go after more and more prestigious problems — one Millennium Prize Problem after another — and eventually run out of prestige to feed on.
+Fascism’s answer to the decline of cult value is to manufacture more of it.
+Benjamin observed that film, the very medium that had done so much to hasten the withering of aura, could be equally powerful in fostering new cults of personality, which fascism exploited.
+I wonder whether we might see something similar in mathematics.
+Will they, for example, one day be able to confer prestige on conjectures and theories proposed by their machines?
+
+> The film responds to the shriveling of the aura with an artificial build-up of the “personality” outside the studio. The cult of the movie star, fostered by the money of the film industry, preserves not the unique aura of the person but the “spell of the personality,” the phony spell of a commodity.
+>
+> — Walter Benjamin, *The Work of Art in the Age of Mechanical Reproduction* {{< cite key="Ben68" note="p. 231" >}}
 
 The cult of mathematics, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those who threaten to displace our agency. We have dug our own graves. Alas, it is dying at last. Let it die, and may it rest in peace.
 
