@@ -184,6 +184,7 @@ And one readily attributes to those above the very pride one takes in looking do
 This, I suspect, is the source of the animosity towards academia.
 There is a certain enjoyment in imagining mathematicians feeling, in the presence of a machine, the very inadequacy the spectators have so often felt in the presence of mathematicians.
 To enjoy the humiliation of the mathematician, one need only place the machine above him in the very hierarchy in which one has placed oneself beneath him.
+(Whether knowingly or unknowingly, some mathematicians participate in the making of this spectacle through their public performances of defeat on the internet.)
 Here, in a way similar to what we saw at the art exhibitions in Munich, the spectacle offers the spectator a taste of what Pierre Bourdieu calls *symbolic power* {{< cite key="Bou89" note="p. 23" >}}.
 Where once one felt subject to the mathematician’s judgment, one is now invited to sit in judgment on the mathematician.
 
@@ -191,7 +192,7 @@ If one attributes that power to the proof itself, the machine offers one a diffe
 There is a peculiar sense of power in being able to summon a proof at will, much as one can summon an image of the *Mona Lisa*.
 That sense of power is all the greater when the proof has eluded the very people one has placed above oneself in the hierarchy.
 Even if one has never used the machine oneself, one may experience this sense of power by proxy, simply by reading about someone who has prompted it to prove a major conjecture.
-It is easy to experience the mathematical power of the machine as an extension of one’s own.
+It is therefore easy to experience the mathematical power of the machine as an extension of one’s own.
 In marveling at the intelligence of the machine, one is, in a curious way, marveling at one’s own.
 The spectacle gives people the expression of mathematical power without actual mathematical power, and allows them to experience the glory of the machine as their own.
 This, I suspect, is what lies behind some of the cries of “Gatekeeping!” and “Math priests!” What we mathematicians are accused of hoarding is precisely this glory — a form of what Pierre Bourdieu calls *symbolic capital* {{< cite key="Bou89" note="p. 17" >}}.
@@ -199,8 +200,6 @@ In its most perverse form, the pride one takes in commanding the machine becomes
 There is a peculiar satisfaction in identifying oneself with what one perceives to be an irresistible force of history.
 One derives a sense of power from the very force to which one submits.
 In submitting to it, one also acquires the power, however illusory, to subjugate others in its name, without ever having to acknowledge one’s own desire to do so <span class="bib-citation">[cf. <a class="bib-cite" href="#bib-Žiž07">Žiž07</a>, pp. 105–106]</span>.
-
-Some mathematicians, too, have been eager participants in the making of this spectacle.
 
 It is futile, of course, for them to continue this game, to claim ever more glory for themselves or their machine.
 The cult value of math is dying at their very own hands.
@@ -287,10 +286,9 @@ In Marinetti, of course, we also find an ardent champion of the cult of math and
 “Great inventors,” he wrote in a private note, “are madmen who have solidified their madness” {{< cite key="Anto12" note="p. 71, n. 45" >}}.
 And every such genius, it seems, needs a foil — an ignorant, hidebound academic establishment standing in his way.
 In 1909, Marinetti declared his intention to destroy “academies of every kind” {{< cite key="Mar09" note="§ 10" >}}. Ironically, 20 years later, he accepted an appointment to the Royal Academy of Italy {{< cite key="EI34" >}}.
-
 He is all the worst tech bro stereotypes rolled into one: the technological utopianism, the anti-establishment rhetoric, the anthropomorphization of machines, the fetishization of scientific genius, and the contempt for human subjectivity.
-Am I the only one getting a serious case of déjà vu here?
 
+Am I the only one getting a serious case of déjà vu here?
 This is why, now more than ever, I am a staunch advocate of human agency, human authorship, and human creativity in mathematics.
 Dehumanization has a way of creeping up on you. Each time you give yourself over to the cult of math or science, each time you reduce human affairs to mere numbers, each time you dismiss the suffering of others as a small price to pay for technological progress, it takes a little bite out of your conscience.
 
