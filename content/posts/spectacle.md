@@ -9,7 +9,7 @@ aliases = ['/posts/work-of-math-age-of-reprod/']
 That which withers in the age of mechanical reproduction is the aura of the work of art. This is a symptomatic process whose significance points beyond the realm of art. {{< cite key="Ben68" note="p. 221" >}}
 {{< /pullquote >}}
 
-For the longest time, we mathematicians have had the luxury of being complacent about our supposed role in the world — “a mathematician is a machine for turning coffee into theorems,” in the words of Alfréd Rényi.
+For the longest time, we mathematicians have had the luxury of being complacent about our supposed role in the world — “a mathematician is a machine for turning coffee into theorems,” in the words of Alfréd Rényi {{< cite key="MacT" >}}.
 This is no longer the case, for reasons we all know. Trillion-dollar companies now have actual machines that can turn electricity, along with the world’s ecological future and people’s livelihoods, into theorems.
 Karmically, we are now forced to confront philosophical questions about our role and our work, which we have long shunned.
 I propose that the most important branch of math right now is philosophy of math, and I urge my fellow mathematicians to think more deeply about how our work relates to the world.
@@ -60,7 +60,7 @@ In my understanding, cult value arises when we come to regard the power that a w
 
 If we regard that power as inherent in the artist himself, what began as a feeling of closeness to Leonardo may end in his deification. And in deifying him, we dehumanize him — and we dehumanize ourselves, too. We attribute the power the *Mona Lisa* exerts over us to Leonardo’s “genius” and lose sight of what he went through in painting her. The grandeur is now all his, the inadequacy all ours. It now seems almost sacrilegious to think that his mind might have anything in common with our own. And so we stifle our own creativity, denying others the chance to feel as close to us as we once felt to Leonardo. Why pick up a brush at all if we could never paint like Leonardo? Except, perhaps, for one reason. I may never paint like Leonardo, but I might still paint better than you. And if I must bow before Leonardo, why shouldn’t you bow before me? The word “genius” has such a profoundly dehumanizing power.
 
-If we regard that power as inherent in the painting, it is the *Mona Lisa* herself we come to revere — we grant the painting humanity and deny the painter his. One indication of this is the ease with which we anthropomorphize a work of art, as I have just done with the word “herself.” We may lose all interest in the human experience that brought the artwork into being, all sense of connection with the artist, and still revere it. An image so revered makes an ideal instrument of ritual power. As our connection with the artist fades, those who preside over the ritual can step in to fill the void. In Benjamin’s example of the painted elk, those who preside over the ritual confer power on the image, and the image, by its very existence, confers power on them. If the Stone Age hunters regard the magical power as inherent in the image itself, what matters for the efficacy of the ritual is their belief in its existence, “not [its] being on view.” Even in the dark, the painted elk works its magic on them. In fact, the less such images are shown, the more mysterious and powerful they become. When they are completely hidden, they can be anywhere. Gradually, even the image itself fades from our minds. What remains is our belief in its power. We come to associate the power of its aura less and less with the image and more and more with the ritual and, by extension, with those who preside over it. Our reverence for the image becomes deference to their authority. It is a self-reinforcing cycle made possible by the loss of our connection with the artist.
+If we regard that power as inherent in the painting, it is the *Mona Lisa* herself we come to revere — we grant the painting humanity and deny the painter his. One indication of this is the ease with which we anthropomorphize a work of art, as I have just done with the word “herself.” We may lose all interest in the human experience that brought the artwork into being, all sense of connection with the artist, and still revere it. An image so revered makes an ideal instrument of ritual power. As our connection with the artist fades, those who preside over the ritual can step in to fill the void. In Benjamin’s example of the painted elk, those who preside over the ritual confer power on the image, and the image, by its very existence, confers power on them. If the Stone Age hunters regard the magical power as inherent in the image itself, what matters for the efficacy of the ritual is their belief in its existence, “not [its] being on view” {{< cite key="Ben68" note="p. 225" >}}. Even in the dark, the painted elk works its magic on them. In fact, the less such images are shown, the more mysterious and powerful they become. When they are completely hidden, they can be anywhere. Gradually, even the image itself fades from our minds. What remains is our belief in its power. We come to associate the power of its aura less and less with the image and more and more with the ritual and, by extension, with those who preside over it. Our reverence for the image becomes deference to their authority. It is a self-reinforcing cycle made possible by the loss of our connection with the artist.
 
 > Today the cult value would seem to demand that the work of art remain hidden. Certain statues of gods are accessible only to the priest in the cella; certain Madonnas remain covered nearly all year round; certain sculptures on medieval cathedrals are invisible to the spectator on ground level.
 >
@@ -80,7 +80,7 @@ We cannot lay all the blame on the arcane symbols and mysterious vocabulary of h
 
 And yet we have every reason to mourn the loss of aura. Mathematicians should be allowed to mourn the loss of aura, and mourning it should not be mistaken for championing cult value. Any mathematician who has a deep personal relationship with their work and with mathematical culture knows there is far more to it than prestige.
 
-Take Fermat’s Last Theorem, for example. The cult value of Wiles’s proof lies in our celebration of his achievement. To join in that celebration, we need never have read a single line of his proof. Its aura, on the other hand, stems from the long and arduous years he spent coming to understand why the theorem is true. When we follow his reasoning and one of his ideas finally clicks for us, we share in something of that journey. Aura is the human element — an authenticity that resonates through time and space — and math is the medium through which we experience it. And it takes nothing as grand as the proof of Fermat’s Last Theorem to experience it. Microscopic moments of authenticity such as these occur every day in mathematical life. It happens when a colleague draws a picture on the blackboard and you suddenly see what they have been trying to tell you. With the advent of the mechanical production of proofs and the increasing prevalence of scooping, this aura withers as we grow reluctant to share our ideas and turn to machines for the help we once sought from one another.
+Take Fermat’s Last Theorem, for example. The cult value of Wiles’s proof lies in our celebration of his achievement. To join in that celebration, we need never have read a single line of his proof. Its aura, on the other hand, stems from the long and arduous years he spent coming to understand why the theorem is true {{< cite key="Wil97" >}}. When we follow his reasoning and one of his ideas finally clicks for us, we share in something of that journey. Aura is the human element — an authenticity that resonates through time and space — and math is the medium through which we experience it. And it takes nothing as grand as the proof of Fermat’s Last Theorem to experience it. Microscopic moments of authenticity such as these occur every day in mathematical life. It happens when a colleague draws a picture on the blackboard and you suddenly see what they have been trying to tell you. With the advent of the mechanical production of proofs and the increasing prevalence of scooping, this aura withers as we grow reluctant to share our ideas and turn to machines for the help we once sought from one another.
 
 Benjamin feels much the same way about art. He finds something deeply human in the last traces of aura in early photographic portraits. It is there that we find, in his words, “incomparable beauty.”
 
@@ -94,7 +94,7 @@ And so, when we mourn, we mourn the loss of aura, not the loss of cult value.
 
 In his essay, Benjamin warns about fascism and its *aestheticization of politics*, made enormously more effective by technologies of mechanical reproduction.
 
-Imagine standing in a crowd at a mass rally. All you can see is the people around you. Later, watching a newsreel, you see what the camera saw from above — the immense crowd of which you were a part. For the first time, you see the crowd as a single body, seemingly animated by a single will. What fascism offers you, in Benjamin’s account, is the chance to marvel at your own collective power while someone else decides how it will be used.
+Imagine standing in a crowd at a mass rally. All you can see is the people around you. Later, watching a newsreel, you see what the camera saw from above — the immense crowd of which you were a part {{< cite key="Ben68" note="p. 251, n. 21" >}}. For the first time, you see the crowd as a single body, seemingly animated by a single will. What fascism offers you, in Benjamin’s account, is the chance to marvel at your own collective power while someone else decides how it will be used.
 Fascism gives people the expression of power without actual power. 
 
 > The masses have a right to change property relations; Fascism seeks to give them an expression while preserving property.
@@ -110,7 +110,7 @@ But there is more at work here than an appeal to our collective pride. Through t
 > — Guy Debord, *The Society of the Spectacle* {{< cite key="Deb14" note="§§ 4, 12" >}}
 
 Turning art into spectacle is a tactic frequently employed by fascist regimes. In 1937, Hitler’s regime opened two art exhibitions in Munich. One, the *Great German Art Exhibition*, displayed statues with the idealized proportions of ancient Greek sculpture and portraits of German farmers painted in a style familiar from centuries of European art {{< cite key="BIZ37" note="p. 1058" >}}.
-The other, *Degenerate Art*, displayed modernist works confiscated from German museums for public ridicule {{< cite key="USHMM37" >}}. 
+The other, *Degenerate Art*, displayed modernist works confiscated from German museums for public ridicule {{< cite key="USHMM37" >}} {{< cite key="USHMM20" >}}.
 Mussolini did something similar in Rome that same year {{< cite key="PdF37" note="p. 1" >}}, as did Imperial Japan in 1943 {{< cite key="Kob16" note="p. 163" >}}.
 You did not have to go to Munich to see portraits of the farmers. Thanks to photomechanical reproduction, they were already on the pages of the *Berliner Illustrirte Zeitung* four days after the exhibition opened {{< cite key="BIZ37" note="pp. 1058–1059" >}}. The painting came to you, and with it came instructions on how to look at it.
 
@@ -177,7 +177,7 @@ Just as those regimes made use of the images of our bodies captured on film and 
 Several intricately intertwined psychological mechanisms are at work here.
 Underlying them all is our internalization of the cult value of math.
 Earlier, I suggested two ways in which cult value can arise.
-Each contributes to the peculiar enjoyment, or *jouissance*, that the spectator derives from this spectacle.
+Each contributes to the peculiar enjoyment, or *jouissance* {{< cite key="Žiž07" note="ch. 5" >}}, that the spectator derives from this spectacle.
 
 If one attributes the power one feels in a mathematical proof to the “genius” of its author, one can easily construct in one’s mind a hierarchy of intelligence and assign oneself a place in it.
 One may feel as much pride in the distance that separates one from those below as shame at the distance that separates one from those above.
@@ -208,7 +208,7 @@ Those who stage this spectacle may have realized this, too.
 The cult value of math is dying at their very own hands.
 They would have to go after more and more prestigious problems — one Millennium Prize Problem after another — and eventually run out of prestige to feed on.
 Fascism’s answer to the decline of cult value is to manufacture more of it.
-Benjamin observed that film, the very medium that had done so much to hasten the withering of aura, could be equally powerful in fostering new cults of personality, which fascism exploited.
+Benjamin observed that film, the very medium that had done so much to hasten the withering of aura, could be equally powerful in fostering new cults of personality, which fascism exploited {{< cite key="Ben68" note="p. 247, n. 12" >}}.
 
 > The film responds to the shriveling of the aura with an artificial build-up of the “personality” outside the studio. The cult of the movie star, fostered by the money of the film industry, preserves not the unique aura of the person but the “spell of the personality,” the phony spell of a commodity.
 >
@@ -229,11 +229,11 @@ Alas, it is dying at last. Let it die, and may it rest in peace.
 
 
 In the course of researching the ideologies of our future corporate overlords for this essay, I stumbled upon this thing called the “rationalist community.”
-It coalesced around online forums such as LessWrong, whose readership is drawn predominantly from STEM fields.
+It coalesced around online forums such as LessWrong, whose readership is drawn predominantly from STEM fields {{< cite key="Scr24" note="“Profession”" >}}.
 The origins of this community are somewhat complicated, but its members seem to agree on one thing — the importance of “rationality.”
 Their rationalism is not to be confused with rationalism in the traditional philosophical sense of the term, as distinguished from empiricism.
 They belong to a cluster of closely related ideological movements — transhumanism, effective altruism, longtermism, singularitarianism, and so on {{< cite key="GT24" note="§ 4.2" >}}.
-Dario Amodei, CEO of the company behind the proof of the Riemann hypothesis, has a long history in these circles, as do many other powerful figures in tech.
+Dario Amodei, CEO of the company behind the proof of the Riemann hypothesis {{< cite key="Alp26" note="p. 1" >}} {{< cite key="Lean26" >}}, has a long history in these circles {{< cite key="Per26" >}}, as do many other powerful figures in tech.
 
 Now, perhaps I’m not online enough to pass judgment on their ideology, but in reading them I find one persistent theme —
 a tendency to take a purely mechanistic view of human affairs, including our political decisions, moral judgments, intellectual pursuits, and even our innermost feelings.
@@ -338,7 +338,7 @@ History does not repeat itself, but it does tend to rhyme.
 This brings us back to the question with which we began.
 Where does mathematics live — in a body of truths independent of us, or in our efforts to make sense of mathematical ideas?
 There is a wealth of philosophical literature on this question. 
-One view particularly popular among mathematicians is Platonism — the idea that mathematical objects exist independently of us in an abstract realm beyond space and time, awaiting discovery.
+One view particularly popular among mathematicians is Platonism — the idea that mathematical objects exist independently of us in an abstract realm beyond space and time, awaiting discovery {{< cite key="Lin23" note="§ 1" >}}.
 As a mere amateur in philosophy, I have only a superficial understanding of the literature, so I won’t embarrass myself by attempting a sophisticated philosophical argument against Platonism.
 
 But I believe this: Mathematics does not come from some mystical realm. It comes from people. From us. It is how *we* perceive the world, how *we* abstract from it, and how *we* communicate those abstractions to one another that have given rise to what we know today as mathematics.
@@ -374,7 +374,7 @@ The precise ontological attitude we should take toward mathematics is a rich top
 
 > Mathematics is not the rigid and rigidity-producing schema that the layman thinks it is; rather, in it we find ourselves at that meeting point of constraint and freedom that is the very essence of human nature. 
 > 
-> — Hermann Weyl
+> — Hermann Weyl {{< cite key="Wey49" note="p. 413" >}}, as quoted in English by John Baez {{< cite key="Bae05" >}}
 
 “Sure,” I hear you say, “but where do we go from here?”
 And there’s the rub.
@@ -449,11 +449,11 @@ We should devote time to ridding the world of what remains of this poison and en
 We should popularize math in a way that does not alienate us from its human roots.
 And if we can leave people in awe of the minds of mathematicians, surely we can give them occasion to be a little in awe of their own, too.
 How we should go about this is a question of crucial importance, one that deserves an article of its own.
-I believe Benjamin’s essay *The Author as Producer* is immensely important for the future of mathematics and its popularization.
+I believe Benjamin’s essay *The Author as Producer* {{< cite key="Ben70" >}} is immensely important for the future of mathematics and its popularization.
 
 Finally, and perhaps a little surprisingly, I think we should embrace the technologies that make the mechanical production of proofs possible, but with one caveat.
 So far, I have spoken at length about the cult value of mathematics. I have said very little, however, about its counterpart in Benjamin’s analysis — its *exhibition value*.
-The exhibition value of a work of art is the value it derives from being exhibited to an audience. 
+The exhibition value of a work of art is the value it derives from being exhibited to an audience {{< cite key="Ben68" note="pp. 224–225" >}}.
 As mechanical reproduction emancipates art from what Benjamin calls its “parasitical dependence on ritual” {{< cite key="Ben68" note="p. 224" >}}, its exhibition value increasingly comes to the fore. I believe the mechanical production of proofs may do much the same for mathematics.
 It is this possibility, above all, that leads me to embrace these technologies.
 The precise nature of *mathematics for exhibition* is something we have yet to explore together.
@@ -504,8 +504,14 @@ And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And w
   {{< bibitem key="Bou89" author="Pierre Bourdieu" type="article" journal="Sociological Theory" volume="7" number="1" pages="14–25" year="1989" doi="10.2307/202060" >}}
   Social Space and Symbolic Power
   {{< /bibitem >}}
+  {{< bibitem key="MacT" type="misc" author="MacTutor History of Mathematics Archive" publisher="University of St Andrews" url="https://mathshistory.st-andrews.ac.uk/Biographies/Renyi/quotations/" urldate="December 28, 2026" >}}
+  Quotations by Alfréd Rényi
+  {{< /bibitem >}}
   {{< bibitem key="Pos98" author="Carl J. Posy" type="article" journal="Science in Context" volume="11" number="2" pages="291–325" year="1998" doi="10.1017/S0269889700003021" >}}
   Brouwer versus Hilbert: 1907–1928
+  {{< /bibitem >}}
+  {{< bibitem key="Wil97" type="misc" author="Andrew Wiles" publisher="NOVA, PBS" year="1997" note="Interview for The Proof. Transcript updated November 2000" url="https://www.pbs.org/wgbh/nova/proof/wiles.html" >}}
+  Solving Fermat: Andrew Wiles
   {{< /bibitem >}}
   {{< bibitem key="Deb14" author="Guy Debord" type="book" translator="Ken Knabb" publisher="Bureau of Public Secrets" address="Berkeley" year="2014" note="Originally published in French in 1967" url="https://www.bopsecrets.org/SI/debord/" >}}
   The Society of the Spectacle
@@ -515,6 +521,9 @@ And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And w
   {{< /bibitem >}}
   {{< bibitem key="USHMM37" type="misc" publisher="United States Holocaust Memorial Museum, Holocaust Encyclopedia" month="July" year="1937" note="Photograph, Munich Hofgarten. Courtesy of bpk-Bildagentur" url="https://encyclopedia.ushmm.org/content/en/photo/degenerate-art-exhibition" urldate="December 10, 2026" >}}
   “Degenerate Art” Exhibition
+  {{< /bibitem >}}
+  {{< bibitem key="USHMM20" type="misc" author="United States Holocaust Memorial Museum" publisher="Holocaust Encyclopedia" month="June 8," year="2020" url="https://encyclopedia.ushmm.org/content/en/article/degenerate-art-1" >}}
+  “Degenerate” Art
   {{< /bibitem >}}
   {{< bibitem key="PdF37" type="article" journal="Il Popolo del Friuli" volume="6" number="229" month="September 24," year="1937" url="https://manoscrittisbhu.comune.udine.it/uploads/PERIODICI/popolo_del_friuli/1937/popolo_del_friuli_19370924.pdf" >}}
   Mussolini inaugura le Mostre imperiali
@@ -546,8 +555,17 @@ And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And w
   {{< bibitem key="Eco95" type="article" author="Umberto Eco" journal="The New York Review of Books" month="June 22," year="1995" url="https://www.nybooks.com/articles/1995/06/22/ur-fascism/" urldate="December 12, 2026" >}}
   Ur-Fascism
   {{< /bibitem >}}
+  {{< bibitem key="Scr24" type="misc" author="Screwtape" publisher="LessWrong" month="February 16," year="2024" note="Self-reported fields of work or study among survey respondents" url="https://www.lesswrong.com/posts/WRaq4SzxhunLoFKCs/2023-survey-results" >}}
+  2023 Survey Results
+  {{< /bibitem >}}
   {{< bibitem key="GT24" type="article" author="Timnit Gebru and Émile P. Torres" journal="First Monday" volume="29" number="4" year="2024" doi="10.5210/fm.v29i4.13636" >}}
   The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence
+  {{< /bibitem >}}
+  {{< bibitem key="Lean26" type="online" author="Lean FRO and Mathlib Initiative" month="November 21," year="2026" url="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/" >}}
+  Lean verification of the Riemann Hypothesis
+  {{< /bibitem >}}
+  {{< bibitem key="Per26" type="article" author="Billy Perrigo" journal="TIME" month="December 10," year="2026" url="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" >}}
+  Dario Amodei Is TIME’s 2026 Person of the Year
   {{< /bibitem >}}
   {{< bibitem key="Zef26" type="article" author="Maxwell Zeff" journal="WIRED" month="February 12," year="2026" note="Discussing his political donations, Greg Brockman said, “It’s really team humanity”" url="https://www.wired.com/story/openai-president-greg-brockman-political-donations-trump-humanity/" urldate="December 12, 2026" >}}
   OpenAI’s President Gave Millions to Trump. He Says It’s for Humanity
@@ -594,6 +612,9 @@ And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And w
   {{< bibitem key="Mar09" author="Filippo Tommaso Marinetti" type="incollection" booktitle="Futurist Manifestos" editor="Umbro Apollonio" translator="R. W. Flint" publisher="Viking Press" year="1973" pages="19–24" note="Published in French in Le Figaro, February 20, 1909" url="https://www.italianfuturism.org/manifestos/foundingmanifesto/" >}}
   The Founding and Manifesto of Futurism
   {{< /bibitem >}}
+  {{< bibitem key="Lin23" type="incollection" author="Øystein Linnebo" booktitle="The Stanford Encyclopedia of Philosophy" month="Fall" year="2023" url="https://plato.stanford.edu/archives/fall2023/entries/platonism-mathematics/" >}}
+  Platonism in the Philosophy of Mathematics
+  {{< /bibitem >}}
   {{< bibitem key="Web93" type="article" author="Heinrich Weber" journal="Jahresbericht der Deutschen Mathematiker-Vereinigung" volume="2" year="1893" pages="5–31" url="https://gdz.sub.uni-goettingen.de/download/pdf/PPN37721857X_0002/PPN37721857X_0002.pdf" >}}
   Leopold Kronecker
   {{< /bibitem >}}
@@ -602,6 +623,12 @@ And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And w
   {{< /bibitem >}}
   {{< bibitem key="Her97" type="misc" author="Reuben Hersh" publisher="Edge" month="February 10," year="1997" url="https://www.edge.org/conversation/reuben_hersh-what-kind-of-thing-is-a-number" urldate="December 14, 2026" >}}
   What Kind of Thing Is a Number?
+  {{< /bibitem >}}
+  {{< bibitem key="Wey49" type="incollection" author="Hermann Weyl" booktitle="Eranos-Jahrbuch XVI/1948: Der Mensch (Zweite Folge)" editor="Olga Fröbe-Kapteyn" publisher="Rhein-Verlag" address="Zürich" pages="375–431" year="1949" note="German passage reproduced in Philipp Kuster, Religiographies 4.1 (2025), p. 61, n. 21" url="https://www.cini.it/wp-content/uploads/2025/07/Kuster_2025_Science-and-Aesthetics_1.pdf#page=6" >}}
+  Wissenschaft als symbolische Konstruktion des Menschen
+  {{< /bibitem >}}
+  {{< bibitem key="Bae05" type="misc" author="John Baez" publisher="University of California, Riverside" month="July 14," year="2005" note="Weyl quotation at the foot of the lecture webpage" url="https://math.ucr.edu/home/baez/counting/" >}}
+  The Mysteries of Counting: Euler Characteristic versus Homotopy Cardinality
   {{< /bibitem >}}
   {{< bibitem key="Hal51" type="incollection" author="J. B. S. Haldane" booktitle="Everything Has a History" publisher="George Allen & Unwin" year="1951" url="https://www.arvindguptatoys.com/arvindgupta/historyjbs.pdf#page=110" >}}
   G. H. Hardy
