@@ -137,7 +137,7 @@ Here the aura becomes a perversion of itself — stripped of the human element t
 > — Guy Debord, *The Society of the Spectacle* {{< cite key="Deb14" note="§ 24" >}}
 
 We live in an age when mathematics is becoming a spectacle, staged by you-know-who, with the usual “tech bros” in the front row, who treat it paradoxically with both reverence and philistinism — no one applauds a proof more loudly or shows less inclination to read it. It comes as no surprise, of course, that those who stage this spectacle make so much of the cult value of math.
-From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" note="p. 1" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}}. (There are existential risks of those machines, but the bulk of that comes from those who control them.) Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
+From the anthropomorphization of their machines as “math genius” {{< cite key="Ant26" >}} and “a country of geniuses in a datacenter” {{< cite key="Amo24" >}}, to the grandiose language of “the most significant moment in mathematical history” {{< cite key="Alp26b" >}}, to the rhapsodies of “flew, and danced, and sparkled near that finish line” {{< cite key="Alp26" note="p. 1" >}}, and to the fear-mongering apocalyptic imagery of “lights out for all of us” {{< cite key="Loi23" >}}. (There are existential risks from those machines, but the bulk of the danger comes from those who control them.) Even the prospect of our own extinction gives the audience one more reason to marvel at the machine.
 
 > Humanity’s alienation from itself has gone so far that it can experience its own annihilation as an aesthetic pleasure of the highest order.
 > 
@@ -189,7 +189,7 @@ To enjoy the humiliation of the mathematician, one need only place the machine a
 Here, in a way similar to what we saw at the art exhibitions in Munich, the spectacle offers the spectator a taste of what Pierre Bourdieu calls *symbolic power* {{< cite key="Bou89" note="p. 23" >}}.
 Where once one felt subject to the mathematician’s judgment, one is now invited to sit in judgment on the mathematician.
 
-If one attributes that power to the proof itself, the machine offers one a different satisfaction.
+If, on the other hand, one regards the power a proof exerts over us as inherent in the proof itself, the machine offers one a different satisfaction.
 There is a peculiar sense of power in being able to summon a proof at will, much as one can summon an image of the *Mona Lisa*.
 That sense of power is all the greater when the proof has eluded the very people one has placed above oneself in the hierarchy.
 Even if one has never used the machine oneself, one may experience this sense of power by proxy, simply by reading about someone who has prompted it to prove a major conjecture.
@@ -383,6 +383,7 @@ The truth is, I have no idea. Nor is it for me alone to decide.
 The future of mathematics is something we have to build together. 
 But I suggest, as a first step, that we turn once more to Walter Benjamin.
 Drawing on what I have learned from him, I propose a few necessary but not sufficient conditions for what I will tentatively call *mathematics for exhibition*.
+My hope is that we can revive the aura of mathematics without reviving its cult.
 
 First, we should do away with the last vestiges of the cult of mathematics and, with it, the myth of genius that has long plagued our discipline.
 Mathematical ability is not a linearly ordered set like the real line. 
@@ -398,7 +399,7 @@ Second, we should not be bound by conventional wisdom of any kind in mathematics
 Just as we should reject the mechanistic way in which “rationalists” approach the world, we should reject the mechanistic way in which we ourselves have approached mathematics.
 Indulge that crazy idea you had as an undergraduate — the one you dismissed as crankery but have kept in the back of your mind all these years.
 I know I have one. 
-It is time for the real avant-garde mathematics.
+It is time for some genuinely avant-garde mathematics.
 We have been marinating in dogma for so long that we have forgotten a very simple fact.
 Mathematics is never ontologized by the Zermelo–Fraenkel axioms, nor by Lean’s Calculus of Constructions, nor by any set of rules some very important old man once saw fit to lay down.
 Mathematics is no scripture. It is not the $\forall$ and $\exists$ we write on a piece of paper.
