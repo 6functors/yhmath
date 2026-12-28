@@ -344,9 +344,12 @@ As a mere amateur in philosophy, I have only a superficial understanding of the 
 
 But I believe this: Mathematics does not come from some mystical realm. It comes from people. From us. It is how *we* perceive the world, how *we* abstract from it, and how *we* communicate those abstractions to one another that have given rise to what we know today as mathematics.
 “The good Lord made the integers,” Kronecker once remarked. “All else is the work of man” {{< cite key="Web93" note="p. 19" >}}.
-But even the integers, I would argue, are a social construction. Take zero, for example.
-One of its earliest surviving inscriptions in India is found in a temple in Gwalior, in the number 50.
-Fifty what? Fifty garlands of flowers, to be supplied daily by the guild of gardeners for the worship of the gods {{< cite key="Hul92" note="pp. 161–162" >}}.
+But even the integers, I would argue, are a social construction.
+Among the ancient Maya, for example, the origins of zero may be intimately bound up with ritual.
+How did an absence become a number for them?
+The anthropologist John Justeson suggests that a sign the Maya used to record the absence of a unit of time in a ritual date may have acquired a numerical meaning when they began to calculate with it {{< cite key="Jus11" >}}.
+One of the earliest surviving examples of this sign appears on the back of a stone monument at Uaxactun, erected in AD 357 {{< cite key="Blu11" note="pp. 58–59" >}}.
+On the front, a captive kneels before the ruler, his hands bound {{< cite key="BS25" note="fig. 3" >}}.
 We learn next to nothing of this when we first encounter zero in school.
 Is it any wonder that mathematics should seem independent of us when we have been so thoroughly alienated from its human history?
 
@@ -615,8 +618,14 @@ And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And w
   {{< bibitem key="Web93" type="article" author="Heinrich Weber" journal="Jahresbericht der Deutschen Mathematiker-Vereinigung" volume="2" year="1893" pages="5–31" url="https://gdz.sub.uni-goettingen.de/download/pdf/PPN37721857X_0002/PPN37721857X_0002.pdf" >}}
   Leopold Kronecker
   {{< /bibitem >}}
-  {{< bibitem key="Hul92" type="article" author="E. Hultzsch" journal="Epigraphia Indica" volume="1" year="1892" pages="154–162" url="https://upload.wikimedia.org/wikipedia/commons/d/dc/Epigraphia_Indica_Vol_1_%281892%29.pdf" >}}
-  The Two Inscriptions of the Vāillabhaṭṭasvāmin Temple at Gwalior
+  {{< bibitem key="Jus11" type="misc" author="John Justeson" publisher="Society for Cross-Cultural Research" year="2011" note="Conference abstract, 40th Annual Meeting, Charleston, South Carolina, p. 77" url="https://sccr.org/wp-content/uploads/2018/02/sccr2011_program.pdf#page=79" >}}
+  Zero’s Beginnings: The Mayan Case
+  {{< /bibitem >}}
+  {{< bibitem key="Blu11" type="article" author="Anna Blume" journal="Proceedings of the American Philosophical Society" volume="155" number="1" year="2011" pages="51–88" url="https://www.jstor.org/stable/23056849" >}}
+  Maya Concepts of Zero
+  {{< /bibitem >}}
+  {{< bibitem key="BS25" type="article" author="Dmitri Beliaev and Alexander Safronov" journal="RUDN Journal of World History" volume="17" number="3" year="2025" pages="402–419" doi="10.22363/2312-8127-2025-17-3-402-419" >}}
+  Military and political expansion of Uaxactun in the beginning of the Early Classic (4th century AD)
   {{< /bibitem >}}
   {{< bibitem key="Her97" type="misc" author="Reuben Hersh" publisher="Edge" month="February 10," year="1997" url="https://www.edge.org/conversation/reuben_hersh-what-kind-of-thing-is-a-number" urldate="December 14, 2026" >}}
   What Kind of Thing Is a Number?
