@@ -370,6 +370,7 @@ I suspect that much the same can be said of logicism (math can be reduced to log
 For me, what makes mathematics unique is the way it blends the analytic with the creative, the scientific with the human. 
 Take any one of these elements away, and you lose mathematics itself.
 It lies somewhere between science and art, yet is quite unlike either.
+It is a delicate balance between constraint and freedom.
 I think of mathematics as a branch of philosophy. What is a mathematician, after all, if not a philosopher who is paranoid about rigor?
 For me, mathematics is the human activity through which we form our own intuitions about the world and shape one another’s.
 It is a dialogue. To reiterate, the spectacle, in Debord’s words, is “the opposite of dialogue” {{< cite key="Deb14" note="§ 18" >}}.
