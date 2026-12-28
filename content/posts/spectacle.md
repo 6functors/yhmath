@@ -230,11 +230,11 @@ Alas, it is dying at last. Let it die, and may it rest in peace.
 
 
 In the course of researching the ideologies of our future corporate overlords for this essay, I stumbled upon this thing called the “rationalist community.”
-It coalesced around online forums such as LessWrong, whose readership is drawn predominantly from STEM fields {{< cite key="Scr24" note="“Profession”" >}}.
+It coalesced around online forums such as LessWrong, whose readership is drawn predominantly from STEM fields {{< cite key="Scr24" >}}.
 The origins of this community are somewhat complicated, but its members seem to agree on one thing — the importance of “rationality.”
 Their rationalism is not to be confused with rationalism in the traditional philosophical sense of the term, as distinguished from empiricism.
 They belong to a cluster of closely related ideological movements — transhumanism, effective altruism, longtermism, singularitarianism, and so on {{< cite key="GT24" note="§ 4.2" >}}.
-Dario Amodei, CEO of the company behind the proof of the Riemann hypothesis {{< cite key="Alp26" note="p. 1" >}} {{< cite key="Lean26" >}}, has a long history in these circles {{< cite key="Per26" >}}, as do many other powerful figures in tech.
+Dario Amodei, CEO of the company behind the proof of the Riemann hypothesis {{< cite key="Alp26" note="p. 1" >}}, has a long history in these circles {{< cite key="Per26" >}}, as do many other powerful figures in tech.
 
 Now, perhaps I’m not online enough to pass judgment on their ideology, but in reading them I find one persistent theme —
 a tendency to take a purely mechanistic view of human affairs, including our political decisions, moral judgments, intellectual pursuits, and even our innermost feelings.
@@ -440,6 +440,8 @@ Industrialization entails a division of labor, the standardization of production
 One of its great economic advantages is that the worker need no longer understand the entirety of the process in which they participate.
 Is this really what we want for mathematics?
 We already see the alienation of labor, the concentration of capital, and the self-destructive pursuit of efficiency in virtually every other line of work. Must we bring all this into mathematics, too?
+When we alienate ourselves from life, we cut ourselves off from the very source of good mathematics.
+“Industrialized mathematics” would not be good mathematics.
 
 Sixth, we should attach far greater importance to the popularization of mathematics.
 Popularization should be viewed as an integral part of mathematics itself instead of an extension of it.
@@ -450,7 +452,7 @@ We should devote time to ridding the world of what remains of this poison and en
 We should popularize math in a way that does not alienate us from its human roots.
 And if we can leave people in awe of the minds of mathematicians, surely we can give them occasion to be a little in awe of their own, too.
 How we should go about this is a question of crucial importance, one that deserves an article of its own.
-I believe Benjamin’s essay *The Author as Producer* {{< cite key="Ben70" >}} is immensely important for the future of mathematics and its popularization.
+I believe Benjamin’s essay *The Author as Producer* {{< cite key="Ben70" >}} is immensely important here.
 
 Finally, and perhaps a little surprisingly, I think we should embrace the technologies that make the mechanical production of proofs possible, but with one caveat.
 So far, I have spoken at length about the cult value of mathematics. I have said very little, however, about its counterpart in Benjamin’s analysis — its *exhibition value*.
@@ -561,9 +563,6 @@ And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And w
   {{< /bibitem >}}
   {{< bibitem key="GT24" type="article" author="Timnit Gebru and Émile P. Torres" journal="First Monday" volume="29" number="4" year="2024" doi="10.5210/fm.v29i4.13636" >}}
   The TESCREAL bundle: Eugenics and the promise of utopia through artificial general intelligence
-  {{< /bibitem >}}
-  {{< bibitem key="Lean26" type="online" author="Lean FRO and Mathlib Initiative" month="November 21," year="2026" url="https://leanprover-community.github.io/blog/posts/riemann-hypothesis/" >}}
-  Lean verification of the Riemann Hypothesis
   {{< /bibitem >}}
   {{< bibitem key="Per26" type="article" author="Billy Perrigo" journal="TIME" month="December 10," year="2026" url="https://time.com/article/2026/12/10/person-of-the-year-2026-dario-amodei/" >}}
   Dario Amodei Is TIME’s 2026 Person of the Year
