@@ -46,7 +46,6 @@ tags: [films]
 - [*The Shawshank Redemption* (1994)](https://www.imdb.com/title/tt0111161/)
 - [*The Truman Show* (1998)](https://www.imdb.com/title/tt0120382/)
 - [*The Lobster* (2015)](https://www.imdb.com/title/tt3464902/)
-- [*Watchmen* (2009)](https://www.imdb.com/title/tt0409459/)
 - [*American Psycho* (2000)](https://www.imdb.com/title/tt0144084/)
 - [*Dead Poet Society* (1989)](https://www.imdb.com/title/tt0097165/)
 - [*The Tale of the Princess Kaguya* (2013)](https://www.imdb.com/title/tt2576852/)
