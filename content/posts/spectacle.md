@@ -338,7 +338,7 @@ History does not repeat itself, but it does tend to rhyme.
 This brings us back to the question with which we began.
 Where does mathematics live — in a body of truths independent of us, or in our efforts to make sense of mathematical ideas?
 There is a wealth of philosophical literature on this question. 
-One view particularly popular among mathematicians is Platonism — the idea that mathematical objects exist independently of us in an abstract realm beyond space and time, awaiting discovery {{< cite key="Lin23" note="§ 1" >}}.
+One view particularly popular among mathematicians is Platonism — the idea that mathematical objects exist independently of us in an abstract realm beyond space and time, awaiting discovery.
 As a mere amateur in philosophy, I have only a superficial understanding of the literature, so I won’t embarrass myself by attempting a sophisticated philosophical argument against Platonism.
 
 But I believe this: Mathematics does not come from some mystical realm. It comes from people. From us. It is how *we* perceive the world, how *we* abstract from it, and how *we* communicate those abstractions to one another that have given rise to what we know today as mathematics.
@@ -611,9 +611,6 @@ And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And w
   {{< /bibitem >}}
   {{< bibitem key="Mar09" author="Filippo Tommaso Marinetti" type="incollection" booktitle="Futurist Manifestos" editor="Umbro Apollonio" translator="R. W. Flint" publisher="Viking Press" year="1973" pages="19–24" note="Published in French in Le Figaro, February 20, 1909" url="https://www.italianfuturism.org/manifestos/foundingmanifesto/" >}}
   The Founding and Manifesto of Futurism
-  {{< /bibitem >}}
-  {{< bibitem key="Lin23" type="incollection" author="Øystein Linnebo" booktitle="The Stanford Encyclopedia of Philosophy" month="Fall" year="2023" url="https://plato.stanford.edu/archives/fall2023/entries/platonism-mathematics/" >}}
-  Platonism in the Philosophy of Mathematics
   {{< /bibitem >}}
   {{< bibitem key="Web93" type="article" author="Heinrich Weber" journal="Jahresbericht der Deutschen Mathematiker-Vereinigung" volume="2" year="1893" pages="5–31" url="https://gdz.sub.uni-goettingen.de/download/pdf/PPN37721857X_0002/PPN37721857X_0002.pdf" >}}
   Leopold Kronecker
