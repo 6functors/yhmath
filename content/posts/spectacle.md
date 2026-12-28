@@ -341,8 +341,15 @@ There is a wealth of philosophical literature on this question.
 One view particularly popular among mathematicians is Platonism — the idea that mathematical objects exist independently of us in an abstract realm beyond space and time, awaiting discovery.
 As a mere amateur in philosophy, I have only a superficial understanding of the literature, so I won’t embarrass myself by attempting a sophisticated philosophical argument against Platonism.
 
-But I believe this: Platonism is a symptom of the cult value of mathematics internalized. 
-Mathematics does not come from some mystical realm. It comes from people. From us. It is how *we* perceive the world, how *we* abstract from it, and how *we* communicate those abstractions to one another that have given rise to what we know today as mathematics.
+But I believe this: Mathematics does not come from some mystical realm. It comes from people. From us. It is how *we* perceive the world, how *we* abstract from it, and how *we* communicate those abstractions to one another that have given rise to what we know today as mathematics.
+“The good Lord made the integers,” Kronecker once remarked. “All else is the work of man” {{< cite key="Web93" note="p. 19" >}}.
+But even the integers, I would argue, are a social construction. Take zero, for example.
+One of its earliest surviving inscriptions in India is found in a temple in Gwalior, in the number 50.
+Fifty what? Fifty garlands of flowers, to be supplied daily by the guild of gardeners for the worship of the gods {{< cite key="Hul92" note="pp. 161–162" >}}.
+We learn next to nothing of this when we first encounter zero in school.
+Is it any wonder that mathematics should seem independent of us when we have been so thoroughly alienated from its human history?
+
+Platonism is a symptom of the cult value of mathematics internalized.
 The roots of Platonism, I believe, are psychological.
 In our reverence for mathematics, we lose sight of the very human experience that brings it into being.
 It is an illusion sustained by the cult of mathematics. 
@@ -362,7 +369,8 @@ It lies somewhere between science and art, yet is quite unlike either.
 I think of mathematics as a branch of philosophy. What is a mathematician, after all, if not a philosopher who is paranoid about rigor?
 For me, mathematics is the human activity through which we form our own intuitions about the world and shape one another’s.
 It is a dialogue. To reiterate, the spectacle, in Debord’s words, is “the opposite of dialogue” {{< cite key="Deb14" note="§ 18" >}}.
-The precise ontological attitude we should take toward mathematics is a topic for another article.
+It usurps our voice and hands it to the dictator.
+The precise ontological attitude we should take toward mathematics is a rich topic that would require another article.
 
 > Mathematics is not the rigid and rigidity-producing schema that the layman thinks it is; rather, in it we find ourselves at that meeting point of constraint and freedom that is the very essence of human nature. 
 > 
@@ -434,7 +442,10 @@ We should reject the stereotype of mathematicians as ivory tower dwellers.
 We need mathematicians who actively engage with the public, and we should create positions in which those who excel at it can devote most of their time to doing so.
 Part of the reason we are in this predicament is that the public, too, has internalized the cult value of mathematics.
 We should devote time to ridding the world of what remains of this poison and encouraging people to take an active part in mathematics once again.
+We should popularize math in a way that does not alienate us from its human roots.
+And if we can leave people in awe of the minds of mathematicians, surely we can give them occasion to be a little in awe of their own, too.
 How we should go about this is a question of crucial importance, one that deserves an article of its own.
+I believe Benjamin’s essay *The Author as Producer* is immensely important for the future of mathematics and its popularization.
 
 Finally, and perhaps a little surprisingly, I think we should embrace the technologies that make the mechanical production of proofs possible, but with one caveat.
 So far, I have spoken at length about the cult value of mathematics. I have said very little, however, about its counterpart in Benjamin’s analysis — its *exhibition value*.
@@ -451,11 +462,10 @@ Benjamin observed that film opens up entirely new dimensions of sensory experien
 
 There is, however, a world of difference between mathematics *as spectacle* and mathematics *for exhibition*. In the former, what is exhibited is the power of those who possess the means of doing mathematics. In the latter, what is exhibited is mathematics itself.
 A proof may be made available to everyone and still remain a spectacle. The question is whether those who come to see it are given the means to exercise their own intellectual agency. Are we, in Benjamin’s words, “making co-workers out of readers or spectators” {{< cite key="Ben70" note="p. 93" >}}?
-I believe Benjamin’s essay *The Author as Producer* is immensely important for the future of mathematics and its popularization.
 
 The caveat is that these technologies must be in the hands of the many, not the few. This is something we will have to fight for.
 We are not powerless in this fight. We can put our mathematical knowledge to work by developing, for example, fully homomorphic encryption schemes for large language models and methods of distillation to improve open-source and open-weight models.
-We owe these companies no debt of gratitude. Nor do I see anything immoral about distilling their models. What, after all, is pretraining itself if not the distillation of the collective knowledge of humanity on the internet, often without the consent of those who contributed to it?
+I do not see anything immoral about distilling their models. We owe these companies no debt of gratitude. What, after all, is pretraining itself if not the distillation of the collective knowledge of humanity on the internet, often without the consent of those who contributed to it?
 In distilling their models, we are simply taking back what is ours.
 It is our answer to their demonstration of power.
 
@@ -579,6 +589,12 @@ And to my fellow mathematicians: *Do not despair. Mathematics lives in us. And w
   {{< /bibitem >}}
   {{< bibitem key="Mar09" author="Filippo Tommaso Marinetti" type="incollection" booktitle="Futurist Manifestos" editor="Umbro Apollonio" translator="R. W. Flint" publisher="Viking Press" year="1973" pages="19–24" note="Published in French in Le Figaro, February 20, 1909" url="https://www.italianfuturism.org/manifestos/foundingmanifesto/" >}}
   The Founding and Manifesto of Futurism
+  {{< /bibitem >}}
+  {{< bibitem key="Web93" type="article" author="Heinrich Weber" journal="Jahresbericht der Deutschen Mathematiker-Vereinigung" volume="2" year="1893" pages="5–31" url="https://gdz.sub.uni-goettingen.de/download/pdf/PPN37721857X_0002/PPN37721857X_0002.pdf" >}}
+  Leopold Kronecker
+  {{< /bibitem >}}
+  {{< bibitem key="Hul92" type="article" author="E. Hultzsch" journal="Epigraphia Indica" volume="1" year="1892" pages="154–162" url="https://upload.wikimedia.org/wikipedia/commons/d/dc/Epigraphia_Indica_Vol_1_%281892%29.pdf" >}}
+  The Two Inscriptions of the Vāillabhaṭṭasvāmin Temple at Gwalior
   {{< /bibitem >}}
   {{< bibitem key="Her97" type="misc" author="Reuben Hersh" publisher="Edge" month="February 10," year="1997" url="https://www.edge.org/conversation/reuben_hersh-what-kind-of-thing-is-a-number" urldate="December 14, 2026" >}}
   What Kind of Thing Is a Number?
