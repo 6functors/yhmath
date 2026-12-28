@@ -209,6 +209,7 @@ The cult value of math is dying at their very own hands.
 They would have to go after more and more prestigious problems — one Millennium Prize Problem after another — and eventually run out of prestige to feed on.
 Fascism’s answer to the decline of cult value is to manufacture more of it.
 Benjamin observed that film, the very medium that had done so much to hasten the withering of aura, could be equally powerful in fostering new cults of personality, which fascism exploited {{< cite key="Ben68" note="p. 247, n. 12" >}}.
+In this way, cult value could be intensified to an unprecedented degree.
 
 > The film responds to the shriveling of the aura with an artificial build-up of the “personality” outside the studio. The cult of the movie star, fostered by the money of the film industry, preserves not the unique aura of the person but the “spell of the personality,” the phony spell of a commodity.
 >
@@ -216,7 +217,7 @@ Benjamin observed that film, the very medium that had done so much to hasten the
 
 I wonder whether we might see something similar in mathematics.
 Once the supply of prestigious problems runs out, will those who stage the spectacle be able to confer prestige on conjectures proposed by their own machines?
-Will they then, for example, have those machines churn out thousands of pages of “theory,” put it to some trivial use in proving those very conjectures, and claim still more glory?
+Will they then, for example, have those machines churn out thousands of pages of “theory,” put it to some trivial but obfuscated use in proving those very conjectures, and claim still more glory?
 
 The cult of mathematics, born of aura, upheld by mathematicians, absorbed by the public, and now finally exploited by those who threaten to displace our agency. We have dug our own graves.
 
