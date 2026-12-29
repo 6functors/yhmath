@@ -45,6 +45,7 @@ This shift in power, I believe, lies at the heart of what Benjamin means by the 
 
 The parallel with mathematics is striking. In the past, the printing press could *reproduce* a mathematical proof. Today, a machine can *produce* one.
 Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither.
+That sense of distance and uniqueness is already fading.
 It is unsurprising that mathematicians lament this loss.
 There is something deeply human in the aura of mathematics. 
 Something beautiful happens when things click in your head, when you feel what other mathematicians have felt. For a moment, you feel close to them on a spiritual level — even to those who have been dead for centuries.
