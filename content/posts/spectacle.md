@@ -345,7 +345,7 @@ As a mere amateur in philosophy, I have only a superficial understanding of the 
 But I believe this: Mathematics does not come from some mystical realm. It comes from people. From us. It is how *we* perceive the world, how *we* abstract from it, and how *we* communicate those abstractions to one another that have given rise to what we know today as mathematics.
 “The good Lord made the integers,” Kronecker once remarked. “All else is the work of man” {{< cite key="Web93" note="p. 19" >}}.
 But even the integers, I would argue, are a social construction.
-Among the ancient Maya, for example, the origins of zero may be intimately bound up with ritual.
+Among the ancient Maya, for example, the origins of zero were intimately bound up with ritual.
 How did an absence become a number for them?
 The anthropologist John Justeson suggests that a sign the Maya used to record the absence of a unit of time in a ritual date may have acquired a numerical meaning when they began to calculate with it {{< cite key="Jus11" >}}.
 One of the earliest surviving examples of this sign appears on the back of a stone monument at Uaxactun, erected in AD 357 {{< cite key="Blu11" note="pp. 58–59" >}}.
@@ -359,7 +359,7 @@ In our reverence for mathematics, we lose sight of the very human experience tha
 It is an illusion sustained by the cult of mathematics. 
 At the heart of the Platonic illusion lies precisely the inversion of subject and object that Benjamin diagnosed.
 Mathematics, born of human thought, appears to acquire an existence independent of us, and the mathematician becomes a mere instrument of its discovery.
-And if mathematicians are merely instruments for the discovery of mathematical truths, why should they not be replaced by better instruments?
+And if mathematicians are seen as mere instruments for the discovery of mathematical truths, what is to stop those in power from replacing them with better instruments?
 We have come to revere mathematics so much that we find it hard to believe it is *part of us, not beyond us.*
 I suspect that much the same can be said of logicism (math can be reduced to logic) and formalism (math can be reduced to the manipulation of symbols according to rules). In the former, I see the cult of logic. In the latter, the cult of syntax.
 
