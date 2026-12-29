@@ -17,7 +17,7 @@ I propose that the most important branch of math right now is philosophy of math
 Amid the epistemic ruins these companies have left behind, I discern an ontological schism within the mathematical community — one that has lain dormant for long stretches but is now fully awake, entangled with and amplified by politics both within and far beyond academia. Where does mathematics live — in a body of truths independent of us, or in our efforts to make sense of mathematical ideas? We caught a glimpse of this tension a century ago, in the debates between Hilbert and Brouwer {{< cite key="Pos98" >}}. Modulo the ethical concerns about said companies (and they’re hard to overlook), my impression is that mathematicians who lean toward the former are more receptive to the changes these companies are bringing to mathematics and to their vision of its future. Those who lean toward the latter seem more inclined to reject both.
 
 But I am not here today to settle this question.
-What I do want to argue is this: these disputes, however innocuous or purely academic they may seem, are symptoms of a deeper sociopolitical conflict whose significance points beyond the realm of mathematics.
+The most important point I want to make in this essay is this: these disputes, however innocuous or purely academic they may seem, are symptoms of a deeper sociopolitical conflict whose significance points beyond the realm of mathematics.
 
 
 ## The Aura and Cult of Mathematics
@@ -43,14 +43,13 @@ This shift in power, I believe, lies at the heart of what Benjamin means by the 
 
 The parallel with mathematics is striking. In the past, the printing press could *reproduce* a mathematical proof. Today, a machine can *produce* one.
 Just as mechanical reproduction caused the aura of art to wither, the mechanical production of proofs is causing the aura of mathematics to wither.
-
 It is unsurprising that mathematicians lament this loss.
 There is something deeply human in the aura of mathematics. 
 Something beautiful happens when things click in your head, when you feel what other mathematicians have felt. For a moment, you feel close to them on a spiritual level — even to those who have been dead for centuries.
 It is as if mathematics itself were looking back at you.
 And yet, even as you see what they saw, you wonder how on earth they ever thought of it in the first place. You feel small in the presence of such a mind and yet, at the same time, a little in awe of your own, too, for that very thought is now yours. You feel part of something greater than yourself.
 
-But make no mistake — Benjamin mourns the loss of aura but does not deplore it. Benjamin recognizes that with aura comes the *cult value* of art. Cult value is the value that a work of art derives from what Benjamin calls “its ritual function” {{< cite key="Ben68" note="p. 224" >}}, and hence is bound up with the structures of power that sustain such rituals. Ritual is to be understood here in a broad sense. It need not be religious. Think of the pilgrimages we make to stand before the originals of paintings we already know by heart. This is one of the rituals of what Benjamin calls the “secular cult of beauty” {{< cite key="Ben68" note="p. 224" >}}.
+But make no mistake — Benjamin mourns the loss of aura yet by no means deplores it. Benjamin recognizes that with aura comes the *cult value* of art. Cult value is the value that a work of art derives from what Benjamin calls “its ritual function” {{< cite key="Ben68" note="p. 224" >}}, and hence is bound up with the structures of power that sustain such rituals. Ritual is to be understood here in a broad sense. It need not be religious. Think of the pilgrimages we make to stand before the originals of paintings we already know by heart. This is one of the rituals of what Benjamin calls the “secular cult of beauty” {{< cite key="Ben68" note="p. 224" >}}.
 
 > Artistic production begins with ceremonial objects destined to serve in a cult. One may assume that what mattered was their existence, not their being on view. The elk portrayed by the man of the Stone Age on the walls of his cave was an instrument of magic. He did expose it to his fellow men, but in the main it was meant for the spirits.
 > 
@@ -78,10 +77,11 @@ We cannot lay all the blame on the arcane symbols and mysterious vocabulary of h
 >
 > — Walter Benjamin, *The Work of Art in the Age of Its Technological Reproducibility* {{< cite key="Ben03" note="p. 252" >}}
 
+The decline of aura causes the cult value to decline as well. What once seemed the exclusive product of “genius” can now be summoned with a single prompt.
+And how long can we remain in awe of something we can summon and dismiss at will?
 And yet we have every reason to mourn the loss of aura. Mathematicians should be allowed to mourn the loss of aura, and mourning it should not be mistaken for championing cult value. Any mathematician who has a deep personal relationship with their work and with mathematical culture knows there is far more to it than prestige.
 
 Take Fermat’s Last Theorem, for example. The cult value of Wiles’s proof lies in our celebration of his achievement. To join in that celebration, we need never have read a single line of his proof. Its aura, on the other hand, stems from the long and arduous years he spent coming to understand why the theorem is true {{< cite key="Wil97" >}}. When we follow his reasoning and one of his ideas finally clicks for us, we share in something of that journey. Aura is the human element — an authenticity that resonates through time and space — and math is the medium through which we experience it. And it takes nothing as grand as the proof of Fermat’s Last Theorem to experience it. Microscopic moments of authenticity such as these occur every day in mathematical life. It happens when a colleague draws a picture on the blackboard and you suddenly see what they have been trying to tell you. With the advent of the mechanical production of proofs and the increasing prevalence of scooping, this aura withers as we grow reluctant to share our ideas and turn to machines for the help we once sought from one another.
-
 Benjamin feels much the same way about art. He finds something deeply human in the last traces of aura in early photographic portraits. It is there that we find, in his words, “incomparable beauty.”
 
 > It is no accident that the portrait was the focal point of early photography. The cult of remembrance of loved ones, absent or dead, offers a last refuge for the cult value of the picture. For the last time the aura emanates from the early photographs in the fleeting expression of a human face. This is what constitutes their melancholy, incomparable beauty.
@@ -204,6 +204,7 @@ In submitting to it, one also acquires the power, however illusory, to subjugate
 
 The fundamental contradiction of this spectacle lies in the very machines that make it possible.
 The mechanical production of proofs has created the conditions for the abolition of the cult value of mathematics.
+A proof that once seemed to require a “mathematical genius” can now be summoned with a prompt.
 Those who stage this spectacle may have realized this, too.
 The cult value of math is dying at their very own hands.
 They would have to go after more and more prestigious problems — one Millennium Prize Problem after another — and eventually run out of prestige to feed on.
@@ -480,7 +481,7 @@ The camera gives us access to what Benjamin calls the “optical unconscious” 
 I believe there is a mathematical analogue of what Benjamin calls the “optical unconscious” — a *mathematical unconscious*. Someone who has never studied group theory may well have developed intuitions about symmetry, transformations, and invariants simply by playing games, weaving, dancing, or listening to music. And how often have we mathematicians employed the same idea in seemingly unrelated proofs without realizing it? I wonder whether we might use these very machines to bring our mathematical unconscious into resonance with that of our audience. They allow us to do with proofs what the cameraman does with reality — to break them into fragments and reassemble them according to a new logic. Those we invite to look at mathematics through our eyes may well see something we ourselves have missed. Used in this way, these machines might enhance the intellectual agency of mathematicians and their audiences alike.
 
 There is, however, a world of difference between mathematics *as spectacle* and mathematics *for exhibition*. In the former, what is exhibited is the power of those who possess the means of doing mathematics. In the latter, what is exhibited is mathematics itself.
-A proof may be made available to everyone and still remain a spectacle. The question is whether those who come to see it are given the means to exercise their own intellectual agency. Are we, in Benjamin’s words, “making co-workers out of readers or spectators” {{< cite key="Ben70" note="p. 93" >}}? One example that comes to my mind is Jostein Gaarder’s *Sophie’s World*, where the reader is invited on a philosophical journey with the main character. Another example is Reddit’s r/place, where anyone who came to look at the picture was invited to help paint it, one pixel at a time. I am particularly excited about the possibilities that such interactive art forms open up for mathematics, especially now that making a video game is easier than ever before.
+A proof may be made available to everyone and still remain a spectacle. The question is whether those who come to see it are given the means to exercise their own intellectual agency. Are we, in Benjamin’s words, “making co-workers out of readers or spectators” {{< cite key="Ben70" note="p. 93" >}}? One example that comes to my mind is Jostein Gaarder’s *Sophie’s World*, where the reader is invited on a philosophical journey with the main character. Another example is Reddit’s r/place, where anyone who came to look at the picture was invited to help paint it, one pixel at a time. I am particularly excited about the possibilities that such interactive art forms open up for mathematics, especially now that making a video game is easier than ever before. I intend to say more in another article.
 
 The caveat is that these technologies must be in the hands of the many, not the few. This is something we will have to fight for.
 We are not powerless in this fight. We can put our mathematical knowledge to work by developing, for example, fully homomorphic encryption schemes for large language models and methods of distillation to improve open-source and open-weight models.
