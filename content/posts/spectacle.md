@@ -409,6 +409,7 @@ Second, we should not be bound by conventional wisdom of any kind in mathematics
 Just as we should reject the mechanistic way in which “rationalists” approach the world, we should reject the mechanistic way in which we ourselves have approached mathematics.
 Indulge that crazy idea you had as an undergraduate — the one you dismissed as crankery but have kept in the back of your mind all these years.
 I know I have one. 
+The age of mechanical reproduction saw the rise of Dada and other avant-garde movements in art.
 It is time for some genuinely avant-garde mathematics.
 We have been marinating in dogma for so long that we have forgotten a very simple fact.
 Mathematics is never ontologized by the Zermelo–Fraenkel axioms, nor by Lean’s Calculus of Constructions, nor by any set of rules some very important old man once saw fit to lay down.
